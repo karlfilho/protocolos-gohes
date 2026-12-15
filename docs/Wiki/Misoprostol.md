@@ -5,7 +5,7 @@ aliases: []
 descricao: Análogo de prostaglandina usado no esvaziamento uterino medicamentoso; esquemas das diretrizes e o padronizado no HES.
 tags: [Farmacologia, Primeiro trimestre, Tratamento]
 publicado: 06/11/2026
-atualizado: 05/11/2026
+atualizado: 15/12/2026
 revisado_por: Karl Richard Busse Filho
 ---
 
@@ -17,10 +17,12 @@ As diretrizes variam na dose, na via e no número de doses. O HES padronizou um 
 
 | Fonte | Abortamento retido | Abortamento incompleto |
 |---|---|---|
-| FEBRASGO[^febrasgo] | 800 mcg via vaginal (4 comprimidos de 200 mcg), com intervalo de 3 a 12 horas entre as doses | — |
+| FEBRASGO[^febrasgo2025] | 800 mcg via vaginal (4 comprimidos de 200 mcg), com intervalo de 3 a 12 horas entre as doses | 400 mcg via vaginal se o colo estiver impérvio; com colo pérvio, aspiração ou curetagem |
 | OMS[^oms] | 800 mcg por via bucal, sublingual ou vaginal. A partir de 9 semanas, doses repetidas são mais eficazes | 600 mcg por via oral, dose única, ou 400 mcg sublingual |
 | NICE[^nice] | Mifepristona seguida de 800 mcg | 600 mcg (800 mcg como alternativa) |
 | ACOG[^acog200] | 800 mcg via vaginal, com nova dose se necessário, após no mínimo 3 horas | — |
+
+No Brasil, o misoprostol é comercializado em comprimidos para uso vaginal (25, 100 e 200 mcg), de uso hospitalar.[^febrasgo2025] É por isso que os esquemas nacionais usam a via vaginal. No abortamento incompleto, a OMS e o NICE indicam doses menores, e a OMS, por via oral ou sublingual.
 
 Segundo o ACOG, cerca de 71% das pacientes eliminam o conteúdo em até 3 dias com uma dose, e 84% com a segunda.[^acog200] Uma metanálise em rede mostrou que doses baixas (200 ou 400 mcg) são menos eficazes no abortamento retido e que 800 mcg vaginal ou 600 mcg sublingual são as melhores primeiras doses.[^wu]
 
@@ -28,7 +30,7 @@ O NICE orienta a paciente a procurar o serviço se não houver sangramento nas 4
 
 ## Preparo do colo
 
-A FEBRASGO descreve o uso de 400 mcg por via vaginal 3 a 4 horas antes da [[aspiração intrauterina]] para preparar o colo.[^febrasgo] Esse uso não está padronizado no protocolo do HES.
+A FEBRASGO descreve o uso de 400 mcg por via vaginal 3 a 4 horas antes da [[aspiração intrauterina]] para preparar o colo.[^febrasgo2025] Esse uso não está padronizado no protocolo do HES.
 
 ## Quando não usar
 
@@ -58,6 +60,7 @@ O protocolo [[Perda gestacional precoce]] padronizou o esquema ([[Perda gestacio
 %% Referências: geradas por ferramentas/referencias.py. %%
 
 [^febrasgo]: Federação Brasileira das Associações de Ginecologia e Obstetrícia. Abortamento espontâneo: classificação, diagnóstico e conduta. São Paulo: FEBRASGO; 2021. (Protocolo FEBRASGO – Obstetrícia, nº 1/Comissão Nacional Especializada em Assistência ao Abortamento, Parto e Puerpério).
+[^febrasgo2025]: Federação Brasileira das Associações de Ginecologia e Obstetrícia. Abortamento espontâneo: classificação, diagnóstico e conduta. Femina. 2025;53(1):47-52. (Protocolo FEBRASGO de Obstetrícia, nº 17/Comissão Nacional Especializada em Assistência Pré-natal). doi:10.61622/0100-7254531202505
 [^oms]: World Health Organization. Abortion care guideline. Geneva: WHO; 2022.
 [^nice]: National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management (NG126). London: NICE; 2019 [atualizado 17 jun 2026; citado 30 set 2026]. Disponível em: https://www.nice.org.uk/guidance/ng126
 [^acog200]: American College of Obstetricians and Gynecologists. ACOG Practice Bulletin No. 200: early pregnancy loss. Obstet Gynecol. 2018;132(5):e197-207. doi:10.1097/AOG.0000000000002899

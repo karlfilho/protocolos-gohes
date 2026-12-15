@@ -116,7 +116,7 @@ A suspeita de ectópica fica fora do protocolo de perda gestacional: a paciente 
 
 ## Divergência entre diretrizes
 
-- **FEBRASGO:** o toque continua no centro do diagnóstico. No fluxograma do protocolo de 2024, depois do β-hCG positivo, o colo pérvio leva ao diagnóstico de abortamento inevitável, e só o colo impérvio segue para a USG transvaginal. No abortamento incompleto, o colo pérvio indica aspiração ou curetagem, e o impérvio, misoprostol.[^febrasgo2025] Os critérios de inviabilidade que o mesmo protocolo adota para o abortamento retido são os ultrassonográficos.[^febrasgo2025] A edição de 2021 já enfatizava o exame pélvico para definir a forma clínica.[^febrasgo]
+- **FEBRASGO:** o toque continua no centro do diagnóstico. No fluxograma do protocolo de 2025, depois do β-hCG positivo, o colo pérvio leva ao diagnóstico de abortamento inevitável, e só o colo impérvio segue para a USG transvaginal. No abortamento incompleto, o colo pérvio indica aspiração ou curetagem, e o impérvio, misoprostol.[^febrasgo2025] Os critérios de inviabilidade que o mesmo protocolo adota para o abortamento retido são os ultrassonográficos.[^febrasgo2025] A edição de 2021 já enfatizava o exame pélvico para definir a forma clínica.[^febrasgo]
 - **NICE:** não recomenda o exame especular ou bimanual de rotina e oferece USG transvaginal a toda paciente.[^nice] Ainda assim, considera alguns achados do exame (dor à mobilização do colo, dor pélvica ou anexial) sinais de suspeita de gestação ectópica que exigem avaliação urgente.[^nice]
 
 A evidência a favor de dispensar o toque vem de serviços em que a USG estava disponível. Onde ela falta, o exame clínico continua sendo a principal ferramenta de triagem. É a situação do HES nas horas sem USG (ver No HES).

@@ -110,6 +110,8 @@ class Conversor:
         out.append('| ' + ' | '.join(inline(c, True) for c in b['cabecalho']) + ' |')
         out.append('|' + '---|' * ncol)
         for ln in linhas:
+            if isinstance(ln, list) and len(ln) == 1 and isinstance(ln[0], dict):
+                ln = ln[0]                      # mesma forma aceita pelo gerar_protocolo.py
             if isinstance(ln, dict) and 'mesclada' in ln:
                 out.append('| ' + ' | '.join([f'**{inline(ln["mesclada"], True)}**'] + [''] * (ncol - 1)) + ' |')
             else:

@@ -5,7 +5,7 @@ aliases: [Aborto infectado, Abortamento séptico]
 descricao: Abortamento com infecção intrauterina; reconhecimento, estabilização, antibioticoterapia e esvaziamento.
 tags: [Infecção, Urgência, Primeiro trimestre]
 publicado: 05/11/2026
-atualizado: 05/11/2026
+atualizado: 15/12/2026
 revisado_por: Karl Richard Busse Filho
 ---
 
@@ -21,7 +21,7 @@ Nesses casos, o exame especular orienta a conduta imediata, e a ultrassonografia
 
 ## Tratamento
 
-A FEBRASGO recomenda o esquema abaixo, adotado pelo HES:[^febrasgo] [[Perda gestacional precoce#quadro-4|protocolo, Quadro 4]]
+O HES adota o esquema da edição de 2021 do protocolo da FEBRASGO:[^febrasgo] [[Perda gestacional precoce#quadro-4|protocolo, Quadro 4]]
 
 1. **Medidas gerais:** jejum, oxigênio, acesso venoso calibroso, cristaloide e analgesia.
 2. **Antibioticoterapia precoce:**
@@ -29,7 +29,10 @@ A FEBRASGO recomenda o esquema abaixo, adotado pelo HES:[^febrasgo] [[Perda gest
     - **Casos graves:** associar ampicilina ou penicilina.
     - **Substituição:** a clindamicina pode ser trocada por metronidazol.
     - **Duração:** manter a via endovenosa até 48 horas afebril.
-3. **Esvaziamento uterino** logo após o início do antibiótico e a estabilização hemodinâmica. Na sepse ou no sangramento intenso, o esvaziamento mecânico é a primeira escolha, de preferência por [[aspiração intrauterina]].[^febrasgo][^oms]
+3. **Esvaziamento uterino** logo após o início do antibiótico e a estabilização hemodinâmica. Na sepse ou no sangramento intenso, o esvaziamento mecânico é a primeira escolha, de preferência por [[aspiração intrauterina]].[^febrasgo2025][^oms]
+
+> [!note] Doses na edição de 2025 da FEBRASGO
+> A edição de 2025 mudou o esquema: clindamicina 600 mg EV de 6/6 h (ou metronidazol 500 mg EV de 8/8 h) associada a gentamicina 3 a 5 mg/kg/dia. Sem resposta, acrescenta-se ampicilina 1 g EV de 6/6 h ou penicilina 5.000.000 UI EV de 6/6 h. A via endovenosa é mantida por 48 horas após o último pico febril e a melhora clínica.[^febrasgo2025] O protocolo do HES segue as doses da edição de 2021.
 
 ## Profilaxia não é tratamento
 
@@ -37,7 +40,7 @@ A [[Antibioticoprofilaxia no esvaziamento uterino|antibioticoprofilaxia]] em dos
 
 ## No HES
 
-O protocolo [[Perda gestacional precoce]] segue o esquema da FEBRASGO ([[Perda gestacional precoce#4.3. Urgência|item 4.3]] e [[Perda gestacional precoce#quadro-4|Quadro 4]]):
+O protocolo [[Perda gestacional precoce]] segue o esquema da edição de 2021 da FEBRASGO ([[Perda gestacional precoce#4.3. Urgência|item 4.3]] e [[Perda gestacional precoce#quadro-4|Quadro 4]]):
 
 - **Antibiótico primeiro:** a antibioticoterapia começa antes do esvaziamento.
 - **Duração:** a via endovenosa é mantida até 48 horas afebril e com melhora clínica.
@@ -58,4 +61,5 @@ O protocolo [[Perda gestacional precoce]] segue o esquema da FEBRASGO ([[Perda g
 
 [^febrasgo]: Federação Brasileira das Associações de Ginecologia e Obstetrícia. Abortamento espontâneo: classificação, diagnóstico e conduta. São Paulo: FEBRASGO; 2021. (Protocolo FEBRASGO – Obstetrícia, nº 1/Comissão Nacional Especializada em Assistência ao Abortamento, Parto e Puerpério).
 [^nice]: National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management (NG126). London: NICE; 2019 [atualizado 17 jun 2026; citado 30 set 2026]. Disponível em: https://www.nice.org.uk/guidance/ng126
+[^febrasgo2025]: Federação Brasileira das Associações de Ginecologia e Obstetrícia. Abortamento espontâneo: classificação, diagnóstico e conduta. Femina. 2025;53(1):47-52. (Protocolo FEBRASGO de Obstetrícia, nº 17/Comissão Nacional Especializada em Assistência Pré-natal). doi:10.61622/0100-7254531202505
 [^oms]: World Health Organization. Abortion care guideline. Geneva: WHO; 2022.

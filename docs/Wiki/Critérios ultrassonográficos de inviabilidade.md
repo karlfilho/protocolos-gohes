@@ -9,7 +9,7 @@ atualizado: 05/11/2026
 revisado_por: Karl Richard Busse Filho
 ---
 
-Os **critérios ultrassonográficos de inviabilidade** são limiares de medida na ultrassonografia (USG) transvaginal que permitem afirmar que uma gestação intrauterina não vai evoluir. Foram definidos pela Society of Radiologists in Ultrasound (SRU) em 2013 e adotados pela FEBRASGO e pelo ACOG.[^doubilet][^febrasgo][^acog200] Foram escolhidos para ter **especificidade de 100%**: quando um critério é atingido, a perda está confirmada. Eles servem para confirmar a perda, não para excluí-la.[^kalantari]
+Os **critérios ultrassonográficos de inviabilidade** são limiares de medida na ultrassonografia (USG) transvaginal que permitem afirmar que uma gestação intrauterina não vai evoluir. Foram definidos pela Society of Radiologists in Ultrasound (SRU) em 2013 e adotados pela FEBRASGO e pelo ACOG.[^doubilet][^febrasgo2025][^acog200] Foram escolhidos para ter **especificidade de 100%**: quando um critério é atingido, a perda está confirmada. Eles servem para confirmar a perda, não para excluí-la.[^kalantari]
 
 ## Por que os critérios são estritos
 
@@ -25,7 +25,7 @@ Mesmo com critérios validados, a variabilidade entre examinadores é relevante 
 
 ## Critérios definitivos
 
-Qualquer um dos achados abaixo, na USG transvaginal, confirma a gestação inviável:[^doubilet][^febrasgo] [[Perda gestacional precoce#quadro-2|protocolo, Quadro 2]]
+Qualquer um dos achados abaixo, na USG transvaginal, confirma a gestação inviável:[^doubilet][^febrasgo2025] [[Perda gestacional precoce#quadro-2|protocolo, Quadro 2]]
 
 | Critério |
 |---|
@@ -78,7 +78,7 @@ O protocolo [[Perda gestacional precoce]] adota os critérios da SRU ([[Perda ge
 %% Referências: geradas por ferramentas/referencias.py. %%
 
 [^doubilet]: Doubilet PM, Benson CB, Bourne T, Blaivas M. Diagnostic criteria for nonviable pregnancy early in the first trimester. N Engl J Med. 2013;369(15):1443-51. doi:10.1056/NEJMra1302417
-[^febrasgo]: Federação Brasileira das Associações de Ginecologia e Obstetrícia. Abortamento espontâneo: classificação, diagnóstico e conduta. São Paulo: FEBRASGO; 2021. (Protocolo FEBRASGO – Obstetrícia, nº 1/Comissão Nacional Especializada em Assistência ao Abortamento, Parto e Puerpério).
+[^febrasgo2025]: Federação Brasileira das Associações de Ginecologia e Obstetrícia. Abortamento espontâneo: classificação, diagnóstico e conduta. Femina. 2025;53(1):47-52. (Protocolo FEBRASGO de Obstetrícia, nº 17/Comissão Nacional Especializada em Assistência Pré-natal). doi:10.61622/0100-7254531202505
 [^acog200]: American College of Obstetricians and Gynecologists. ACOG Practice Bulletin No. 200: early pregnancy loss. Obstet Gynecol. 2018;132(5):e197-207. doi:10.1097/AOG.0000000000002899
 [^kalantari]: Kalantari H, Hassen GW, Hanuscin CR, Zehtabchi S. Ultrasound measurements of gestational sac diameter and crown-rump length in intrauterine pregnancy of uncertain prognosis: a systematic review. Ultrasound. 2026. doi:10.1177/1742271X261462478
 [^nice]: National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management (NG126). London: NICE; 2019 [atualizado 17 jun 2026; citado 30 set 2026]. Disponível em: https://www.nice.org.uk/guidance/ng126

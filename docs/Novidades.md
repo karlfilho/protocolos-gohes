@@ -6,6 +6,7 @@ Publicações e revisões, da mais recente para a mais antiga. Mudança de condu
 
 ## Dezembro de 2026
 
+- **15/12/2026:** sete artigos da Wiki foram atualizados com a edição de 2025 do protocolo de abortamento espontâneo da FEBRASGO e com novos estudos: [[Abortamento espontâneo]] (ensaios PROMISE e PRISM e revisão Cochrane sobre progesterona na ameaça de abortamento), [[Abortamento infectado]] (esquema antibiótico da nova edição da FEBRASGO), [[Antibioticoprofilaxia no esvaziamento uterino]] (revisões Cochrane e escolha do antibiótico), [[Aspiração intrauterina]] (analgesia e bloqueio paracervical), [[Conduta expectante]] (taxas de resolução e ensaio MIST), [[Imunoglobulina anti-D no primeiro trimestre]] e [[Misoprostol]] (doses e apresentações da FEBRASGO). [[Critérios ultrassonográficos de inviabilidade]] passou a citar a nova edição. A conduta do HES não mudou.
 - **15/12/2026:** o artigo [[Exame pélvico na perda gestacional]] foi atualizado. A espessura endometrial de até 8 mm deixou de ser apresentada como suficiente para excluir restos ovulares: uma revisão sistemática de 2024 não encontrou limiar confiável de espessura, e o melhor preditor é o material hiperecogênico na cavidade. Entraram também a série de 1993 sobre o útero vazio à USG e o fluxograma da FEBRASGO de 2025 na divergência entre diretrizes. A conduta do HES não mudou.
 
 ## Novembro de 2026
