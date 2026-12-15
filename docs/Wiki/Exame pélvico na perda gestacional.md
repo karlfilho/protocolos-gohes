@@ -5,7 +5,7 @@ aliases: [Toque vaginal na perda gestacional, Estado do colo uterino, Colo abert
 descricao: O que o toque vaginal, o exame especular e o estado do colo acrescentam ao diagnóstico da perda gestacional precoce.
 tags: [Primeiro trimestre, Diagnóstico]
 publicado: 06/11/2026
-atualizado: 24/11/2026
+atualizado: 15/12/2026
 revisado_por: Karl Richard Busse Filho
 ---
 
@@ -82,14 +82,23 @@ As regras de repetição também importam. Com a regra mais liberal avaliada (no
 
 ### Colo aberto e restos ovulares
 
-Depois da expulsão, a pergunta muda: quem ainda tem restos na cavidade? Para ela existe medida direta. No estudo com anatomopatológico, 40 das 99 pacientes tinham restos ovulares (prevalência de 40%).[^wong] Os valores preditivos abaixo foram calculados a partir dos números publicados.
+Depois da expulsão, a pergunta muda: quem ainda tem restos na cavidade? Para ela existe medida direta. No estudo de 2002 com anatomopatológico, 40 das 99 pacientes tinham restos ovulares (prevalência de 40%).[^wong] Os valores preditivos abaixo foram calculados a partir dos números publicados.
 
 | Achado | Sensibilidade | Especificidade | VPP | VPN |
 |---|---|---|---|---|
 | Colo aberto | 65% (26/40) | 56% (33/59) | 50% (26/52) | 70% (33/47) |
 | Eco endometrial > 8 mm à USG | 100% (40/40) | 80% (47/59) | 77% (40/52) | 100% (47/47) |
 
-Metade das pacientes com colo aberto não tinha restos, e 3 em cada 10 com colo fechado tinham. A USG não deixou de identificar nenhum caso.[^wong]
+Metade das pacientes com colo aberto não tinha restos, e 3 em cada 10 com colo fechado tinham.[^wong] O desempenho da espessura endometrial, porém, não se confirmou nos estudos seguintes.
+
+Uma revisão sistemática de 2024 reuniu 11 estudos (1.567 participantes) que compararam a USG com o anatomopatológico.[^sundararajan2024]
+
+- **Espessura endometrial:** quatro estudos a avaliaram e nenhum limiar se mostrou confiável. No corte de 10 mm, a sensibilidade foi de 67% e a especificidade, de 87%, com intervalos de confiança muito largos (de 7% a 98% para a sensibilidade).
+- **Material hiperecogênico na cavidade:** foi o melhor preditor, com sensibilidade de 92% e especificidade de 84%.
+
+A espessura isolada não confirma nem exclui restos ovulares. O que orienta o diagnóstico é a imagem de material na cavidade, como no protocolo do HES [[Perda gestacional precoce#4.5. Diagnóstico ultrassonográfico|protocolo, item 4.5]].
+
+A cavidade vazia à USG também é segura para dispensar o esvaziamento. Numa série prospectiva de mulheres com abortamento clinicamente completo, 48 de 49 (98%) com útero vazio à USG se recuperaram sem curetagem. Entre as 13 com endométrio espessado ou imagem de restos, 9 (69%) tinham vilosidades coriais no material da curetagem.[^rulin1993]
 
 ## Toque vaginal e gestação ectópica
 
@@ -107,7 +116,7 @@ A suspeita de ectópica fica fora do protocolo de perda gestacional: a paciente 
 
 ## Divergência entre diretrizes
 
-- **FEBRASGO:** enfatiza o exame pélvico para definir a forma clínica do abortamento.[^febrasgo]
+- **FEBRASGO:** o toque continua no centro do diagnóstico. No fluxograma do protocolo de 2024, depois do β-hCG positivo, o colo pérvio leva ao diagnóstico de abortamento inevitável, e só o colo impérvio segue para a USG transvaginal. No abortamento incompleto, o colo pérvio indica aspiração ou curetagem, e o impérvio, misoprostol.[^febrasgo2025] Os critérios de inviabilidade que o mesmo protocolo adota para o abortamento retido são os ultrassonográficos.[^febrasgo2025] A edição de 2021 já enfatizava o exame pélvico para definir a forma clínica.[^febrasgo]
 - **NICE:** não recomenda o exame especular ou bimanual de rotina e oferece USG transvaginal a toda paciente.[^nice] Ainda assim, considera alguns achados do exame (dor à mobilização do colo, dor pélvica ou anexial) sinais de suspeita de gestação ectópica que exigem avaliação urgente.[^nice]
 
 A evidência a favor de dispensar o toque vem de serviços em que a USG estava disponível. Onde ela falta, o exame clínico continua sendo a principal ferramenta de triagem. É a situação do HES nas horas sem USG (ver No HES).
@@ -120,7 +129,7 @@ O exame especular mantém funções que a USG não substitui. No HES, ele é fei
 - identificar lesões cervicais ou vaginais;
 - identificar material no canal cervical, que pode ser removido.
 
-Na urgência (sangramento intenso, instabilidade ou suspeita de infecção), ele orienta a conduta imediata, e a USG não deve atrasar o tratamento.[^febrasgo][^nice] [[Perda gestacional precoce#4.3. Urgência|protocolo, item 4.3]]
+Na urgência (sangramento intenso, instabilidade ou suspeita de infecção), ele orienta a conduta imediata, e a USG não deve atrasar o tratamento.[^febrasgo2025][^nice] [[Perda gestacional precoce#4.3. Urgência|protocolo, item 4.3]]
 
 ## No HES
 
@@ -156,6 +165,9 @@ O protocolo [[Perda gestacional precoce]] diverge da FEBRASGO ([[Perda gestacion
 [^hasan2009]: Hasan R, Baird DD, Herring AH, Olshan AF, Jonsson Funk ML, Hartmann KE. Association between first-trimester vaginal bleeding and miscarriage. Obstet Gynecol. 2009;114(4):860-7. doi:10.1097/AOG.0b013e3181b79796
 [^preisler]: Preisler J, Kopeika J, Ismail L, Vathanan V, Farren J, Abdallah Y, et al. Defining safe criteria to diagnose miscarriage: prospective observational multicentre study. BMJ. 2015:h4579. doi:10.1136/bmj.h4579
 [^kalantari]: Kalantari H, Hassen GW, Hanuscin CR, Zehtabchi S. Ultrasound measurements of gestational sac diameter and crown-rump length in intrauterine pregnancy of uncertain prognosis: a systematic review. Ultrasound. 2026. doi:10.1177/1742271X261462478
+[^sundararajan2024]: Sundararajan S, Roy S, Polanski LT. The accuracy of ultrasound scan in diagnosing retained products of conception: a systematic review and meta-analysis. Am J Obstet Gynecol. 2024;230(5):512-31.e3. doi:10.1016/j.ajog.2023.11.1243
+[^rulin1993]: Rulin MC, Bornstein SG, Campbell JD. The reliability of ultrasonography in the management of spontaneous abortion, clinically thought to be complete: a prospective study. Am J Obstet Gynecol. 1993;168(1):12-5. doi:10.1016/S0002-9378(12)90877-7
 [^crochet]: Crochet JR, Bastian LA, Chireau MV. Does this woman have an ectopic pregnancy?: the rational clinical examination systematic review. JAMA. 2013;309(16):1722-9. doi:10.1001/jama.2013.3914
+[^febrasgo2025]: Federação Brasileira das Associações de Ginecologia e Obstetrícia. Abortamento espontâneo: classificação, diagnóstico e conduta. Femina. 2025;53(1):47-52. (Protocolo FEBRASGO de Obstetrícia, nº 17/Comissão Nacional Especializada em Assistência Pré-natal). doi:10.61622/0100-7254531202505
 [^febrasgo]: Federação Brasileira das Associações de Ginecologia e Obstetrícia. Abortamento espontâneo: classificação, diagnóstico e conduta. São Paulo: FEBRASGO; 2021. (Protocolo FEBRASGO – Obstetrícia, nº 1/Comissão Nacional Especializada em Assistência ao Abortamento, Parto e Puerpério).
 [^nice]: National Institute for Health and Care Excellence. Ectopic pregnancy and miscarriage: diagnosis and initial management (NG126). London: NICE; 2019 [atualizado 17 jun 2026; citado 30 set 2026]. Disponível em: https://www.nice.org.uk/guidance/ng126

@@ -4,6 +4,10 @@ title: Novidades
 
 Publicações e revisões, da mais recente para a mais antiga. Mudança de conduta, dose ou critério aparece como **revisão de conduta**; correção de texto, como **ajuste de redação**.
 
+## Dezembro de 2026
+
+- **15/12/2026:** o artigo [[Exame pélvico na perda gestacional]] foi atualizado. A espessura endometrial de até 8 mm deixou de ser apresentada como suficiente para excluir restos ovulares: uma revisão sistemática de 2024 não encontrou limiar confiável de espessura, e o melhor preditor é o material hiperecogênico na cavidade. Entraram também a série de 1993 sobre o útero vazio à USG e o fluxograma da FEBRASGO de 2025 na divergência entre diretrizes. A conduta do HES não mudou.
+
 ## Novembro de 2026
 
 - **24/11/2026:** o artigo [[Exame pélvico na perda gestacional]] foi ampliado com as medidas de acurácia do toque: sensibilidade e especificidade do colo aberto, valor preditivo positivo em diferentes prevalências (com exemplo em frequências naturais), comparação com os critérios ultrassonográficos, valores preditivos para restos ovulares e razões de verossimilhança dos achados do toque na suspeita de ectópica. A conduta do HES não mudou.
