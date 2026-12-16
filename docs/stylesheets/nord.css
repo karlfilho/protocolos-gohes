@@ -128,6 +128,23 @@
 [data-md-color-primary="natal"] .md-typeset .grid.cards > ul > li:hover { border-color: var(--natal-ouro); }
 [data-md-color-primary="natal"] .md-search__form { background-color: rgba(251, 245, 233, .14); }
 
+/* luzinhas de Natal no alto do cabeçalho (decorativas; piscam devagar, param com "reduzir movimento") */
+[data-md-color-primary="natal"] .md-header::before,
+[data-md-color-primary="natal"] .md-header::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 22px;
+  background-repeat: repeat-x; background-size: 160px 22px; pointer-events: none; z-index: 0;
+}
+[data-md-color-primary="natal"] .md-header::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%2222%22 viewBox=%220 0 160 22%22%3E%3Cpath d=%22M0 2 Q20 8 40 2 T80 2 T120 2 T160 2%22 fill=%22none%22 stroke=%22%230B2017%22 stroke-width=%221.3%22/%3E%3Crect x=%2218.4%22 y=%224.6%22 width=%223.2%22 height=%223%22 rx=%22.6%22 fill=%22%232B2B2B%22/%3E%3Cellipse cx=%2220%22 cy=%2211.6%22 rx=%223%22 ry=%224.4%22 fill=%22%23E5383B%22/%3E%3Cellipse cx=%2219%22 cy=%2210%22 rx=%22.8%22 ry=%221.5%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%2258.4%22 y=%224.6%22 width=%223.2%22 height=%223%22 rx=%22.6%22 fill=%22%232B2B2B%22/%3E%3Cellipse cx=%2260%22 cy=%2211.6%22 rx=%223%22 ry=%224.4%22 fill=%22%23F4C542%22/%3E%3Cellipse cx=%2259%22 cy=%2210%22 rx=%22.8%22 ry=%221.5%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%2298.4%22 y=%224.6%22 width=%223.2%22 height=%223%22 rx=%22.6%22 fill=%22%232B2B2B%22/%3E%3Cellipse cx=%22100%22 cy=%2211.6%22 rx=%223%22 ry=%224.4%22 fill=%22%2343A047%22/%3E%3Cellipse cx=%2299%22 cy=%2210%22 rx=%22.8%22 ry=%221.5%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3Crect x=%22138.4%22 y=%224.6%22 width=%223.2%22 height=%223%22 rx=%22.6%22 fill=%22%232B2B2B%22/%3E%3Cellipse cx=%22140%22 cy=%2211.6%22 rx=%223%22 ry=%224.4%22 fill=%22%234C8DF6%22/%3E%3Cellipse cx=%22139%22 cy=%2210%22 rx=%22.8%22 ry=%221.5%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3C/svg%3E"); }
+[data-md-color-primary="natal"] .md-header::after { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%2222%22 viewBox=%220 0 160 22%22%3E%3Ccircle cx=%2220%22 cy=%2211.6%22 r=%228%22 fill=%22%23FF7B7E%22 fill-opacity=%22.35%22/%3E%3Cellipse cx=%2220%22 cy=%2211.6%22 rx=%223%22 ry=%224.4%22 fill=%22%23FF7B7E%22/%3E%3Ccircle cx=%22100%22 cy=%2211.6%22 r=%228%22 fill=%22%237FD483%22 fill-opacity=%22.35%22/%3E%3Cellipse cx=%22100%22 cy=%2211.6%22 rx=%223%22 ry=%224.4%22 fill=%22%237FD483%22/%3E%3C/svg%3E"); animation: natal-pisca 2.4s steps(1) infinite; }
+@keyframes natal-pisca {
+  0%   { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%2222%22 viewBox=%220 0 160 22%22%3E%3Ccircle cx=%2220%22 cy=%2211.6%22 r=%228%22 fill=%22%23FF7B7E%22 fill-opacity=%22.35%22/%3E%3Cellipse cx=%2220%22 cy=%2211.6%22 rx=%223%22 ry=%224.4%22 fill=%22%23FF7B7E%22/%3E%3Ccircle cx=%22100%22 cy=%2211.6%22 r=%228%22 fill=%22%237FD483%22 fill-opacity=%22.35%22/%3E%3Cellipse cx=%22100%22 cy=%2211.6%22 rx=%223%22 ry=%224.4%22 fill=%22%237FD483%22/%3E%3C/svg%3E"); }
+  50%  { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%2222%22 viewBox=%220 0 160 22%22%3E%3Ccircle cx=%2260%22 cy=%2211.6%22 r=%228%22 fill=%22%23FFE08A%22 fill-opacity=%22.35%22/%3E%3Cellipse cx=%2260%22 cy=%2211.6%22 rx=%223%22 ry=%224.4%22 fill=%22%23FFE08A%22/%3E%3Ccircle cx=%22140%22 cy=%2211.6%22 r=%228%22 fill=%22%238DB8FF%22 fill-opacity=%22.35%22/%3E%3Cellipse cx=%22140%22 cy=%2211.6%22 rx=%223%22 ry=%224.4%22 fill=%22%238DB8FF%22/%3E%3C/svg%3E"); }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-md-color-primary="natal"] .md-header::after { animation: none; }
+}
+[data-md-color-primary="natal"] .md-header__inner { position: relative; z-index: 1; padding-top: .35rem; }
+
 /* Tokyo Night */
 [data-md-color-scheme="slate"][data-md-color-primary="tokyo"] {
   --md-hue: 235;

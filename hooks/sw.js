@@ -1,10 +1,12 @@
 /* Cache para uso sem rede. Gerado por hooks/wiki.py a cada build: não edite site/sw.js.
    Páginas: rede primeiro (sempre a versão mais nova); sem rede, a última cópia guardada.
-   Demais arquivos: a cópia guardada na hora, atualizada em segundo plano. */
+   CSS, JS e JSON do site (nome fixo, mudam a cada publicação): também rede primeiro.
+   Arquivos que não mudam de conteúdo (assets do Material com hash, fontes, imagens, PDF):
+   a cópia guardada na hora, atualizada em segundo plano. */
 const VERSAO = '__VERSAO__';
 const PRECARGA = __PRECARGA__;
 const CACHE_PAGINAS = 'paginas-' + VERSAO;
-const CACHE_ARQUIVOS = 'arquivos';
+const CACHE_ARQUIVOS = 'arquivos-v2';   // 'arquivos' (v1) servia CSS antigo: é apagado no activate
 const ESPERA_REDE = 4000;   // ms; rede lenta do hospital → cai para a cópia guardada
 
 self.addEventListener('install', (e) => {
@@ -19,7 +21,7 @@ self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
       .then((nomes) => Promise.all(nomes
-        .filter((n) => n.startsWith('paginas-') && n !== CACHE_PAGINAS)
+        .filter((n) => (n.startsWith('paginas-') && n !== CACHE_PAGINAS) || n === 'arquivos')
         .map((n) => caches.delete(n))))
       .then(() => self.clients.claim())
   );
@@ -54,6 +56,23 @@ async function pagina(req) {
   }
 }
 
+async function redePrimeiro(req) {
+  const cache = await caches.open(CACHE_ARQUIVOS);
+  const rede = fetch(req).then((r) => {
+    if (r.ok) cache.put(req, r.clone());
+    return r;
+  });
+  try {
+    return await comPrazo(rede, ESPERA_REDE);
+  } catch (_) {
+    const guardado = await caches.match(req, { ignoreSearch: true });
+    if (guardado) return guardado;
+    return rede;
+  }
+}
+
+const ESTAVEL = /\/assets\/|\/fontes\/|\.pdf$/i;   // nomes com hash, fontes e PDF com a revisão no nome
+
 async function arquivo(req) {
   const cache = await caches.open(CACHE_ARQUIVOS);
   const guardado = await caches.match(req);
@@ -70,5 +89,6 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin || !url.pathname.startsWith(new URL(self.registration.scope).pathname)) return;
   if (req.mode === 'navigate') e.respondWith(pagina(req));
-  else e.respondWith(arquivo(req));
+  else if (ESTAVEL.test(url.pathname)) e.respondWith(arquivo(req));
+  else e.respondWith(redePrimeiro(req));
 });
