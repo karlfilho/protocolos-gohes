@@ -5,7 +5,8 @@ copyright: >
   Coordenação Médica de Tocoginecologia — Hospital Estadual de Sumaré ·
   Material de apoio: não substitui o julgamento clínico ·
   <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br">CC BY-NC 4.0</a> ·
-  <a href="mailto:karl.filho@funcamp.unicamp.br">Fale conosco</a>
+  <a href="/protocolos-gohes/sobre/">Sobre</a> ·
+  <a href="/protocolos-gohes/fale-conosco/">Fale conosco</a>
 
 docs_dir: docs
 edit_uri: ""
@@ -13,14 +14,15 @@ exclude_docs: |
   _modelos/
 draft_docs: |
   Para revisar/
+not_in_nav: |               # ficam no rodapé, fora das abas
+  /Sobre.md
+  /Fale conosco.md
 
 theme:
   name: material
   custom_dir: overrides
   language: pt-BR
-  font:
-    text: Inter
-    code: JetBrains Mono
+  font: false                  # Inter e JetBrains Mono servidas pelo próprio site (docs/fontes), sem Google Fonts
   icon:
     logo: material/book-open-page-variant
   favicon: arquivos/favicon.svg
@@ -79,10 +81,15 @@ extra_javascript:
   - javascripts/questoes.js
   - javascripts/textos.js
   - javascripts/acessibilidade.js
+  - javascripts/offline.js
 
 extra:
   generator: false
-  ordem_menu: [Para revisar, index, Protocolos, Textos-padrão, Fluxos, Ferramentas, Treinamento, Wiki, Questões, Novidades, Sobre, Fale conosco]
+  ordem_menu: [Para revisar, index, Protocolos, Prontuário e fluxos, Ferramentas, Treinamento, Wiki, Questões, Novidades]
+  agrupar_menu:                # aba que reúne seções pequenas; desfaça quando elas crescerem
+    Prontuário e fluxos: [Textos-padrão, Fluxos]   # títulos das seções no menu
+  contato: karl.filho@funcamp.unicamp.br
+  descricao_curta: Protocolos, ferramentas e wiki da Ginecologia e Obstetrícia do Hospital Estadual de Sumaré
 
 hooks:
   - hooks/wiki.py

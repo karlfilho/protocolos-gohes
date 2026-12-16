@@ -28,9 +28,19 @@ Sintaxe do Obsidian que o site entende (via `hooks/wiki.py`):
 - `> [!warning] Título`: callouts viram quadros coloridos (`+`/`-` = recolhível).
 - `%% comentário %%`: não aparece no site.
 - `<!-- lista: Pasta -->`: índice automático das páginas da pasta.
+- `<!-- acesso-rapido -->` (página inicial): atalhos para protocolos (e fluxograma), calculadoras, textos-padrão e fluxos.
+- `<!-- novidades: 3 -->`: as 3 entradas mais recentes de `Novidades.md`.
 - Front matter `descricao:` aparece nos índices; `aliases:` são outros nomes para os wikilinks.
 
 Um link para uma página que ainda não existe aparece com sublinhado tracejado e não quebra o build.
+
+Outros recursos do site:
+
+- **Menu:** `extra.ordem_menu` define a ordem das abas; `extra.agrupar_menu` junta seções pequenas numa aba (hoje, *Prontuário e fluxos* = Textos-padrão + Fluxos). Sobre e Fale conosco ficam fora das abas (`not_in_nav`) e aparecem no rodapé.
+- **Avisar erro nesta página:** o hook põe no fim de cada página publicada um link de e-mail para `extra.contato`, já preenchido com o nome e o endereço da página.
+- **Fontes:** Inter e JetBrains Mono são servidas de `docs/fontes/` (licença OFL), sem Google Fonts.
+- **Uso sem rede:** o hook gera `site/sw.js` a partir de `hooks/sw.js` em cada build (páginas: rede primeiro, com cópia guardada; protocolos, ferramentas, textos-padrão e fluxos pré-carregados). `javascripts/offline.js` o registra, exceto na prévia local. `docs/manifest.webmanifest` e os ícones em `arquivos/` fazem o atalho na tela inicial.
+- **Prévia ao compartilhar:** `overrides/main.html` escreve as etiquetas Open Graph (imagem `arquivos/compartilhar.png`).
 
 ## Protocolo novo ou revisado
 

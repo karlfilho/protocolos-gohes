@@ -9,6 +9,16 @@ hide:
 
 Protocolos assistenciais, materiais de treinamento e consulta rápida da equipe de Ginecologia e Obstetrícia do Hospital Estadual de Sumaré.
 
+<!-- acesso-rapido -->
+
+## Novidades recentes
+
+<!-- novidades: 3 -->
+
+[Todas as novidades](Novidades.md)
+
+## Todas as seções
+
 <div class="grid cards" markdown>
 
 -   :material-file-document-check-outline:{ .lg } **[Protocolos](Protocolos/index.md)**
@@ -59,13 +69,9 @@ Protocolos assistenciais, materiais de treinamento e consulta rápida da equipe 
 
     O que foi publicado ou revisado, do mais recente para o mais antigo.
 
--   :material-email-outline:{ .lg } **[Fale conosco](Fale conosco.md)**
-
-    ---
-
-    Sugira mudanças, peça explicações sobre um protocolo ou avise sobre um erro. Escreva para a Coordenação.
-
 </div>
+
+Dúvidas, sugestões ou um erro encontrado? Use o link **Avisar erro nesta página**, no fim de cada página, ou escreva pelo [Fale conosco](Fale conosco.md).
 
 !!! tip "Para achar algo rápido"
     Use a **busca** no topo da página (ou tecle ++slash++ no computador). Ela encontra termos dentro de todos os protocolos, quadros e tutoriais.

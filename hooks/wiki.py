@@ -16,16 +16,25 @@ O que este hook faz (nada disso altera o conteúdo das páginas):
                                                      fora do site e do git (.gitignore)
   <!-- referencias -->                             → lugar das notas de rodapé [^chave] (estilo Wikipedia)
   front matter tipo: artigo                        → linha "Publicado em / atualizado em / revisado por"
+  <!-- acesso-rapido -->                           → atalhos para protocolos, calculadoras e fluxogramas
+  <!-- novidades: N -->                            → as N entradas mais recentes de Novidades.md
+  fim de toda página publicada                     → link "Avisar erro nesta página" (e-mail já preenchido)
+  extra.agrupar_menu                               → junta seções pequenas numa aba só
+  siglas dentro de títulos                         → sem o pontilhado de <abbr>
+  fim do build                                     → sw.js (cache para uso sem rede)
 
 Link para página que ainda não existe não quebra o build: vira texto com sublinhado
 tracejado e aparece na lista "wikilinks pendentes" no fim do build.
 """
+import hashlib
 import html
+import json
 import logging
+import os
 import posixpath
 import re
 import unicodedata
-from urllib.parse import quote
+from urllib.parse import quote, urlencode
 
 from mkdocs.utils import meta as meta_util
 
@@ -39,6 +48,10 @@ YOUTUBE = re.compile(r'!\[([^\]]*)\]\((?:https?://)?(?:www\.)?(?:youtube\.com/wa
 # ![[figura.svg]] seguido da legenda em negrito ("**Figura N – …**"): a legenda vira o texto alternativo
 FIGURA_LEGENDA = re.compile(r'!\[\[([^\[\]|\n]+?\.(?:svg|png|jpe?g|gif|webp|avif))\]\](?=\s*\n(?:[ \t]*\n)*\*\*(Figura [^*\n]+)\*\*)', re.I)
 LISTA = re.compile(r'<!--\s*lista:\s*(.+?)\s*-->')
+ACESSO_RAPIDO = re.compile(r'<!--\s*acesso-rapido\s*-->')
+NOVIDADES = re.compile(r'<!--\s*novidades:\s*(\d+)\s*-->')
+TITULO_HTML = re.compile(r'(<h[1-6][^>]*>)(.*?)(</h[1-6]>)', re.S)
+ABBR = re.compile(r'<abbr[^>]*>(.*?)</abbr>', re.S)
 COMENTARIO = re.compile(r'%%.*?%%', re.S)
 
 paginas = {}        # chave minúscula (nome, alias, caminho) -> File
@@ -179,10 +192,27 @@ def on_nav(nav, config, files):
                     if t and t.replace('-', ' ') == item.title:
                         item.title = t
 
+    from mkdocs.structure.nav import Section
+    for grupo, nomes in (config['extra'].get('agrupar_menu') or {}).items():
+        membros = [i for n in nomes for i in nav.items if i.is_section and i.title == n]
+        if len(membros) < 2:
+            continue                # só agrupa quando todas as seções existem
+        sec = Section(grupo, membros)
+        for i in membros:
+            i.parent = sec
+        pos = nav.items.index(membros[0])
+        nav.items = [i for i in nav.items if i not in membros]
+        nav.items.insert(pos, sec)
+
     def posicao(item):
         nome = item.title if item.is_section else posixpath.splitext(item.file.src_uri)[0]
         return ordem.index(nome) if nome in ordem else len(ordem)
     nav.items.sort(key=posicao)
+    # "Anterior/Próximo" no rodapé seguem a ordem final do menu
+    from mkdocs.structure.nav import _add_previous_and_next_links, _get_by_type
+    from mkdocs.structure.pages import Page
+    nav.pages = _get_by_type(nav.items, Page)
+    _add_previous_and_next_links(nav.pages)
     return nav
 
 
@@ -199,7 +229,28 @@ def on_page_markdown(markdown, page, config, files):
                 '    Esta página só aparece na prévia local. Vai ao site depois da sua aprovação.\n\n') + topo
     markdown = markdown.replace('<!-- referencias -->', '///Footnotes Go Here///')
     abrev = ''.join(f'\n*[{sg}]: {sig}' for sg, sig in siglas.items())
-    return topo + markdown + rodape_backlinks(f, files) + ('\n' + abrev + '\n' if abrev else '')
+    aviso = '' if em_revisao or f.src_uri in ('index.md', 'Fale conosco.md') else avisar_erro(page, f, config)
+    return (topo + markdown + rodape_backlinks(f, files) + aviso
+            + ('\n' + abrev + '\n' if abrev else ''))
+
+
+def avisar_erro(page, f, config):
+    """E-mail já preenchido com o nome e o endereço da página. Nada é registrado pelo site."""
+    contato = config['extra'].get('contato')
+    if not contato:
+        return ''
+    url = (config.get('site_url') or '').rstrip('/') + '/' + f.url
+    assunto = f'Erro no site: {titulo(f)}'
+    corpo = (f'Página: {url}\n\nO que está errado ou confuso:\n\n\n'
+             'Não inclua dados de pacientes.')
+    href = f'mailto:{contato}?' + urlencode({'subject': assunto, 'body': corpo}, quote_via=quote)
+    return (f'\n\n<p class="avisar-erro" markdown="span">'
+            f'[:material-alert-circle-outline: Avisar erro nesta página](<{href}>)</p>\n')
+
+
+def on_page_content(html_, page, config, files):
+    """Sigla dentro de título fica sem o pontilhado (a dica continua no corpo do texto)."""
+    return TITULO_HTML.sub(lambda m: m.group(1) + ABBR.sub(r'\1', m.group(2)) + m.group(3), html_)
 
 
 def linha_datas(m, em_revisao):
@@ -214,7 +265,7 @@ def linha_datas(m, em_revisao):
     return f'<p class="artigo-datas">{" · ".join(partes)}</p>\n\n' if partes else ''
 
 
-def on_post_build(config):
+def _avisar_pendentes():
     if pendentes:
         linhas = [f'  [[{n}]] em: {", ".join(sorted(p))}' for n, p in sorted(pendentes.items())]
         log.info('wiki: wikilinks pendentes (páginas ainda não criadas):\n' + '\n'.join(linhas))
@@ -227,6 +278,8 @@ def transformar(texto, pagina, files):
     texto = YOUTUBE.sub(lambda m: youtube(m.group(2), m.group(1)), texto)
     texto = FIGURA_LEGENDA.sub(lambda m: f'![[{m.group(1)}|{m.group(2).strip()}]]', texto)
     texto = LISTA.sub(lambda m: lista(m.group(1), pagina), texto)
+    texto = ACESSO_RAPIDO.sub(lambda m: acesso_rapido(pagina), texto)
+    texto = NOVIDADES.sub(lambda m: novidades(int(m.group(1))), texto)
     return WIKILINK.sub(lambda m: wikilink(m, pagina), texto)
 
 
@@ -396,7 +449,12 @@ def cartao_protocolo(m, pagina):
     dados = [('Código', m.get('codigo')), ('Revisão', m.get('revisao')),
              ('Data da revisão', m.get('data_revisao')), ('Emissão', m.get('emissao')),
              ('Elaborado por', m.get('elaborado_por')), ('Aprovado por', m.get('aprovado_por'))]
-    celulas = ''.join(f'<div><span>{r}</span><strong>{html.escape(str(v))}</strong></div>'
+    def valor(r, v):
+        v = html.escape(str(v))
+        if r == 'Revisão':          # o histórico (transcrito do documento oficial) fica no fim da página
+            return f'<a href="#{slugify_titulo("Histórico de revisões", "-")}" title="Ver o histórico de revisões">{v}</a>'
+        return v
+    celulas = ''.join(f'<div><span>{r}</span><strong>{valor(r, v)}</strong></div>'
                       for r, v in dados if v)
     partes = [f'<div class="ficha-protocolo">{celulas}</div>', '']
     if m.get('pdf'):
@@ -416,3 +474,83 @@ def rodape_backlinks(f, files):
     links = [f'[{titulo(files.get_file_from_path(s))}]({link_relativo(f, files.get_file_from_path(s))})'
              for s in fontes]
     return ('\n\n<div class="citado-em" markdown>\n\n**Citado em:** ' + ' · '.join(links) + '\n\n</div>\n')
+
+
+# ------------------------------------------------------------------ página inicial
+def paginas_da_pasta(pasta):
+    return sorted((f for f in {id(v): v for v in paginas.values()}.values()
+                   if posixpath.dirname(f.src_uri) == pasta and not f.src_uri.endswith('index.md')),
+                  key=lambda f: titulo(f).lower())
+
+
+def acesso_rapido(pagina):
+    """Atalhos do plantão: cada protocolo (com o fluxograma), as calculadoras e os textos-padrão."""
+    blocos = []
+    prot = paginas_da_pasta('Protocolos')
+    if prot:
+        itens = []
+        for f in prot:
+            url = link_relativo(pagina, f)
+            itens.append(f'<li><a href="{url}">{html.escape(titulo(f))}</a>'
+                         f' <a class="atalho-sub" href="{url}#{slugify_titulo("5. Fluxograma", "-")}">fluxograma</a></li>')
+        blocos.append(('Protocolos', itens))
+    for pasta, rotulo in (('Ferramentas', 'Calculadoras'), ('Textos-padrão', 'Para o prontuário'),
+                          ('Fluxos', 'Fluxos')):
+        fs = paginas_da_pasta(pasta)
+        if fs:
+            blocos.append((rotulo, [f'<li><a href="{link_relativo(pagina, f)}">{html.escape(titulo(f))}</a></li>'
+                                    for f in fs]))
+    if not blocos:
+        return ''
+    out = ['<nav class="acesso-rapido" aria-label="Acesso rápido">']
+    for rotulo, itens in blocos:
+        out.append(f'<div><h2 class="acesso-titulo">{rotulo}</h2><ul>{"".join(itens)}</ul></div>')
+    out.append('</nav>')
+    return '\n'.join(out)
+
+
+def novidades(n):
+    """As n primeiras entradas (as mais recentes) de Novidades.md, como lista."""
+    f = paginas.get('novidades')
+    if f is None:
+        return ''
+    corpo = f.content_string
+    itens = re.findall(r'^- (.+)$', corpo, re.M)[:n]
+    if not itens:
+        return ''
+    return ('<div class="novidades-recentes" markdown="1">\n\n'
+            + '\n'.join(f'- {i}' for i in itens)
+            + '\n\n</div>')
+
+
+# ------------------------------------------------------------------ uso sem rede
+def on_post_build(config):
+    _avisar_pendentes()
+    escrever_service_worker(config)
+
+
+def escrever_service_worker(config):
+    """sw.js na raiz do site: guarda as páginas abertas e pré-carrega protocolos e ferramentas.
+    A versão muda a cada build, e o navegador troca o cache antigo sozinho."""
+    site = config['site_dir']
+    precarga = ['./']
+    for pasta in ('protocolos', 'ferramentas', 'textos-padrao', 'fluxos'):
+        raiz = os.path.join(site, pasta)
+        for dirpath, _, nomes in os.walk(raiz):
+            if 'index.html' in nomes:
+                rel = os.path.relpath(dirpath, site).replace(os.sep, '/')
+                precarga.append(rel + '/')
+    for nome in sorted(os.listdir(os.path.join(site, 'arquivos'))):
+        if nome.endswith(('.pdf', '.svg')) and not nome.startswith('compartilhar'):
+            precarga.append('arquivos/' + nome)
+    h = hashlib.sha1()
+    for dirpath, _, nomes in sorted(os.walk(site)):
+        for nome in sorted(nomes):
+            if nome.endswith(('.html', '.css', '.js', '.json')) and nome != 'sw.js':
+                with open(os.path.join(dirpath, nome), 'rb') as arq:
+                    h.update(arq.read())
+    modelo = open(os.path.join(os.path.dirname(__file__), 'sw.js'), encoding='utf-8').read()
+    texto = (modelo.replace('__VERSAO__', h.hexdigest()[:12])
+                   .replace('__PRECARGA__', json.dumps(sorted(set(precarga)), ensure_ascii=False)))
+    with open(os.path.join(site, 'sw.js'), 'w', encoding='utf-8') as arq:
+        arq.write(texto)

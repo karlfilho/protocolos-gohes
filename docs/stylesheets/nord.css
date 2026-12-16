@@ -9,6 +9,23 @@
   --nord11: #BF616A; --nord12: #D08770; --nord13: #EBCB8B; --nord14: #A3BE8C; --nord15: #B48EAD;
 }
 
+/* ---------- fontes servidas pelo próprio site (sem Google Fonts) — licença OFL em fontes/ ---------- */
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url("../fontes/inter-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url("../fontes/inter-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Inter"; font-style: italic; font-weight: 100 900; font-display: swap;
+  src: url("../fontes/inter-latin-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Inter"; font-style: italic; font-weight: 100 900; font-display: swap;
+  src: url("../fontes/inter-latin-ext-italic.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 100 800; font-display: swap;
+  src: url("../fontes/jetbrains-mono-latin.woff2") format("woff2"); }
+:root { --md-text-font: "Inter"; --md-code-font: "JetBrains Mono"; }
+
 /* ---------- temas: Nord e Catppuccin Latte (claros), Tokyo Night e Retro 82 (escuros) ----------
    O Material aplica data-md-color-scheme (default/slate) e data-md-color-primary (nome do tema).
    Tokens próprios: --cartao-*, --tabela-*, --pendente e as cores semânticas --c-* (quadros, etiquetas). */
@@ -195,7 +212,7 @@
 
 /* ---------- ficha do protocolo ---------- */
 .ficha-protocolo {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .1rem;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: .1rem;   /* 6 campos: 3 × 2, sem célula vazia */
   background: var(--cartao-borda); border: 1px solid var(--cartao-borda);
   border-radius: 8px; overflow: hidden; margin: 0 0 1.2em;
 }
@@ -203,6 +220,7 @@
 .ficha-protocolo span { display: block; font-size: .68rem; text-transform: uppercase;
                         letter-spacing: .05em; color: var(--md-default-fg-color--light); }
 .ficha-protocolo strong { font-size: .85rem; font-weight: 600; }
+.ficha-protocolo strong a { color: inherit; text-decoration: underline dotted; text-underline-offset: .2em; }
 
 .md-typeset .md-button { font-size: .8rem; padding: .45em 1.1em; border-radius: 6px; }
 
@@ -225,10 +243,38 @@
                             border: 0; border-radius: 8px; }
 .md-typeset video { width: 100%; border-radius: 8px; }
 
+/* ---------- página inicial: acesso rápido e novidades ---------- */
+.md-typeset .acesso-rapido {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .8rem 1.6rem;
+  border: 1px solid var(--cartao-borda); border-left: 4px solid var(--md-typeset-a-color);
+  border-radius: 10px; background: var(--cartao-bg); padding: 1rem 1.3rem; margin: 1.2em 0 1.6em;
+}
+.md-typeset .acesso-rapido .acesso-titulo {
+  font-size: .68rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 600;
+  color: var(--md-default-fg-color--light); margin: 0 0 .4em; padding: 0; border: 0;
+}
+.md-typeset .acesso-rapido ul { list-style: none; margin: 0; padding: 0; }
+.md-typeset .acesso-rapido li { margin: 0 0 .35em; padding: 0; line-height: 1.4; }
+.md-typeset .acesso-rapido a { font-weight: 600; }
+.md-typeset .acesso-rapido a.atalho-sub {
+  font-weight: 500; font-size: .72rem; margin-left: .3em; white-space: nowrap;
+  padding: .05em .5em; border-radius: 99px; background: var(--tabela-cab); text-decoration: none;
+}
+.md-typeset .novidades-recentes ul { margin-left: 0; padding: 0; list-style: none; }
+.md-typeset .novidades-recentes li {
+  margin: 0 0 .6em; padding-left: .8em; border-left: 2px solid var(--cartao-borda);
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+}
+
+/* ---------- aviso de erro no fim da página ---------- */
+.md-typeset .avisar-erro { font-size: .74rem; margin-top: 2.5em; }
+.md-typeset .avisar-erro a { color: var(--md-default-fg-color--light); }
+.md-typeset .avisar-erro a:hover { color: var(--md-typeset-a-color); }
+
 /* ---------- impressão ---------- */
 @media print {
   .md-typeset { font-size: 11pt; }
-  .citado-em, .md-typeset .md-button { display: none; }
+  .citado-em, .md-typeset .md-button, .md-typeset .avisar-erro { display: none; }
 }
 
 @media screen and (max-width: 44.9375em) {

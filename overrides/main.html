@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{#- Atalho na tela inicial (manifesto + ícones) e prévia ao compartilhar o link (Open Graph). -#}
+{% block extrahead %}
+  {%- set titulo_pag = page.title if page and page.title and not page.is_homepage else config.site_name -%}
+  {%- set desc = (page.meta.descricao if page and page.meta and page.meta.descricao else config.extra.descricao_curta) -%}
+  {%- set site = config.site_url | d("", true) -%}
+  <link rel="manifest" href="{{ 'manifest.webmanifest' | url }}">
+  <link rel="apple-touch-icon" href="{{ 'arquivos/apple-touch-icon.png' | url }}">
+  <meta name="theme-color" content="#2E3440">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ titulo_pag | striptags | e }}">
+  <meta property="og:description" content="{{ desc | e }}">
+  {% if page and page.canonical_url %}<meta property="og:url" content="{{ page.canonical_url }}">{% endif %}
+  <meta property="og:image" content="{{ site }}arquivos/compartilhar.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ config.site_name }}">
+  <meta name="twitter:card" content="summary_large_image">
+{% endblock %}
