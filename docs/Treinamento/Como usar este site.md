@@ -34,7 +34,7 @@ Depois da primeira visita, os protocolos, as calculadoras, os textos-padrão e o
 
 ## Tema
 
-O ícone de paleta no topo abre o menu de temas. *Automático* segue o modo claro ou escuro do aparelho. Os temas claros são Nord, Catppuccin Latte e Natal, e os escuros, Tokyo Night e Retro 82. No plantão noturno, um tema escuro cansa menos a vista.
+O ícone de paleta no topo abre o menu de temas. *Automático* segue o modo claro ou escuro do aparelho. Os temas claros são Nord, Catppuccin Latte e, de 1º de dezembro a 6 de janeiro, Natal; os escuros, Tokyo Night e Retro 82. No plantão noturno, um tema escuro cansa menos a vista.
 
 ## Encontrou um erro?
 

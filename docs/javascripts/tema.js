@@ -12,7 +12,7 @@
 
     function marcar() {
       const atual = radios.findIndex((r) => r.checked);
-      itens.forEach((b, i) => b.setAttribute('aria-pressed', String(i === atual)));
+      itens.forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.tema === atual)));
     }
     function abrir(sim) {
       lista.hidden = !sim;
@@ -41,11 +41,32 @@
       const chave = Object.keys(localStorage).find((k) => k.endsWith('__palette'));
       const salvo = chave && JSON.parse(localStorage.getItem(chave));
       if (salvo && salvo.color && salvo.color.primary === 'custom') {
-        const destino = salvo.color.media === '(prefers-color-scheme)' ? 0 : salvo.color.scheme === 'slate' ? 3 : 1;
+        const nome = salvo.color.media === '(prefers-color-scheme)' ? null : salvo.color.scheme === 'slate' ? 'tokyo' : 'nord';
+        const destino = nome ? radios.findIndex((r) => r.dataset.mdColorPrimary === nome) : 0;
         if (radios[destino]) radios[destino].click();
       }
     } catch (e) { /* armazenamento indisponível: nada a migrar */ }
+    temporada();
     marcar();
+
+    /* Tema Natal: só de 1º/12 a 6/1. Fora disso some do menu, e quem estava nele volta ao automático. */
+    function temporada() {
+      const hoje = new Date();
+      const natal = hoje.getMonth() === 11 || (hoje.getMonth() === 0 && hoje.getDate() <= 6);
+      const i = radios.findIndex((r) => r.dataset.mdColorPrimary === 'natal');
+      if (i < 0 || natal) return;
+      const item = itens[i];
+      if (item && item.parentElement) item.parentElement.hidden = true;
+      itens.splice(i, 1);
+      /* o Material aplica o tema salvo depois deste script: confere no próximo ciclo */
+      setTimeout(() => {
+        if (document.body.getAttribute('data-md-color-primary') === 'natal' && radios[0]) {
+          radios[0].checked = false;
+          radios[0].click();
+          marcar();
+        }
+      }, 0);
+    }
   }
   if (typeof document$ !== 'undefined') document$.subscribe(iniciar);
   else document.addEventListener('DOMContentLoaded', iniciar);
