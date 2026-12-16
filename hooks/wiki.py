@@ -18,6 +18,7 @@ O que este hook faz (nada disso altera o conteúdo das páginas):
   front matter tipo: artigo                        → linha "Publicado em / atualizado em / revisado por"
   <!-- acesso-rapido -->                           → atalhos para protocolos, calculadoras e fluxogramas
   <!-- novidades: N -->                            → as N entradas mais recentes de Novidades.md
+  <!-- artigo-sugerido -->                         → artigo da Wiki sorteado a cada visita (javascripts/sugerido.js)
   fim de toda página publicada                     → link "Avisar erro nesta página" (e-mail já preenchido)
   extra.agrupar_menu                               → junta seções pequenas numa aba só
   siglas dentro de títulos                         → sem o pontilhado de <abbr>
@@ -50,6 +51,7 @@ FIGURA_LEGENDA = re.compile(r'!\[\[([^\[\]|\n]+?\.(?:svg|png|jpe?g|gif|webp|avif
 LISTA = re.compile(r'<!--\s*lista:\s*(.+?)\s*-->')
 ACESSO_RAPIDO = re.compile(r'<!--\s*acesso-rapido\s*-->')
 NOVIDADES = re.compile(r'<!--\s*novidades:\s*(\d+)\s*-->')
+SUGERIDO = re.compile(r'<!--\s*artigo-sugerido\s*-->')
 TITULO_HTML = re.compile(r'(<h[1-6][^>]*>)(.*?)(</h[1-6]>)', re.S)
 ABBR = re.compile(r'<abbr[^>]*>(.*?)</abbr>', re.S)
 COMENTARIO = re.compile(r'%%.*?%%', re.S)
@@ -280,6 +282,7 @@ def transformar(texto, pagina, files):
     texto = LISTA.sub(lambda m: lista(m.group(1), pagina), texto)
     texto = ACESSO_RAPIDO.sub(lambda m: acesso_rapido(pagina), texto)
     texto = NOVIDADES.sub(lambda m: novidades(int(m.group(1))), texto)
+    texto = SUGERIDO.sub(lambda m: artigo_sugerido(pagina), texto)
     return WIKILINK.sub(lambda m: wikilink(m, pagina), texto)
 
 
@@ -554,3 +557,44 @@ def escrever_service_worker(config):
                    .replace('__PRECARGA__', json.dumps(sorted(set(precarga)), ensure_ascii=False)))
     with open(os.path.join(site, 'sw.js'), 'w', encoding='utf-8') as arq:
         arq.write(texto)
+
+
+# ------------------------------------------------------------------ artigo sugerido
+def texto_simples(md):
+    """Primeiro parágrafo do artigo em texto puro: sem links, negrito, notas nem siglas marcadas."""
+    md = re.sub(r'\[\^[^\]]+\]', '', md)                                   # notas de rodapé
+    md = WIKILINK.sub(lambda m: separar(m.group(2))[2] or separar(m.group(2))[0], md)
+    md = re.sub(r'\[([^\]]+)\]\([^)]*\)(\{[^}]*\})?', r'\1', md)            # links markdown
+    md = re.sub(r'[*_]{1,3}([^*_]+)[*_]{1,3}', r'\1', md)
+    md = re.sub(r'==([^=]+)==', r'\1', md)
+    return re.sub(r'\s+', ' ', md).strip()
+
+
+def resumo_artigo(f, limite=320):
+    corpo = COMENTARIO.sub('', meta_util.get_data(f.content_string)[0])
+    for bloco in re.split(r'\n\s*\n', corpo):
+        b = bloco.strip()
+        if b and not b.startswith(('#', '>', '|', '!', '-', '<', '%')):
+            t = texto_simples(b)
+            if len(t) > limite:
+                t = t[:limite].rsplit(' ', 1)[0].rstrip(',;:') + '…'
+            return t
+    return metas.get(f.src_uri, {}).get('descricao', '')
+
+
+def artigo_sugerido(pagina):
+    arts = [f for f in paginas_da_pasta('Wiki')
+            if metas.get(f.src_uri, {}).get('tipo') == 'artigo' and f.src_uri != 'Wiki/Siglas.md']
+    if not arts:
+        return ''
+    from mkdocs.utils import get_relative_url
+    # HTML puro não passa pela conversão de links do MkDocs: endereço final da página
+    dados = [{'t': titulo(f), 'u': get_relative_url(f.url, pagina.url), 'r': resumo_artigo(f)} for f in arts]
+    primeiro = dados[0]
+    js = json.dumps(dados, ensure_ascii=False).replace('</', '<\\/')
+    return (f'<div class="artigo-sugerido" aria-live="polite">'
+            f'<p class="sugerido-titulo"><a href="{primeiro["u"]}">{html.escape(primeiro["t"])}</a></p>'
+            f'<p class="sugerido-resumo">{html.escape(primeiro["r"])}</p>'
+            f'<p class="sugerido-acoes"><a class="sugerido-ler" href="{primeiro["u"]}">Ler o artigo</a>'
+            f'<button type="button" class="sugerido-outro" hidden>Sugerir outro</button></p>'
+            f'<script type="application/json" class="sugerido-dados">{js}</script></div>')

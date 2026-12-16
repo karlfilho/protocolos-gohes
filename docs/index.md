@@ -61,6 +61,10 @@ Protocolos assistenciais, materiais de treinamento e consulta rápida da equipe 
 
 </div>
 
+## Artigo sugerido
+
+<!-- artigo-sugerido -->
+
 ## Novidades recentes
 
 <!-- novidades: 3 -->

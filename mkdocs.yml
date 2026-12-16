@@ -88,6 +88,7 @@ extra_javascript:
   - javascripts/textos.js
   - javascripts/acessibilidade.js
   - javascripts/offline.js
+  - javascripts/sugerido.js
 
 extra:
   generator: false
