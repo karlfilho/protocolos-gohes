@@ -47,6 +47,12 @@ theme:
       toggle:
         icon: material/palette-outline
         name: Catppuccin Latte
+    - scheme: default
+      primary: natal
+      accent: natal
+      toggle:
+        icon: material/pine-tree
+        name: Natal
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       primary: tokyo
