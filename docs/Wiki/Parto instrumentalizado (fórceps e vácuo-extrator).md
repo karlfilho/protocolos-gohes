@@ -1,15 +1,15 @@
 ---
-title: Parto com fórceps
+title: Parto instrumentalizado (fórceps e vácuo-extrator)
 tipo: artigo
-aliases: [Fórceps, Parto vaginal operatório, Parto instrumental, Parto vaginal assistido, Fórceps de Kielland, Fórceps rotacional]
+aliases: [Parto com fórceps, Parto com vácuo-extrator, Vácuo-extrator, Vácuo extrator, Parto instrumentalizado, Fórceps, Parto vaginal operatório, Parto instrumental, Parto vaginal assistido, Fórceps de Kielland, Fórceps rotacional]
 descricao: Indicações, pré-requisitos, classificação, escolha entre fórceps e vácuo-extrator, quando desistir e cuidados após o parto vaginal operatório.
 tags: [Procedimentos, Segurança do paciente]
 publicado: 08/11/2026
-atualizado: 08/11/2026
+atualizado: 15/12/2026
 revisado_por: Karl Richard Busse Filho
 ---
 
-O **parto com fórceps** é um dos dois tipos de **parto vaginal operatório**, também chamado instrumental ou assistido. O outro é o parto com vácuo-extrator. Os dois são usados no segundo período do trabalho de parto, com dilatação completa, quando é preciso abreviar o nascimento. Ambos são contraindicados antes da dilatação completa.[^rcog26]
+O **parto instrumentalizado**, também chamado **parto vaginal operatório**, instrumental ou assistido, é o parto vaginal feito com a ajuda de um instrumento: o **fórceps** ou o **vácuo-extrator**. Os dois são usados no segundo período do trabalho de parto, com dilatação completa, quando é preciso abreviar o nascimento. Ambos são contraindicados antes da dilatação completa.[^rcog26]
 
 Diante de um problema no período expulsivo, há três caminhos: aguardar o parto espontâneo, tentar o parto vaginal operatório ou fazer uma cesariana.[^ranzcog] A cesariana com dilatação completa e a cabeça profunda na pelve é tecnicamente difícil. Comparada à cesariana no primeiro período, tem mais extensões da histerotomia, hemorragia, transfusão, lesão de bexiga e internação em terapia intensiva.[^ranzcog] Depois de um parto vaginal operatório, a probabilidade de parto vaginal espontâneo nos partos seguintes é alta:[^rcog26] de 78% a 91% após o primeiro parto.[^ranzcog]
 
@@ -58,6 +58,22 @@ Os prazos são orientações. Em coorte retrospectiva de 15.759 nulíparas, a mo
 | | Profissional treinado em reanimação neonatal presente |
 
 <small>Fonte: RCOG, 2020. Cavalgamento moderado (+2): ossos parietais sobrepostos, mas facilmente redutíveis. Cavalgamento grave (+3), com sobreposição irredutível, indica desproporção cefalopélvica.[^rcog26]</small>
+
+### Altura da cabeça: abdome e toque
+
+A altura da cabeça se avalia de duas formas, que se completam: pela palpação abdominal, em quintos da cabeça palpáveis acima da sínfise púbica, e pelo toque, em planos de De Lee.[^oms2017] A cabeça está insinuada quando o diâmetro biparietal passou o estreito superior da pelve; nesse ponto, não mais que 2/5 da cabeça são palpáveis acima da sínfise.[^iversen2019]
+
+O limite de altura para o parto instrumentalizado varia entre as diretrizes:
+
+| Diretriz | Fórceps | Vácuo-extrator |
+|---|---|---|
+| OMS | 0/5 palpável, ou plano +2 a +3 | até 2/5 palpáveis, ou plano 0 ou abaixo |
+| RCOG | até 1/5 palpável | até 1/5 palpável |
+| RANZCOG | não recomendado com 2/5 ou mais palpáveis | não recomendado com 2/5 ou mais palpáveis |
+
+<small>Fontes: OMS, 2017;[^oms2017] RCOG, 2020;[^rcog26] RANZCOG, 2020.[^ranzcog]</small>
+
+O toque sozinho pode enganar. Com bossa ou cavalgamento importantes, a parte da cabeça que se toca desce sem que o biparietal desça junto, e o toque superestima a descida; nessas situações, a palpação em quintos é mais confiável.[^oms2017][^knight1993] Em 104 casos avaliados para parto instrumentalizado pelos dois métodos, o critério abdominal previu o parto vaginal com sucesso em 94% dos casos, e o critério vaginal em 80%; a principal causa de discordância foi o cavalgamento. Os autores concluem que a avaliação antes do parto instrumentalizado deve incluir o exame abdominal.[^knight1993] Comparado à ultrassonografia transperineal, o toque feito por obstetras experientes no período expulsivo acertou o plano da cabeça em só 31% dos casos.[^dallasta2025]
 
 ### Posição da cabeça
 
@@ -198,5 +214,9 @@ O HES não tem protocolo de parto vaginal operatório. Este artigo reúne as rec
 [^rcog26]: Murphy DJ, Strachan BK, Bahl R; Royal College of Obstetricians and Gynaecologists. Assisted vaginal birth: Green-top Guideline No. 26. BJOG. 2020;127(9):e70-112. doi:10.1111/1471-0528.16092
 [^ranzcog]: Royal Australian and New Zealand College of Obstetricians and Gynaecologists. Instrumental vaginal birth (C-Obs 16). Melbourne: RANZCOG; 2020 [citado 8 nov 2026]. Disponível em: https://www.ranzcog.edu.au/RANZCOG_SITE/media/RANZCOG-MEDIA/Women%27s%20Health/Statement%20and%20guidelines/Clinical-Obstetrics/Instrumental-Vaginal-Birth-(C-Obs-16)-Review-March-2016.pdf
 [^msparto]: Brasil. Ministério da Saúde. Secretaria de Ciência, Tecnologia e Insumos Estratégicos. Diretrizes nacionais de assistência ao parto normal: versão resumida. Brasília: Ministério da Saúde; 2017.
+[^oms2017]: World Health Organization. Managing complications in pregnancy and childbirth: a guide for midwives and doctors. 2nd ed. Geneva: World Health Organization; 2017. Licence: CC BY-NC-SA 3.0 IGO.
+[^iversen2019]: Iversen JK, Eggebø TM. Increased diagnostic accuracy of fetal head station by use of transabdominal ultrasound. Acta Obstet Gynecol Scand. 2019;98(6):805-6. doi:10.1111/aogs.13529
+[^knight1993]: Knight D, Newnham JP, McKenna M, Evans S. Comparison of abdominal and vaginal examinations for the diagnosis of engagement of the fetal head. Aust N Z J Obstet Gynaecol. 1993;33(2):154-8. doi:10.1111/j.1479-828x.1993.tb02381.x
+[^dallasta2025]: Dall'Asta A, Angeli L, Kiener A, Degennaro VA, Di Pasquo E, Morganelli G, et al. Correlation between clinical and sonographic assessment of the fetal head station in the second stage of labor: a prospective observational study. Eur J Obstet Gynecol Reprod Biol. 2025;313:114567. doi:10.1016/j.ejogrb.2025.114567
 [^omahony]: O'Mahony F, Hofmeyr GJ, Menon V. Choice of instruments for assisted vaginal delivery. Cochrane Database Syst Rev. 2010;(11):CD005455. doi:10.1002/14651858.CD005455.pub2
 [^anode]: Knight M, Chiocchia V, Partlett C, Rivero-Arias O, Hua X, Hinshaw K, et al. Prophylactic antibiotics in the prevention of infection after operative vaginal delivery (ANODE): a multicentre randomised controlled trial. Lancet. 2019;393(10189):2395-403. doi:10.1016/S0140-6736(19)30773-1
