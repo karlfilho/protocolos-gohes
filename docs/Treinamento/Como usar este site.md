@@ -7,7 +7,6 @@ Este site reúne os protocolos e os materiais de treinamento da equipe de GO do 
 ## Encontrar um assunto
 
 - **Busca:** a lupa no topo procura em todas as páginas, inclusive dentro de quadros e tabelas. No computador, tecle ++slash++ para começar a digitar.
-- **Acesso rápido:** no alto da página inicial ficam os protocolos (com atalho para o fluxograma), as calculadoras e os textos para o prontuário.
 - **Abas:** cada aba do topo lista as páginas de uma área: *Protocolos*, *Prontuário e fluxos* (textos-padrão e fluxos assistenciais), *Ferramentas*, *Treinamento*, *Wiki*, *Questões* e *Novidades*. No celular, as abas ficam no menu **☰**. *Sobre* e *Fale conosco* estão no rodapé.
 - **Links entre páginas:** palavras sublinhadas levam a outros protocolos ou artigos. No fim de cada página, **Citado em** mostra quem aponta para ela.
 
