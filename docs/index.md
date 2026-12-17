@@ -33,7 +33,7 @@ Protocolos assistenciais, materiais de treinamento e consulta rápida da equipe 
 
     ---
 
-    Calculadoras, checklists e fluxogramas dos protocolos, para usar à beira do leito.
+    Ferramentas de suporte à decisão clínica baseadas nos protocolos do HES e artigos da wiki.
 
 -   :material-school-outline:{ .lg } **[Treinamento](Treinamento/index.md)**
 

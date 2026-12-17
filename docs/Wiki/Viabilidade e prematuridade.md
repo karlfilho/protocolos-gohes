@@ -72,7 +72,7 @@ A partir de 37 semanas, o Ministério da Saúde recomenda uma classificação ma
 ## Veja também
 
 - [[Formas clínicas do abortamento]]
-- [[Calculadora de idade gestacional]]
+- [[Calculadora de idade gestacional|Idade gestacional (calculadora)]]
 - [[Ultrassonografia da gestação inicial]]
 
 ## Referências

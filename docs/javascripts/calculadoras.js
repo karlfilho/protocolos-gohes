@@ -252,9 +252,151 @@
     calcular();
   }
 
+  /* ---------- Hemorragia pós-parto: risco (OPAS 2018) e índice de choque (FIGO 2022 e outros) ---------- */
+
+  /* Faixas do índice de choque (FC ÷ PAS) e conduta: Quadro 5 do protocolo, adaptado de OPAS 2018,
+     El Ayadi 2016, Nathan 2015 e FIGO 2022. A linha 'habitual' é a faixa esperada na puérpera (FIGO 2022). */
+  const FAIXAS_IC = [
+    { id: 'ic-17', de: 1.7, nome: '≥ 1,7', txt: 'alto risco de desfecho materno adverso',
+      conduta: 'Como acima; controle cirúrgico do foco sem demora; UTI.' },
+    { id: 'ic-14', de: 1.4, nome: '≥ 1,4', txt: 'necessidade de terapêutica agressiva, com urgência',
+      conduta: 'Acionar o Alerta Vermelho; anestesiologista na sala; preparar a sala cirúrgica do CO.' },
+    { id: 'ic-10', de: 1.0, nome: '> 1', txt: 'sinal hemodinâmico anormal', estrito: true,
+      conduta: 'Com perda ≥ 300 mL, é HPP: iniciar o pacote de primeira resposta (T0).' },
+    { id: 'ic-09', de: 0.9, nome: '≥ 0,9', txt: 'risco de transfusão',
+      conduta: 'Reavaliar a perda e o foco; avisar a agência transfusional.' },
+    { id: 'ic-00', de: 0, nome: '< 0,9', txt: 'dentro do esperado (habitual na puérpera: 0,7 a 0,9)',
+      conduta: 'Sem conduta específica pelo índice; seguir a vigilância pós-parto de rotina.' },
+  ];
+
+  function iniciarRiscoHPP(raiz) {
+    const $ = (id) => raiz.querySelector('#' + id);
+    const marcados = (grupo) => [...raiz.querySelectorAll(`input[data-risco="${grupo}"]:checked`)];
+    function calcular() {
+      const altos = marcados('alto'), medios = marcados('medio');
+      const hto = raiz.querySelector('#hpp-r-hto');
+      /* hematócrito < 30% só conta como alto risco "com outro fator de risco" */
+      const outros = altos.filter((i) => i !== hto).length + medios.length;
+      const altosValidos = altos.filter((i) => i !== hto || outros > 0);
+      const motivos = altosValidos.map((i) => i.dataset.nome);
+      if (medios.length >= 2) motivos.push(`${medios.length} fatores de médio risco`);
+      const caixa = $('hpp-risco');
+      if (!altos.length && !medios.length) {
+        caixa.innerHTML = '<p class="calc-vazio">Marque os fatores presentes na admissão.</p>';
+      } else if (motivos.length) {
+        caixa.innerHTML = `<p><span class="calc-rotulo">Risco</span> <strong>ALTO risco para HPP</strong><br><small>${motivos.join('; ')}</small></p>`
+          + '<p class="calc-nota"><strong>Conduta na gestante de alto risco:</strong></p><ul>'
+          + ['Acesso venoso periférico calibroso (16G)', 'Hemograma e coagulograma na admissão', 'Reserva de 2 concentrados de hemácias',
+            'Avisar o anestesiologista e a agência transfusional antes do parto', 'Observação pós-parto em local com monitorização']
+            .map((t) => `<li>${t}</li>`).join('') + '</ul>';
+      } else {
+        caixa.innerHTML = '<p><span class="calc-rotulo">Risco</span> <strong>Sem critério de alto risco</strong>'
+          + `<br><small>${medios.length ? '1 fator de médio risco (dois ou mais = alto risco)' : 'o hematócrito < 30% só conta como alto risco com outro fator de risco'}</small></p>`
+          + '<p class="calc-nota">Segue as medidas universais: uterotônico profilático, medida da perda e vigilância pós-parto.</p>';
+      }
+    }
+    raiz.addEventListener('input', calcular);
+    $('hpp-limpar-risco').addEventListener('click', () => {
+      raiz.querySelectorAll('input').forEach((i) => { i.checked = false; });
+      calcular();
+    });
+    calcular();
+  }
+
+  function iniciarIC(raiz) {
+    const $ = (id) => raiz.querySelector('#' + id);
+    function calcular() {
+      const fc = numero($('hpp-fc').value), pas = numero($('hpp-pas').value);
+      const ruins = new Set(), saida = [];
+      if (fc !== null && (isNaN(fc) || fc <= 0 || fc > 300)) { ruins.add('hpp-fc'); saida.push('<p class="calc-erro">FC inválida.</p>'); }
+      if (pas !== null && (isNaN(pas) || pas <= 0 || pas > 300)) { ruins.add('hpp-pas'); saida.push('<p class="calc-erro">PAS inválida: informe um valor maior que zero.</p>'); }
+      marcarInvalidos(raiz, ruins);
+      let ativa = null;
+      if (!ruins.size && fc !== null && pas !== null) {
+        const ic = fc / pas, icc = ic + 1e-9;      /* evita 0,8999… por arredondamento binário */
+        const faixa = FAIXAS_IC.find((f) => (f.estrito ? ic > f.de + 1e-9 : icc >= f.de));
+        ativa = faixa.id;
+        saida.push(`<p><span class="calc-rotulo">Índice de choque</span> <strong>${ic.toFixed(2).replace('.', ',')}</strong> — ${faixa.txt}</p>`
+          + `<p class="calc-nota"><strong>Conduta:</strong> ${faixa.conduta}</p>`);
+      }
+      $('hpp-resultado').innerHTML = saida.length ? saida.join('')
+        : '<p class="calc-vazio">Informe a FC e a PAS.</p>';
+      raiz.querySelectorAll('.calc-faixas tr[data-faixa]').forEach((tr) => {
+        tr.classList.toggle('calc-faixa-ativa', tr.dataset.faixa === ativa);
+      });
+    }
+    raiz.addEventListener('input', calcular);
+    $('hpp-limpar-ic').addEventListener('click', () => { raiz.querySelectorAll('input').forEach((i) => { i.value = ''; }); calcular(); });
+    calcular();
+  }
+
+  /* ---------- Relação proteína/creatinina urinária (RBEHG 2025; CAISM 2024): corte de 0,3 mg/mg ---------- */
+
+  function iniciarRPC(raiz) {
+    const $ = (id) => raiz.querySelector('#' + id);
+    function calcular() {
+      const p = numero($('rpc-prot').value), c = numero($('rpc-creat').value);
+      const ruins = new Set(), saida = [];
+      if (p !== null && (isNaN(p) || p < 0 || p > 100000)) { ruins.add('rpc-prot'); saida.push('<p class="calc-erro">Proteína urinária inválida.</p>'); }
+      if (c !== null && (isNaN(c) || c <= 0 || c > 10000)) { ruins.add('rpc-creat'); saida.push('<p class="calc-erro">Creatinina urinária inválida: informe um valor maior que zero.</p>'); }
+      marcarInvalidos(raiz, ruins);
+      if (!ruins.size && p !== null && c !== null) {
+        const r = p / c;
+        const txt = r >= 0.3
+          ? 'Atinge o critério de proteinúria da pré-eclâmpsia (RPC ≥ 0,3 mg/mg).'
+          : 'Abaixo de 0,3 mg/mg: não atinge o critério de proteinúria. Isso não exclui pré-eclâmpsia, que também se diagnostica por disfunção orgânica sem proteinúria.';
+        saida.push(`<p><span class="calc-rotulo">RPC</span> <strong>${r.toFixed(2).replace('.', ',')} mg/mg</strong></p><p class="calc-nota">${txt}</p>`);
+      }
+      $('rpc-resultado').innerHTML = saida.length ? saida.join('')
+        : '<p class="calc-vazio">Preencha a proteína e a creatinina da mesma amostra de urina.</p>';
+    }
+    raiz.addEventListener('input', calcular);
+    $('rpc-limpar').addEventListener('click', () => { raiz.querySelectorAll('input').forEach((i) => { i.value = ''; }); calcular(); });
+    calcular();
+  }
+
+  function iniciarFullPIERS(raiz) {
+    const $ = (id) => raiz.querySelector('#' + id);
+    function calcular() {
+      const campos = [['fp-ig', 'Semanas', 20, 42], ['fp-plq', 'Plaquetas', 1, 1500], ['fp-cr', 'Creatinina', 0.1, 20], ['fp-ast', 'AST', 1, 10000]];
+      const v = {}, ruins = new Set(), saida = [];
+      campos.forEach(([id, nome, mn, mx]) => {
+        v[id] = numero($(id).value);
+        if (v[id] !== null && (isNaN(v[id]) || v[id] < mn || v[id] > mx)) { ruins.add(id); saida.push(`<p class="calc-erro">${nome} fora do intervalo esperado (${String(mn).replace('.', ',')} a ${mx}).</p>`); }
+      });
+      let dias = numero($('fp-igd').value);
+      if (dias !== null && (isNaN(dias) || dias < 0 || dias > 6 || !Number.isInteger(dias))) { ruins.add('fp-igd'); saida.push('<p class="calc-erro">Dias: informe um número inteiro de 0 a 6.</p>'); }
+      if (v['fp-ig'] !== null && !Number.isInteger(v['fp-ig']) && !ruins.has('fp-ig')) { ruins.add('fp-ig'); saida.push('<p class="calc-erro">Semanas: informe um número inteiro; os dias vão no campo ao lado.</p>'); }
+      let spo2 = numero($('fp-spo2').value);
+      if (spo2 !== null && (isNaN(spo2) || spo2 < 50 || spo2 > 100)) { ruins.add('fp-spo2'); saida.push('<p class="calc-erro">SpO2 fora do intervalo esperado (50 a 100).</p>'); }
+      marcarInvalidos(raiz, ruins);
+      if (!ruins.size && campos.every(([id]) => v[id] !== null)) {
+        const usou97 = spo2 === null; if (usou97) spo2 = 97;
+        const ig = v['fp-ig'] + (dias || 0) / 7, plq = v['fp-plq'], cr = v['fp-cr'] * 88.4, ast = v['fp-ast'], dt = $('fp-dor').checked ? 1 : 0;
+        const logit = 2.68 - 5.41e-2 * ig + 1.23 * dt - 2.71e-2 * cr + 2.07e-1 * plq + 4.00e-5 * plq * plq
+          + 1.01e-2 * ast - 3.05e-6 * ast * ast + 2.50e-4 * cr * plq - 6.99e-5 * plq * ast - 2.56e-3 * plq * spo2;
+        const pc = 100 / (1 + Math.exp(-logit));
+        const txt = pc < 0.1 ? '< 0,1' : pc.toFixed(pc < 10 ? 2 : 1).replace('.', ',');
+        saida.push(`<p><span class="calc-rotulo">Risco em 48 h</span> <strong>${txt}%</strong></p>`
+          + (usou97 ? '<p class="calc-nota">SpO2 não informada: usado 97%.</p>' : '')
+          + '<p class="calc-nota">Referências: ≥ 30% = alto risco (validação externa); no Sudeste brasileiro, > 2,15% já se associou a desfecho adverso. Compare com o valor anterior da mesma paciente: a tendência importa mais que o valor isolado.</p>');
+      }
+      $('fp-resultado').innerHTML = saida.length ? saida.join('')
+        : '<p class="calc-vazio">Preencha idade gestacional, plaquetas, creatinina e AST.</p>';
+    }
+    raiz.addEventListener('input', calcular);
+    raiz.addEventListener('change', calcular);
+    $('fp-limpar').addEventListener('click', () => { raiz.querySelectorAll('input').forEach((i) => { if (i.type === 'checkbox') i.checked = false; else i.value = ''; }); calcular(); });
+    calcular();
+  }
+
   function iniciar() {
     document.querySelectorAll('.calc-ig').forEach(iniciarIG);
     document.querySelectorAll('.calc-pfe').forEach(iniciarPFE);
+    document.querySelectorAll('.calc-risco').forEach(iniciarRiscoHPP);
+    document.querySelectorAll('.calc-ic').forEach(iniciarIC);
+    document.querySelectorAll('.calc-rpc').forEach(iniciarRPC);
+    document.querySelectorAll('.calc-fullpiers').forEach(iniciarFullPIERS);
   }
   if (typeof document$ !== 'undefined') document$.subscribe(iniciar);
   else document.addEventListener('DOMContentLoaded', iniciar);

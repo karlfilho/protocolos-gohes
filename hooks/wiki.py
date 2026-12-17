@@ -52,6 +52,7 @@ LISTA = re.compile(r'<!--\s*lista:\s*(.+?)\s*-->')
 ACESSO_RAPIDO = re.compile(r'<!--\s*acesso-rapido\s*-->')
 NOVIDADES = re.compile(r'<!--\s*novidades:\s*(\d+)\s*-->')
 SUGERIDO = re.compile(r'<!--\s*artigo-sugerido(\s*:\s*lateral)?\s*-->')
+FERRAMENTAS = re.compile(r'<!--\s*ferramentas\s*-->')
 ULTIMOS = re.compile(r'<!--\s*ultimos-artigos:\s*(\d+)\s*-->')
 PAGINAS_DE_APOIO = ('Wiki/Categorias.md', 'Wiki/Siglas.md')     # ficam à parte da lista de artigos
 TITULO_HTML = re.compile(r'(<h[1-6][^>]*>)(.*?)(</h[1-6]>)', re.S)
@@ -127,8 +128,12 @@ def on_startup(command, dirty):
     servindo = command == 'serve'
 
 
+config_site = {}
+
+
 def on_config(config):
-    global slugify_titulo
+    global slugify_titulo, config_site
+    config_site = config
     toc = config['mdx_configs'].get('toc', {})
     slugify_titulo = toc.get('slugify')
     if slugify_titulo is None:
@@ -195,6 +200,13 @@ def on_nav(nav, config, files):
                     t = metas.get(filho.file.src_uri, {}).get('title', '')
                     if t and t.replace('-', ' ') == item.title:
                         item.title = t
+
+    for item in nav.items:                          # Ferramentas: lista em ordem alfabética no menu da esquerda
+        if item.is_section and item.title == 'Ferramentas':
+            idx = [c for c in item.children if getattr(c, 'file', None) and c.file.src_uri.endswith('index.md')]
+            resto = sorted((c for c in item.children if c not in idx),
+                           key=lambda c: chave_alfabetica(c.title or titulo(c.file)))
+            item.children = idx + resto
 
     renomear = config['extra'].get('nome_menu') or {}
     for item in nav.items:                          # nome da aba diferente do nome da pasta
@@ -283,6 +295,7 @@ def transformar(texto, pagina, files):
     texto = ACESSO_RAPIDO.sub(lambda m: acesso_rapido(pagina), texto)
     texto = NOVIDADES.sub(lambda m: novidades(int(m.group(1))), texto)
     texto = SUGERIDO.sub(lambda m: artigo_sugerido(pagina, bool(m.group(1))), texto)
+    texto = FERRAMENTAS.sub(lambda m: indice_ferramentas(pagina), texto)
     texto = ULTIMOS.sub(lambda m: ultimos_artigos(int(m.group(1)), pagina), texto)
     return WIKILINK.sub(lambda m: wikilink(m, pagina), texto)
 
@@ -656,6 +669,56 @@ def resumo_artigo(f, limite=320):
                 t = t[:limite].rsplit(' ', 1)[0].rstrip(',;:') + '…'
             return t
     return metas.get(f.src_uri, {}).get('descricao', '')
+
+
+temas_ferramentas = []      # (título, id) dos temas da página Ferramentas: alimenta o "Índice temático"
+
+
+def indice_ferramentas(pagina):
+    """Ferramentas agrupadas por tema (front matter 'topico:'), nos temas de extra.topicos_ferramentas,
+    como blocos recolhíveis com a contagem. Temas sem ferramenta aparecem como "em preparação".
+    A busca (javascripts/ferramentas.js) filtra pelo nome; o índice da direita é montado em on_page_context."""
+    from mkdocs.utils import get_relative_url
+    ordem = config_site['extra'].get('topicos_ferramentas') or []
+    grupos = {}
+    for f in paginas_da_pasta('Ferramentas'):
+        grupos.setdefault(metas[f.src_uri].get('topico') or 'Outras ferramentas', []).append(f)
+    nomes = list(ordem) + sorted(t for t in grupos if t not in ordem)
+    total = sum(len(v) for v in grupos.values())
+    temas_ferramentas.clear()
+    out = ['<div class="ferr-busca"><label for="ferr-busca">Buscar ferramenta</label>'
+           '<input type="search" id="ferr-busca" placeholder="Nome ou assunto" autocomplete="off">'
+           f'<span class="ferr-contagem" aria-live="polite">{total} ferramentas</span></div>',
+           '<div class="ferr-topicos">']
+    for t in nomes:
+        ident = slugify_titulo(t, '-')
+        temas_ferramentas.append((t, ident))
+        fs = sorted(grupos.get(t, []), key=lambda f: chave_alfabetica(titulo(f)))
+        n = len(fs)
+        itens = ''.join(
+            f'<li data-busca="{html.escape((titulo(f) + " " + metas[f.src_uri].get("descricao", "")).lower())}">'
+            f'<a href="{get_relative_url(f.url, pagina.url)}">{html.escape(titulo(f))}</a>'   # HTML puro: endereço final
+            f'<span>{html.escape(metas[f.src_uri].get("descricao", ""))}</span></li>' for f in fs)
+        corpo = f'<ul>{itens}</ul>' if fs else '<p class="ferr-prep">Ferramentas em preparação.</p>'
+        rotulo = f'{n} {"ferramenta" if n == 1 else "ferramentas"}' if n else 'em preparação'
+        out.append(f'<details class="ferr-topico" id="{ident}"{" open" if fs else ""}><summary>{html.escape(t)} '
+                   f'<span class="ferr-n">{rotulo}</span></summary>{corpo}</details>')
+    out.append('<p class="ferr-vazio" hidden>Nenhuma ferramenta encontrada.</p></div>')
+    return '\n'.join(out)
+
+
+def on_page_context(context, page, config, nav):
+    """Ferramentas: o índice da direita lista os temas (título "Índice temático", no front matter)."""
+    if page.file.src_uri == 'Ferramentas/index.md' and temas_ferramentas:
+        from mkdocs.structure.toc import AnchorLink
+        page.toc.items = [AnchorLink(t, i, 2) for t, i in temas_ferramentas]
+    return context
+
+
+def chave_alfabetica(texto):
+    """Ordem alfabética sem acento nem maiúscula ("Índice" entre "Idade" e "Peso")."""
+    import unicodedata
+    return unicodedata.normalize('NFD', texto.lower()).encode('ascii', 'ignore').decode()
 
 
 def ultimos_artigos(n, pagina):

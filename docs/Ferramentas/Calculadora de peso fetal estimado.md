@@ -1,11 +1,16 @@
 ---
-title: Calculadora de peso fetal estimado
+topico: Datação, crescimento e tamanho fetal
+title: Peso fetal estimado (Hadlock)
 descricao: Peso fetal estimado pelas fórmulas de Hadlock (1985) e percentil para a idade gestacional pela curva de Hadlock (1991).
 ---
 
-# Calculadora de peso fetal estimado
+# Peso fetal estimado (Hadlock)
 
 Calcula o peso fetal estimado (PFE) a partir da biometria da ultrassonografia (USG), pelas fórmulas de Hadlock, e o percentil desse peso para a idade gestacional (IG), pela curva de Hadlock. Os dados ficam só no seu navegador: nada é enviado nem guardado.
+
+> [!info] Para saber mais
+> - Fontes: [Hadlock et al., 1985](https://doi.org/10.1016/0002-9378(85)90298-4) (fórmulas de peso) e [Hadlock et al., 1991](https://doi.org/10.1148/radiology.181.1.1887021) (curva de peso), detalhadas em "Como a conta é feita".
+> - O HES ainda não tem protocolo nem artigo da Wiki sobre crescimento fetal. Quando forem publicados, serão ligados aqui.
 
 <div class="calc calc-pfe" markdown="0">
   <fieldset>
@@ -27,7 +32,7 @@ Calcula o peso fetal estimado (PFE) a partir da biometria da ultrassonografia (U
         <input type="number" id="pfe-dia" min="0" max="6" inputmode="numeric" placeholder="dias" aria-label="IG: dias" aria-describedby="pfe-resultado">
       </span>
     </div>
-    <p class="calc-ajuda">Use a IG da datação adotada (ver <a href="../calculadora-de-idade-gestacional/">Calculadora de idade gestacional</a>), não a IG estimada pela biometria do próprio exame.</p>
+    <p class="calc-ajuda">Use a IG da datação adotada (ver <a href="../calculadora-de-idade-gestacional/">Idade gestacional</a>), não a IG estimada pela biometria do próprio exame.</p>
   </fieldset>
   <div class="calc-resultado" id="pfe-resultado" aria-live="polite"></div>
   <button type="button" class="md-button" id="pfe-limpar">Limpar</button>

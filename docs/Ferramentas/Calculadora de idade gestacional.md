@@ -1,11 +1,16 @@
 ---
-title: Calculadora de idade gestacional
+topico: Datação, crescimento e tamanho fetal
+title: Idade gestacional
 descricao: Idade gestacional e data provável do parto pela DUM, pela USG (IG do laudo ou CCN) ou pelas duas, com a diferença entre elas.
 ---
 
-# Calculadora de idade gestacional
+# Idade gestacional
 
 Calcula a idade gestacional (IG) e a data provável do parto (DPP) pela data da última menstruação (DUM), por uma ultrassonografia (USG) anterior ou pelas duas. Os dados ficam só no seu navegador: nada é enviado nem guardado.
+
+> [!info] Para saber mais
+> - Artigos da Wiki: [[Redatação da gestação]] (quando mudar a data da DUM pela USG) e [[Viabilidade e prematuridade]].
+> - Protocolo [[Perda gestacional precoce#4.8. Medidas para todas as pacientes|protocolo, item 4.8]]: a imunoglobulina anti-D usa a IG pela USG.
 
 <div class="calc calc-ig" markdown="0">
   <div class="calc-linha">

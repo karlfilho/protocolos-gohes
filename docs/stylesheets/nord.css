@@ -389,7 +389,7 @@
 
 /* ---------- calculadoras ---------- */
 .md-typeset .calc { border: 1px solid var(--cartao-borda); background: var(--cartao-bg);
-  border-radius: .4rem; padding: .8rem 1rem; margin: 1.2em 0; max-width: 36rem; }
+  border-radius: .4rem; padding: .8rem 1rem; margin: 1.2em 0; max-width: 40rem; }
 .md-typeset .calc fieldset { border: 1px solid var(--cartao-borda); border-radius: .3rem;
   padding: .4rem .8rem .6rem; margin: .8rem 0; }
 .md-typeset .calc legend { font-weight: 700; padding: 0 .3rem; }
@@ -404,8 +404,10 @@
 .md-typeset .calc input[type="text"] { width: 8rem; }
 .md-typeset .calc input.calc-data { width: 9.5rem; letter-spacing: .02em; }
 .md-typeset .calc-medidas { display: grid; grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); gap: .4rem .8rem; }
-.md-typeset .calc-medidas label { display: flex; flex-direction: column; gap: .2rem; }
+.md-typeset .calc-medidas label { display: flex; flex-direction: column; justify-content: space-between; gap: .2rem; }   /* campos alinhados embaixo */
 .md-typeset .calc-medidas input { width: 100%; }
+.md-typeset .calc-medidas-5 { grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); }
+.md-typeset .calc-medidas-5 + .calc-ajuda { margin-bottom: .6rem; }
 .md-typeset .calc-ajuda { font-size: .8em; color: var(--md-default-fg-color--light); margin: .2rem 0 0; }
 .md-typeset .calc-resultado { margin: .8rem 0; padding: .6rem .8rem; border-radius: .3rem;
   background: var(--tabela-cab); }
@@ -499,3 +501,37 @@
     display: block; margin-top: -.6em; text-align: center; font-size: .72rem;
     color: var(--md-default-fg-color--light); }
 }
+
+/* ---------- página Ferramentas: temas recolhíveis e busca ---------- */
+.ferr-busca { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; margin: 1.2rem 0; }
+.ferr-busca label { font-weight: 600; }
+.ferr-busca input { font: inherit; color: var(--md-typeset-color); background: var(--md-default-bg-color);
+  border: 1px solid var(--cartao-borda); border-radius: .25rem; padding: .3rem .6rem; min-height: 2.3rem; min-width: 14rem; }
+.ferr-busca input:focus { outline: 2px solid var(--md-accent-fg-color); outline-offset: 1px; }
+.ferr-contagem { font-size: .8rem; color: var(--md-default-fg-color--light); }
+/* o Material estiliza todo <details> como quadro de aviso: aqui é um bloco simples */
+.md-typeset details.ferr-topico { border: 1px solid var(--cartao-borda); border-left-width: 4px;
+  border-left-color: var(--md-typeset-a-color); background: var(--cartao-bg); box-shadow: none; padding: 0; margin: .8rem 0;
+  scroll-margin-top: 4rem; }
+.md-typeset details.ferr-topico[hidden], .ferr-topico li[hidden] { display: none; }
+.md-typeset details.ferr-topico > summary { background: none; padding: .7rem 2.2rem .7rem 1rem; font-weight: 700; font-size: 1.05rem; }
+.md-typeset details.ferr-topico > summary::before { display: none; }
+.md-typeset details.ferr-topico > summary::after { right: .8rem; }
+.ferr-topico summary:focus-visible { outline: 2px solid var(--md-accent-fg-color); outline-offset: -2px; }
+.ferr-n { font-weight: 400; font-size: .75rem; color: var(--md-default-fg-color--light); margin-left: .5rem; }
+.md-typeset .ferr-topico ul { list-style: none; margin: 0; padding: 0 1rem .6rem 1.2rem; }
+.md-typeset .ferr-topico li { margin: 0; padding: .5rem 0; border-top: 1px solid var(--tabela-borda); display: flex; flex-direction: column; gap: .1rem; }
+.ferr-topico li a { font-weight: 600; }
+.ferr-topico li span { font-size: .85em; color: var(--md-default-fg-color--light); }
+.ferr-prep { margin: 0; padding: 0 1rem .8rem 1.2rem; color: var(--md-default-fg-color--light); }
+.ferr-vazio { color: var(--md-default-fg-color--light); }
+
+/* ---------- calculadora de HPP: fatores de risco e tabela de faixas ---------- */
+.md-typeset .calc-checks { display: grid; gap: .1rem; }
+.md-typeset .calc-check { display: flex; align-items: flex-start; gap: .5rem; padding: .2rem 0; cursor: pointer; }
+.md-typeset .calc input[type="checkbox"] { min-height: 0; width: 1.15rem; height: 1.15rem; margin-top: .15rem; flex: none; }
+.md-typeset .calc-resultado ul { margin: .2rem 0 0; }
+.md-typeset .calc-faixas { display: table; width: 100%; margin: .8rem 0; font-size: .8rem; }
+.md-typeset .calc-faixas caption { caption-side: top; text-align: left; font-weight: 700; padding-bottom: .3rem; }
+.md-typeset .calc-faixas tr.calc-faixa-ativa td { background: color-mix(in srgb, var(--md-accent-fg-color) 18%, transparent); font-weight: 600; }
+.md-typeset .calc-faixas td:first-child, .md-typeset .calc-faixas th:first-child { white-space: nowrap; }

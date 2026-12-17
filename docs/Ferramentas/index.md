@@ -1,30 +1,12 @@
 ---
 title: Ferramentas
+indice_titulo: Índice temático
 ---
 
 # Ferramentas
 
-Calculadoras, checklists e fluxogramas para usar à beira do leito. Cada ferramenta segue o protocolo correspondente, e o protocolo prevalece em caso de dúvida.
+Ferramentas de suporte à decisão clínica baseadas nos protocolos do HES e artigos da wiki.
 
-## Calculadoras
+[:material-alert-circle-outline: Reportar erro](<mailto:karl.filho@funcamp.unicamp.br?subject=Erro%20nas%20Ferramentas&body=Ferramenta%3A%0A%0AO%20que%20est%C3%A1%20errado%20ou%20confuso%3A%0A%0A%0AN%C3%A3o%20inclua%20dados%20de%20pacientes.>) · [:material-lightbulb-on-outline: Sugerir uma ferramenta](<mailto:karl.filho@funcamp.unicamp.br?subject=Sugest%C3%A3o%20de%20ferramenta&body=Ferramenta%20sugerida%3A%0A%0APara%20que%20serviria%3A%0A%0A%0AN%C3%A3o%20inclua%20dados%20de%20pacientes.>)
 
-| Calculadora | Para quê |
-|---|---|
-| [[Calculadora de idade gestacional]] | IG e data provável do parto pela DUM, pela USG (IG do laudo ou CCN) ou pelas duas |
-| [[Calculadora de peso fetal estimado]] | Peso fetal estimado pelas fórmulas de Hadlock e percentil pela curva de Hadlock |
-
-## Checklists e formulários
-
-| Documento | Protocolo |
-|---|---|
-| [[Perda gestacional precoce#9.1. Anexo 1 – Formulário de Conferência de Critérios para Esvaziamento Uterino\|Formulário de Conferência de Critérios para Esvaziamento Uterino]] | [[Perda gestacional precoce]], Anexo 1 |
-| [[Perda gestacional precoce#9.2. Anexo 2 – Orientação escrita de alta\|Orientação escrita de alta]] | [[Perda gestacional precoce]], Anexo 2 |
-
-## Fluxogramas
-
-| Fluxograma | Protocolo |
-|---|---|
-| [[Perda gestacional precoce#figura-1\|Triagem da gestante no primeiro trimestre com sangramento]] | [[Perda gestacional precoce]], Figura 1 |
-| [[Perda gestacional precoce#figura-2\|Interpretação da USG com saco gestacional intrauterino]] | [[Perda gestacional precoce]], Figura 2 |
-| [[Perda gestacional precoce#figura-3\|Interpretação da USG sem saco gestacional intrauterino]] | [[Perda gestacional precoce]], Figura 3 |
-| [[Perda gestacional precoce#figura-4\|Conduta após o diagnóstico]] | [[Perda gestacional precoce]], Figura 4 |
+<!-- ferramentas -->

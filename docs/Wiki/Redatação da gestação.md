@@ -53,7 +53,7 @@ O American College of Obstetricians and Gynecologists (ACOG), com o American Ins
 
 <small>Fonte: ACOG, Committee Opinion 700, 2017.[^acog700]</small>
 
-Os autores reconhecem que não há evidência perfeita para um único ponto de corte. Escolheram os limites por revisão de especialistas, pelo valor de ter um padrão uniforme dentro e entre as instituições.[^acog700] A [[Calculadora de idade gestacional]] aplica essa tabela.
+Os autores reconhecem que não há evidência perfeita para um único ponto de corte. Escolheram os limites por revisão de especialistas, pelo valor de ter um padrão uniforme dentro e entre as instituições.[^acog700] A [[Calculadora de idade gestacional|Idade gestacional (calculadora)]] aplica essa tabela.
 
 ### Outras regras
 
@@ -74,7 +74,7 @@ Definidas a IG e a DPP, elas devem ser discutidas com a gestante e registradas c
 
 ## Veja também
 
-- [[Calculadora de idade gestacional]]
+- [[Calculadora de idade gestacional|Idade gestacional (calculadora)]]
 - [[Ultrassonografia da gestação inicial]]
 - [[Viabilidade e prematuridade]]
 

@@ -91,6 +91,7 @@ extra_javascript:
   - javascripts/acessibilidade.js
   - javascripts/offline.js
   - javascripts/sugerido.js
+  - javascripts/ferramentas.js
 
 extra:
   generator: false
@@ -98,6 +99,13 @@ extra:
   nome_menu:                   # nome da aba quando difere do da pasta
     Textos padrão: Prontuário
     Fluxos: Fluxos assistenciais
+  topicos_ferramentas:         # ordem dos tópicos na página Ferramentas (front matter 'topico:' de cada página)
+    - Datação, crescimento e tamanho fetal            # mesmos temas do perinatology.com
+    - Ultrassonografia fetal, Doppler e anomalias
+    - Diabetes, insulina e nutrição
+    - Risco obstétrico, parto e cuidado materno
+    - Genética e risco cromossômico
+    - Clínica geral e conversão de unidades
   agrupar_menu: {}             # aba que reúne seções pequenas, ex.: {Nome da aba: [Seção A, Seção B]}
   contato: karl.filho@funcamp.unicamp.br
   descricao_curta: Protocolos, ferramentas e wiki da Ginecologia e Obstetrícia do Hospital Estadual de Sumaré
