@@ -1,10 +1,10 @@
 ---
-title: Textos-padrão
+title: Prontuário
 ---
 
-# Textos-padrão para o prontuário
+# Prontuário
 
-Textos prontos para copiar e colar no prontuário eletrônico, escritos a partir dos protocolos. Clique em **Copiar texto**, cole no prontuário e complete os campos entre colchetes, como `[__/__/____]`.
+**Textos-padrão:** textos prontos para copiar e colar no prontuário eletrônico, escritos a partir dos protocolos. Clique em **Copiar texto**, cole no prontuário e complete os campos entre colchetes, como `[__/__/____]`.
 
 Os textos não substituem a avaliação clínica: confira se a situação da paciente corresponde à descrita e ajuste o que for preciso.
 

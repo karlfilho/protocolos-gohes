@@ -12,9 +12,13 @@ Este site reúne os protocolos e os materiais de treinamento da equipe de GO do 
 
 ## Ler um protocolo
 
-Todo protocolo começa com uma ficha: código, número da revisão, data e quem elaborou e aprovou. Toque no número da revisão para ver o **histórico de revisões**, no fim da página. Logo abaixo da ficha fica o botão do **PDF oficial**, que prevalece sobre a página em caso de divergência.
+Todo protocolo começa com uma ficha: código, número da revisão, data e quem elaborou e aprovou. Toque no número da revisão para ver o **histórico de revisões**, no fim da página. Logo abaixo da ficha fica o botão do **PDF oficial**, com o mesmo texto da página. Se notar alguma diferença entre os dois, use o link **Reportar erro** do protocolo: ela é corrigida de imediato.
 
 O texto segue a mesma ordem do documento oficial. Os fluxogramas ficam na seção 5. Por exemplo, os de [[Perda gestacional precoce#5. Fluxograma]]. Toque em uma figura para abri-la em tela cheia e ampliar.
+
+## Protocolos em pré-publicação
+
+A página [Protocolos](../Protocolos/index.md) separa os protocolos **publicados**, em vigor, dos protocolos em **pré-publicação**, que ainda estão em revisão pela equipe e **não estão em vigor**. Esses têm um aviso laranja no topo, trechos grifados nos pontos ainda em discussão e um PDF para revisão com a marca "PRÉ-PUBLICAÇÃO" em todas as páginas. A equipe tem 30 dias, a partir da divulgação da versão de revisão, para mandar a sua opinião pelo botão **Enviar minha opinião**.
 
 > [!tip] Quadros coloridos
 > - **Vermelho:** alerta de segurança. Leia antes de agir.

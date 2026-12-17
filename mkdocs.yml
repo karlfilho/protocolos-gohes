@@ -92,9 +92,11 @@ extra_javascript:
 
 extra:
   generator: false
-  ordem_menu: [Para revisar, index, Protocolos, Prontuário e fluxos, Ferramentas, Treinamento, Wiki, Questões, Novidades]
-  agrupar_menu:                # aba que reúne seções pequenas; desfaça quando elas crescerem
-    Prontuário e fluxos: [Textos-padrão, Fluxos]   # títulos das seções no menu
+  ordem_menu: [Para revisar, index, Protocolos, Prontuário, Fluxos assistenciais, Ferramentas, Treinamento, Wiki, Questões, Novidades]
+  nome_menu:                   # nome da aba quando difere do da pasta
+    Textos padrão: Prontuário
+    Fluxos: Fluxos assistenciais
+  agrupar_menu: {}             # aba que reúne seções pequenas, ex.: {Nome da aba: [Seção A, Seção B]}
   contato: karl.filho@funcamp.unicamp.br
   descricao_curta: Protocolos, ferramentas e wiki da Ginecologia e Obstetrícia do Hospital Estadual de Sumaré
 

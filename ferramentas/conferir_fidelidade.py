@@ -30,7 +30,7 @@ def textos(o):
 n = faltando = 0
 for s in list(textos(d['secoes'])) + list(textos(d['revisoes'])) + list(textos(d['rodape'])):
     for frag in re.split(r'\n+', s):
-        f = re.sub(r'\*\*|\*|\^|~', '', frag)
+        f = re.sub(r'==|\*\*|\*|\^|~', '', frag)
         f = re.sub(r'\{(quadro|figura|tabela):[^}]+\}', '', f)
         for trecho in re.split(r'\s*\b(?:Quadro|Figura|Tabela)\s*', re.sub(r'\s+', ' ', f).strip()):
             trecho = trecho.strip(' ,.;()')

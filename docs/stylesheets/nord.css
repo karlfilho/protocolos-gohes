@@ -377,6 +377,8 @@
 .md-typeset a.link-protocolo::before { content: "▸ "; }
 /* hover/foco: sublinhado e borda cheia, sem escurecer o fundo (escurecer derruba o contraste) */
 .md-typeset a.link-protocolo:is(:hover, :focus-visible) { text-decoration: underline; border-color: var(--c-info); }
+/* item de protocolo em pré-publicação (ainda não vigente): borda tracejada */
+.md-typeset a.link-protocolo.em-revisao { border-style: dashed; }
 
 /* ---------- calculadoras ---------- */
 .md-typeset .calc { border: 1px solid var(--cartao-borda); background: var(--cartao-bg);

@@ -194,6 +194,11 @@ def on_nav(nav, config, files):
                     if t and t.replace('-', ' ') == item.title:
                         item.title = t
 
+    renomear = config['extra'].get('nome_menu') or {}
+    for item in nav.items:                          # nome da aba diferente do nome da pasta
+        if item.is_section and item.title in renomear:
+            item.title = renomear[item.title]
+
     from mkdocs.structure.nav import Section
     for grupo, nomes in (config['extra'].get('agrupar_menu') or {}).items():
         membros = [i for n in nomes for i in nav.items if i.is_section and i.title == n]
@@ -222,7 +227,7 @@ def on_page_markdown(markdown, page, config, files):
     f = page.file
     m = metas.get(f.src_uri, {})
     markdown = proteger_codigo(markdown, lambda t: transformar(t, f, files))
-    topo = cartao_protocolo(m, f) if m.get('tipo') == 'protocolo' else ''
+    topo = cartao_protocolo(m, f, config) if m.get('tipo') == 'protocolo' else ''
     em_revisao = f.src_uri.startswith(REVISAO + '/') and not f.src_uri.endswith('index.md')
     if m.get('tipo') == 'artigo':
         topo = linha_datas(m, em_revisao) + topo
@@ -238,16 +243,9 @@ def on_page_markdown(markdown, page, config, files):
 
 def avisar_erro(page, f, config):
     """E-mail já preenchido com o nome e o endereço da página. Nada é registrado pelo site."""
-    contato = config['extra'].get('contato')
-    if not contato:
-        return ''
-    url = (config.get('site_url') or '').rstrip('/') + '/' + f.url
-    assunto = f'Erro no site: {titulo(f)}'
-    corpo = (f'Página: {url}\n\nO que está errado ou confuso:\n\n\n'
-             'Não inclua dados de pacientes.')
-    href = f'mailto:{contato}?' + urlencode({'subject': assunto, 'body': corpo}, quote_via=quote)
-    return (f'\n\n<p class="avisar-erro" markdown="span">'
-            f'[:material-alert-circle-outline: Avisar erro nesta página](<{href}>)</p>\n')
+    link = link_email(config, f, f'Erro no site: {titulo(f)}', 'O que está errado ou confuso:',
+                      'Avisar erro nesta página', 'alert-circle-outline')
+    return f'\n\n<p class="avisar-erro" markdown="span">{link}</p>\n' if link else ''
 
 
 def on_page_content(html_, page, config, files):
@@ -328,6 +326,9 @@ def wikilink(m, pagina):
     rotulo = texto or (f'{nome} › {secao}' if secao else nome)     # como no Obsidian: o texto escrito
     if secao and metas.get(alvo.src_uri, {}).get('tipo') == 'protocolo' \
             and metas.get(pagina.src_uri, {}).get('tipo') != 'protocolo':
+        if pre_publicacao(alvo):                                  # protocolo ainda não vigente
+            return (f'[{rotulo} (em revisão)]({url}){{ .link-protocolo .em-revisao '
+                    f'title="Protocolo em pré-publicação: ainda não está em vigor" }}')
         return f'[{rotulo}]({url}){{ .link-protocolo }}'            # remissão a item de protocolo: etiqueta
     return f'[{rotulo}]({url})'
 
@@ -408,15 +409,29 @@ def youtube(video_id, titulo=''):
 
 
 def lista(pasta, pagina):
-    """Índice automático das páginas de uma pasta (ordem alfabética)."""
-    pasta = pasta.strip().strip('/')
+    """Índice automático das páginas de uma pasta (ordem alfabética).
+    Filtro opcional: "Protocolos | publicados" ou "Protocolos | pre-publicacao"."""
+    pasta, _, filtro = pasta.partition('|')
+    pasta, filtro = pasta.strip().strip('/'), filtro.strip()
     itens = sorted(
         (f for f in {id(v): v for v in paginas.values()}.values()
-         if posixpath.dirname(f.src_uri) == pasta and not f.src_uri.endswith('index.md')),
+         if posixpath.dirname(f.src_uri) == pasta and not f.src_uri.endswith('index.md')
+         and (not filtro or (filtro == 'pre-publicacao') == pre_publicacao(f))),
         key=lambda f: titulo(f).lower())
     if not itens:
+        if filtro == 'pre-publicacao':
+            return '*Nenhum protocolo em pré-publicação no momento.*'
+        if pasta == 'Fluxos/Externos':
+            return '*Os fluxos para outros serviços estão em preparação.*'
         return ('*Nenhum artigo aguardando revisão.*' if pasta == REVISAO
                 else '*Nenhuma página publicada ainda.*')
+    if filtro == 'pre-publicacao':
+        linhas = ['| Protocolo | Revisão em preparo | Divulgado em | Opiniões até |', '|---|---|---|---|']
+        for f in itens:
+            m = metas[f.src_uri]
+            linhas.append(f'| [{titulo(f)}]({link_relativo(pagina, f)}) | {m.get("revisao", "")} '
+                          f'| {m.get("divulgado", "")} | {prazo_revisao(m)} |')
+        return '\n'.join(linhas)
     if any(metas[f.src_uri].get('codigo') for f in itens):
         linhas = ['| Protocolo | Código | Revisão | Data |', '|---|---|---|---|']
         for f in itens:
@@ -448,7 +463,37 @@ def links_de_propriedade(valor, pagina):
     return out
 
 
-def cartao_protocolo(m, pagina):
+def pre_publicacao(f):
+    """Protocolo ainda não vigente, em revisão pela equipe (front matter situacao: pre-publicacao)."""
+    m = metas.get(f.src_uri, {})
+    return m.get('tipo') == 'protocolo' and m.get('situacao') == 'pre-publicacao'
+
+
+PRAZO_REVISAO = 30     # dias para a equipe opinar, contados da divulgação da versão de revisão
+
+
+def prazo_revisao(m):
+    """Data-limite das opiniões (DD/MM/AAAA) de um protocolo em pré-publicação, ou ''."""
+    from datetime import datetime, timedelta
+    try:
+        d = datetime.strptime(str(m.get('divulgado', '')).strip(), '%d/%m/%Y')
+    except ValueError:
+        return ''
+    return (d + timedelta(days=PRAZO_REVISAO)).strftime('%d/%m/%Y')
+
+
+def link_email(config, f, assunto, corpo, rotulo, icone):
+    """Link de e-mail já preenchido com o nome e o endereço da página. Nada é registrado pelo site."""
+    contato = config['extra'].get('contato')
+    if not contato:
+        return ''
+    url = (config.get('site_url') or '').rstrip('/') + '/' + f.url
+    corpo = f'Página: {url}\n\n{corpo}\n\n\nNão inclua dados de pacientes.'
+    href = f'mailto:{contato}?' + urlencode({'subject': assunto, 'body': corpo}, quote_via=quote)
+    return f'[:material-{icone}: {rotulo}](<{href}>)'
+
+
+def cartao_protocolo(m, pagina, config):
     dados = [('Código', m.get('codigo')), ('Revisão', m.get('revisao')),
              ('Data da revisão', m.get('data_revisao')), ('Emissão', m.get('emissao')),
              ('Elaborado por', m.get('elaborado_por')), ('Aprovado por', m.get('aprovado_por'))]
@@ -458,15 +503,40 @@ def cartao_protocolo(m, pagina):
             return f'<a href="#{slugify_titulo("Histórico de revisões", "-")}" title="Ver o histórico de revisões">{v}</a>'
         return v
     celulas = ''.join(f'<div><span>{r}</span><strong>{valor(r, v)}</strong></div>'
-                      for r, v in dados if v)
+                      for r, v in dados if str(v or '').strip('\u200b \n'))
     partes = [f'<div class="ficha-protocolo">{celulas}</div>', '']
     if m.get('pdf'):
         partes += [' '.join(links_de_propriedade(m['pdf'], pagina)), '']
     rel = links_de_propriedade(m.get('relacionados') or [], pagina)
     if rel:
         partes += ['**Veja também:** ' + ' · '.join(rel), '']
-    partes += ['!!! info "Este protocolo não substitui o julgamento clínico"',
-               '    Em caso de divergência, vale o documento oficial (PDF acima).', '']
+    nome = titulo(pagina)
+    opiniao = link_email(config, pagina, f'Opinião sobre o protocolo: {nome}',
+                         'Item do protocolo:\n\nMinha opinião ou sugestão:', 'Enviar minha opinião',
+                         'comment-text-outline')
+    if pre_publicacao(pagina):
+        partes += ['!!! warning "Pré-publicação: este protocolo ainda não está em vigor"',
+                   '    Este texto está em revisão pela equipe de Tocoginecologia e ainda não deve orientar condutas. '
+                   'Os trechos grifados são pontos ainda em discussão.',
+                   '',
+                   '    Leia e mande a sua opinião: cada sugestão será considerada antes da versão final.',
+                   '']
+        prazo = prazo_revisao(m)
+        if prazo:
+            partes += [f'    **Prazo para opiniões: até {prazo}** ({PRAZO_REVISAO} dias a partir da divulgação '
+                       f'desta versão de revisão, em {m["divulgado"]}).', '']
+        erro = link_email(config, pagina, f'Erro no protocolo: {nome}', 'O que está errado ou confuso:',
+                          'Reportar erro', 'alert-circle-outline')
+        if erro or opiniao:
+            partes += ['    ' + ' · '.join(x for x in (erro, opiniao) if x), '']
+    else:
+        erro = link_email(config, pagina, f'Erro no protocolo: {nome}', 'O que está errado ou confuso:',
+                          'Reportar erro', 'alert-circle-outline')
+        partes += ['!!! info "Este protocolo não substitui o julgamento clínico"',
+                   '    Casos não cobertos ou não previstos pelo protocolo devem ser reportados à Coordenação, '
+                   'e prevalece o julgamento clínico no momento do atendimento.', '']
+        if erro or opiniao:
+            partes += ['    ' + ' · '.join(x for x in (erro, opiniao) if x), '']
     return '\n'.join(partes) + '\n'
 
 
@@ -489,7 +559,7 @@ def paginas_da_pasta(pasta):
 def acesso_rapido(pagina):
     """Atalhos do plantão: cada protocolo (com o fluxograma), as calculadoras e os textos-padrão."""
     blocos = []
-    prot = paginas_da_pasta('Protocolos')
+    prot = [f for f in paginas_da_pasta('Protocolos') if not pre_publicacao(f)]   # só os vigentes
     if prot:
         itens = []
         for f in prot:
@@ -497,9 +567,11 @@ def acesso_rapido(pagina):
             itens.append(f'<li><a href="{url}">{html.escape(titulo(f))}</a>'
                          f' <a class="atalho-sub" href="{url}#{slugify_titulo("5. Fluxograma", "-")}">fluxograma</a></li>')
         blocos.append(('Protocolos', itens))
-    for pasta, rotulo in (('Ferramentas', 'Calculadoras'), ('Textos-padrão', 'Para o prontuário'),
-                          ('Fluxos', 'Fluxos')):
+    for pasta, rotulo in (('Ferramentas', 'Calculadoras'), ('Textos-padrão', 'Prontuário'),
+                          ('Fluxos', 'Fluxos assistenciais')):
         fs = paginas_da_pasta(pasta)
+        if pasta == 'Fluxos':                       # internos e externos ficam em subpastas
+            fs = fs + paginas_da_pasta('Fluxos/Internos') + paginas_da_pasta('Fluxos/Externos')
         if fs:
             blocos.append((rotulo, [f'<li><a href="{link_relativo(pagina, f)}">{html.escape(titulo(f))}</a></li>'
                                     for f in fs]))

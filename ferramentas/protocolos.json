@@ -3,5 +3,19 @@
     "pasta": "~/Documents/HES/Protocolos/perda gestacional precoce",
     "codigo": "PRI-PROV-01",
     "prefixo": "pgp"
+  },
+  "Hemorragia pós-parto": {
+    "pasta": "~/Documents/HES/Protocolos/hemorragia puerperal ou pós-parto",
+    "codigo": "",
+    "prefixo": "hpp",
+    "situacao": "pre-publicacao",
+    "divulgado": "17/12/2026"
+  },
+  "Síndromes hipertensivas da gestação": {
+    "pasta": "~/Documents/HES/Protocolos/hipertensão, pré-eclâmpsia e eclâmpsia",
+    "codigo": "",
+    "prefixo": "has",
+    "situacao": "pre-publicacao",
+    "divulgado": "17/12/2026"
   }
 }

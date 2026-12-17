@@ -187,10 +187,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('pasta')
     ap.add_argument('--titulo', required=True, help='nome da página (= nome do arquivo e do wikilink)')
-    ap.add_argument('--codigo', required=True)
+    ap.add_argument('--codigo', default='', help='código do protocolo (pode faltar na pré-publicação)')
     ap.add_argument('--prefixo', required=True, help='prefixo curto dos arquivos de figura')
     ap.add_argument('--pdf')
     ap.add_argument('--relacionado', action='append', default=[])
+    ap.add_argument('--pre-publicacao', action='store_true',
+                    help='protocolo ainda não vigente, aberto à revisão da equipe')
+    ap.add_argument('--divulgado', help='pré-publicação: data (DD/MM/AAAA) da divulgação da versão de revisão; '
+                                        'o prazo para opiniões é de 30 dias a partir dela')
     a = ap.parse_args()
 
     d = json.load(open(os.path.join(a.pasta, 'protocolo.json'), encoding='utf-8'))
@@ -200,12 +204,17 @@ def main():
 
     pdf_nome = None
     if a.pdf:
-        pdf_nome = f'{a.codigo} {a.titulo} rev{cab["revisao"]}.pdf'
+        pdf_nome = (f'{a.titulo} rev{cab["revisao"]} pré-publicação.pdf' if a.pre_publicacao
+                    else f'{a.codigo} {a.titulo} rev{cab["revisao"]}.pdf'.strip())
 
     fm = ['---',
           f'title: {yaml_str(a.titulo)}',
-          'tipo: protocolo',
-          f'codigo: {yaml_str(a.codigo)}',
+          'tipo: protocolo']
+    if a.pre_publicacao:
+        fm.append('situacao: pre-publicacao')
+        if a.divulgado:
+            fm.append(f'divulgado: {yaml_str(a.divulgado)}')
+    fm += [f'codigo: {yaml_str(a.codigo)}',
           f'assunto: {yaml_str(cab["assunto"])}',
           f'origem: {yaml_str(cab["origem"])}',
           f'revisao: {yaml_str(cab["revisao"])}',
@@ -214,7 +223,9 @@ def main():
           f'elaborado_por: {yaml_str(d["rodape"]["elaborado_por"])}',
           f'aprovado_por: {yaml_str(d["rodape"]["aprovado_por"])}']
     if pdf_nome:
-        fm.append(f'pdf: {yaml_str("[[" + pdf_nome + "|PDF oficial · revisão " + cab["revisao"] + "]]")}')
+        rotulo = ('PDF para revisão · pré-publicação' if a.pre_publicacao
+                  else 'PDF oficial · revisão ' + cab['revisao'])
+        fm.append(f'pdf: {yaml_str("[[" + pdf_nome + "|" + rotulo + "]]")}')
     fm.append('relacionados:' + ('' if a.relacionado else ' []'))
     fm += [f'  - {yaml_str("[[" + r + "]]")}' for r in a.relacionado]
     fm += ['---', '',
