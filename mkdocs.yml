@@ -17,6 +17,8 @@ draft_docs: |
 not_in_nav: |               # ficam no rodapé, fora das abas
   /Sobre.md
   /Fale conosco.md
+  /Wiki/Categorias.md
+  /Wiki/Siglas.md
 
 theme:
   name: material

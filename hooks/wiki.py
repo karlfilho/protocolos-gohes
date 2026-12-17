@@ -51,7 +51,9 @@ FIGURA_LEGENDA = re.compile(r'!\[\[([^\[\]|\n]+?\.(?:svg|png|jpe?g|gif|webp|avif
 LISTA = re.compile(r'<!--\s*lista:\s*(.+?)\s*-->')
 ACESSO_RAPIDO = re.compile(r'<!--\s*acesso-rapido\s*-->')
 NOVIDADES = re.compile(r'<!--\s*novidades:\s*(\d+)\s*-->')
-SUGERIDO = re.compile(r'<!--\s*artigo-sugerido\s*-->')
+SUGERIDO = re.compile(r'<!--\s*artigo-sugerido(\s*:\s*lateral)?\s*-->')
+ULTIMOS = re.compile(r'<!--\s*ultimos-artigos:\s*(\d+)\s*-->')
+PAGINAS_DE_APOIO = ('Wiki/Categorias.md', 'Wiki/Siglas.md')     # ficam à parte da lista de artigos
 TITULO_HTML = re.compile(r'(<h[1-6][^>]*>)(.*?)(</h[1-6]>)', re.S)
 ABBR = re.compile(r'<abbr[^>]*>(.*?)</abbr>', re.S)
 COMENTARIO = re.compile(r'%%.*?%%', re.S)
@@ -280,7 +282,8 @@ def transformar(texto, pagina, files):
     texto = LISTA.sub(lambda m: lista(m.group(1), pagina), texto)
     texto = ACESSO_RAPIDO.sub(lambda m: acesso_rapido(pagina), texto)
     texto = NOVIDADES.sub(lambda m: novidades(int(m.group(1))), texto)
-    texto = SUGERIDO.sub(lambda m: artigo_sugerido(pagina), texto)
+    texto = SUGERIDO.sub(lambda m: artigo_sugerido(pagina, bool(m.group(1))), texto)
+    texto = ULTIMOS.sub(lambda m: ultimos_artigos(int(m.group(1)), pagina), texto)
     return WIKILINK.sub(lambda m: wikilink(m, pagina), texto)
 
 
@@ -416,6 +419,7 @@ def lista(pasta, pagina):
     itens = sorted(
         (f for f in {id(v): v for v in paginas.values()}.values()
          if posixpath.dirname(f.src_uri) == pasta and not f.src_uri.endswith('index.md')
+         and f.src_uri not in PAGINAS_DE_APOIO
          and (not filtro or (filtro == 'pre-publicacao') == pre_publicacao(f))),
         key=lambda f: titulo(f).lower())
     if not itens:
@@ -654,9 +658,32 @@ def resumo_artigo(f, limite=320):
     return metas.get(f.src_uri, {}).get('descricao', '')
 
 
-def artigo_sugerido(pagina):
+def ultimos_artigos(n, pagina):
+    """Os n artigos da Wiki publicados mais recentemente (data de 'publicado:')."""
+    from datetime import datetime
+
+    def data(f):
+        try:
+            return datetime.strptime(str(metas[f.src_uri].get('publicado', '')).strip(), '%d/%m/%Y')
+        except ValueError:
+            return datetime.min
     arts = [f for f in paginas_da_pasta('Wiki')
-            if metas.get(f.src_uri, {}).get('tipo') == 'artigo' and f.src_uri != 'Wiki/Siglas.md']
+            if metas.get(f.src_uri, {}).get('tipo') == 'artigo' and f.src_uri not in PAGINAS_DE_APOIO
+            and data(f) > datetime.min]
+    arts.sort(key=lambda f: (data(f), titulo(f).lower()), reverse=True)
+    if not arts:
+        return ''
+    linhas = []
+    for f in arts[:n]:
+        desc = metas[f.src_uri].get('descricao', '')
+        linhas.append(f'- [{titulo(f)}]({link_relativo(pagina, f)}) · *{metas[f.src_uri]["publicado"]}*'
+                      + (f'  \n  {desc}' if desc else ''))
+    return '\n'.join(linhas)
+
+
+def artigo_sugerido(pagina, lateral=False):
+    arts = [f for f in paginas_da_pasta('Wiki')
+            if metas.get(f.src_uri, {}).get('tipo') == 'artigo' and f.src_uri not in PAGINAS_DE_APOIO]
     if not arts:
         return ''
     from mkdocs.utils import get_relative_url
@@ -664,8 +691,9 @@ def artigo_sugerido(pagina):
     dados = [{'t': titulo(f), 'u': get_relative_url(f.url, pagina.url), 'r': resumo_artigo(f)} for f in arts]
     primeiro = dados[0]
     js = json.dumps(dados, ensure_ascii=False).replace('</', '<\\/')
-    return (f'<div class="artigo-sugerido" aria-live="polite">'
-            f'<p class="sugerido-titulo"><a href="{primeiro["u"]}">{html.escape(primeiro["t"])}</a></p>'
+    return (f'<div class="artigo-sugerido{" sugerido-lateral" if lateral else ""}" aria-live="polite">'
+            + ('<p class="sugerido-rotulo">Artigo sugerido</p>' if lateral else '')
+            + f'<p class="sugerido-titulo"><a href="{primeiro["u"]}">{html.escape(primeiro["t"])}</a></p>'
             f'<p class="sugerido-resumo">{html.escape(primeiro["r"])}</p>'
             f'<p class="sugerido-acoes"><a class="sugerido-ler" href="{primeiro["u"]}">Ler o artigo</a>'
             f'<button type="button" class="sugerido-outro" hidden>Sugerir outro</button></p>'

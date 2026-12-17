@@ -326,23 +326,30 @@
 }
 
 /* ---------- página inicial: artigo sugerido ---------- */
-.md-typeset .artigo-sugerido {
+.artigo-sugerido {
   border: 1px solid var(--cartao-borda); border-left: 4px solid var(--md-typeset-a-color);
   border-radius: 10px; background: var(--cartao-bg); padding: 1rem 1.3rem; margin: 1em 0 1.4em;
 }
-.md-typeset .artigo-sugerido p { margin: 0 0 .5em; }
-.md-typeset .sugerido-rotulo { font-size: .68rem; text-transform: uppercase; letter-spacing: .06em;
+.artigo-sugerido p { margin: 0 0 .5em; }
+.sugerido-rotulo { font-size: .68rem; text-transform: uppercase; letter-spacing: .06em;
   font-weight: 600; color: var(--md-default-fg-color--light); }
-.md-typeset .sugerido-titulo { font-size: 1.15rem; font-weight: 700; line-height: 1.3; }
-.md-typeset .sugerido-titulo a { text-decoration: none; }
-.md-typeset .sugerido-resumo { color: var(--md-default-fg-color); }
-.md-typeset .sugerido-acoes { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; align-items: center; margin: .8em 0 0 !important; }
-.md-typeset .sugerido-ler { font-weight: 600; }
-.md-typeset .sugerido-outro {
+.sugerido-titulo { font-size: 1.15rem; font-weight: 700; line-height: 1.3; }
+.sugerido-titulo a { text-decoration: none; }
+.sugerido-resumo { color: var(--md-default-fg-color); }
+.sugerido-acoes { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; align-items: center; margin: .8em 0 0 !important; }
+.sugerido-ler { font-weight: 600; }
+.sugerido-outro {
   font: inherit; font-size: .8rem; cursor: pointer; color: var(--md-typeset-a-color);
   background: none; border: 1px solid var(--cartao-borda); border-radius: 6px; padding: .3em .9em;
 }
-.md-typeset .sugerido-outro:hover, .md-typeset .sugerido-outro:focus-visible { border-color: var(--md-typeset-a-color); }
+.sugerido-outro:hover, .sugerido-outro:focus-visible { border-color: var(--md-typeset-a-color); }
+
+/* na coluna da direita (Wiki): mais estreito, sem margens do texto */
+.artigo-sugerido.sugerido-lateral { margin: 1.2rem 0 0; padding: .8rem 1rem; font-size: .72rem; }
+.artigo-sugerido.sugerido-lateral .sugerido-titulo { font-size: .85rem; }
+.artigo-sugerido.sugerido-lateral .sugerido-resumo { font-size: .7rem; line-height: 1.5; }
+.artigo-sugerido.sugerido-lateral p { margin: 0 0 .4em; }
+
 
 /* ---------- aviso de erro no fim da página ---------- */
 .md-typeset .avisar-erro { font-size: .74rem; margin-top: 2.5em; }

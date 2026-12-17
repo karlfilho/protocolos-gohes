@@ -1,6 +1,19 @@
 /* Artigo sugerido da página inicial: sorteia um artigo da Wiki a cada visita (nada é registrado). */
 (function () {
   'use strict';
+  /* Em telas largas o quadro vai para a coluna da direita; nas estreitas, volta ao lugar no texto. */
+  function lateral(caixa) {
+    const marca = document.createComment('artigo-sugerido');
+    caixa.before(marca);
+    const larga = window.matchMedia('(min-width: 76.25em)');
+    function posicionar() {
+      const coluna = document.querySelector('.md-sidebar--secondary .md-sidebar__inner');
+      if (larga.matches && coluna) coluna.appendChild(caixa); else marca.after(caixa);
+    }
+    posicionar();
+    larga.addEventListener('change', posicionar);
+  }
+
   function iniciar() {
     const caixa = document.querySelector('.artigo-sugerido');
     if (!caixa || caixa.dataset.pronto) return;
@@ -22,6 +35,7 @@
       resumo.textContent = lista[i].r;
     }
     sortear();
+    if (caixa.classList.contains('sugerido-lateral')) lateral(caixa);
     if (lista.length > 1) { outro.hidden = false; outro.addEventListener('click', sortear); }
   }
   if (typeof document$ !== 'undefined') document$.subscribe(iniciar);
