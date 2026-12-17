@@ -59,7 +59,7 @@ Artigos de estudo no formato de enciclopédia, escritos pelo Claude Code com bas
 
 - **Revisão:** artigo novo ou alterado fica em `docs/Para revisar/` até a aprovação. Essa pasta é `draft_docs` (só aparece no `mkdocs serve`) e está no `.gitignore` (nunca vai ao GitHub). Aprovado, o artigo vai para `docs/Wiki/` com `publicado:`, `atualizado:` e `revisado_por:`.
 - **Recomendações:** toda recomendação de conduta remete ao protocolo, com link para o item: `[[Perda gestacional precoce#4.6.1. Esvaziamento medicamentoso|protocolo, item 4.6.1]]`. No site, esses links aparecem como etiqueta. O que as diretrizes externas dizem entra como conteúdo de estudo, ao lado do que o HES adota.
-- **Referências:** cite com notas `[^chave]` e deixe `<!-- referencias -->` sob o título "Referências". As chaves vêm do campo `refs` dos `protocolo_fonte.json` e de `ferramentas/bibliografia.json`.
+- **Referências:** cite com notas `[^chave]` e deixe `<!-- referencias -->` sob o título "Referências". As chaves vêm do campo `refs` dos `protocolo_fonte.json` e de `ferramentas/bibliografia.json`. Se a mesma chave tiver referências diferentes em dois protocolos (ex.: `nice` = NG126 e NG133), o `referencias.py` para sem escrever nada; resolva fixando a chave em `bibliografia.json`, que prevalece na Wiki. Ele também se recusa a trocar a referência de um artigo já publicado, salvo com `--trocar-publicadas`. `--conferir` confere sem escrever.
 
 ```bash
 .venv/bin/python ferramentas/referencias.py     # escreve as referências no fim de cada artigo
