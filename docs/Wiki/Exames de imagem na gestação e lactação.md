@@ -5,7 +5,7 @@ aliases: [Exames de imagem na gestação, Exames de imagem na lactação, Radia�
 descricao: Riscos de USG, RM, raio X, TC, medicina nuclear e contrastes para a gestante e o feto, amamentação e escolha do exame na suspeita de apendicite.
 tags: [Diagnóstico, Segurança do paciente, Urgência]
 publicado: 17/12/2026
-atualizado: 17/12/2026
+atualizado: 20/12/2026
 revisado_por: Karl Richard Busse Filho
 ---
 
@@ -64,11 +64,13 @@ Fonte: ACOG, Tabela 3. A dose real varia com a idade gestacional, o biotipo da m
 
 ### O risco de câncer
 
-Nessas doses, o risco que resta é o de câncer na infância. Segundo o ACOG, 10 a 20 mGy podem multiplicar por 1,5 a 2,0 o risco de leucemia, que é de cerca de 1 em 3.000 sem exposição; por isso a exposição a radiação diagnóstica, sozinha, não justifica indicar a interrupção da gestação.[^acog2017imagem] Uma dose de 20 mGy corresponde a um acréscimo estimado de cerca de 0,8% no risco de câncer ao longo da vida.[^acrspr2023] Numa coorte de 1,8 milhão de pares mãe-filho em Ontário, a TC ou a medicina nuclear na gestação não aumentou o câncer na infância (HR 0,68; IC 95% 0,25 a 1,80), mas o intervalo de confiança não permite excluir um aumento.[^ray2010]
+Nessas doses, o único risco estabelecido é o de câncer na infância; um estudo de 2026 sugere outros efeitos (ver a seção seguinte). Segundo o ACOG, 10 a 20 mGy podem multiplicar por 1,5 a 2,0 o risco de leucemia, que é de cerca de 1 em 3.000 sem exposição; por isso a exposição a radiação diagnóstica, sozinha, não justifica indicar a interrupção da gestação.[^acog2017imagem] Uma dose de 20 mGy corresponde a um acréscimo estimado de cerca de 0,8% no risco de câncer ao longo da vida.[^acrspr2023] Numa coorte de 1,8 milhão de pares mãe-filho em Ontário, a TC ou a medicina nuclear na gestação não aumentou o câncer na infância (HR 0,68; IC 95% 0,25 a 1,80), mas o intervalo de confiança não permite excluir um aumento.[^ray2010]
 
 ### Um estudo que contraria o limiar
 
-Em 2026, uma coorte nacional coreana pareada por escore de propensão associou a TC no primeiro trimestre a malformações congênitas maiores (OR 1,14) e a paralisia cerebral (HR 2,10). A TC nas duas semanas seguintes à DUM, antes da concepção, não teve essa associação.[^kang2026] É um estudo observacional isolado, e os próprios autores admitem que a gravidade do quadro que levou à TC pode explicar parte do achado.[^kang2026] Até dezembro de 2026, nenhuma sociedade mudou a recomendação por causa dele.
+Em 2026, uma coorte nacional coreana pareada por escore de propensão associou a TC no primeiro trimestre a malformações congênitas maiores (5,4% contra 4,8%; OR 1,14) e a paralisia cerebral (HR 2,10). A dose fetal não foi medida: foi estimada pela região do exame, com média de 13,7 mGy.[^kang2026] A TC nos 14 dias seguintes à DUM, fase que os autores tratam como anterior à implantação, não teve essa associação.[^kang2026]
+
+É um estudo observacional isolado, só de nascidos vivos, e os próprios autores admitem que a gravidade do quadro que levou à TC pode explicar parte do achado.[^kang2026] A associação com paralisia cerebral também apareceu na TC do terceiro trimestre, depois da formação dos órgãos, e a com cardiopatia congênita também apareceu na TC fora do abdome e da pelve, em que o feto recebe só radiação espalhada; os autores pedem cautela com os achados do fim da gestação, quando a TC costuma refletir quadros mais graves.[^kang2026] Eles concluem que a mulher que já fez o exame pode ser tranquilizada de que o risco é baixo.[^kang2026] Até dezembro de 2026, nenhuma sociedade mudou a recomendação por causa dele.
 
 ## Medicina nuclear
 
@@ -78,9 +80,11 @@ O tecnécio-99m, o isótopo mais usado, expõe o feto a menos de 5 mGy e é cons
 
 A RM não usa radiação ionizante. Os estudos não mostram efeito adverso atribuível à RM em nenhum trimestre, a 1,5 T ou a 3 T. Por precaução, a associação canadense de radiologistas prefere 1,5 T no primeiro trimestre.[^car2021] Na maior coorte sobre o tema, com 1,4 milhão de nascimentos, a RM no primeiro trimestre não aumentou natimortalidade, anomalias congênitas, neoplasias nem perda auditiva até os 4 anos.[^ray2016]
 
+A RM da gestante é feita no modo normal de operação do aparelho, que limita a taxa de absorção específica (SAR) de corpo inteiro a 2 W/kg e o aumento da temperatura corporal a 0,5 °C; o peso é medido logo antes do exame, para o cálculo correto.[^car2021] Nos estudos com testes auditivos, o ruído da RM de até 3 T no segundo e no terceiro trimestres não lesou a audição fetal; no primeiro trimestre, com menos dados, a RM de até 1,5 T é considerada segura.[^car2021] Medicação para diminuir o movimento fetal durante o exame não é recomendada.[^car2021] A profissional grávida pode trabalhar no setor de RM, mas não deve ficar na sala do magneto durante a aquisição das imagens, salvo quando precisar entrar.[^car2021]
+
 ### Gadolínio
 
-O gadolínio atravessa a placenta. Na mesma coorte de Ontário, a RM com gadolínio em qualquer momento da gestação associou-se a mais natimortos ou óbitos neonatais (RR ajustado 3,70, com só 7 eventos) e a mais doenças reumatológicas, inflamatórias ou infiltrativas da pele na infância (HR 1,36).[^ray2016] Por isso as sociedades de radiologia só o recomendam quando for absolutamente necessário.[^car2021] Para o ACOG, ele só deve ser usado se melhorar muito o desempenho diagnóstico e se esperar que melhore o desfecho materno ou fetal.[^acog2017imagem]
+O gadolínio atravessa a placenta. Na mesma coorte de Ontário, a RM com gadolínio em qualquer momento da gestação associou-se a mais natimortos ou óbitos neonatais (RR ajustado 3,70, com só 7 eventos) e a mais doenças reumatológicas, inflamatórias ou infiltrativas da pele na infância (HR 1,36).[^ray2016] Por isso as sociedades de radiologia só o recomendam quando for absolutamente necessário.[^car2021] Para o ACOG, ele só deve ser usado se melhorar muito o desempenho diagnóstico e se esperar que melhore o desfecho materno ou fetal.[^acog2017imagem] A associação canadense recomenda que a paciente e a equipe consintam no uso depois de informadas dos dados de dano fetal em animais e em humanos.[^car2021]
 
 ## Contraste iodado
 
@@ -94,9 +98,9 @@ Não é preciso suspender a amamentação depois de contraste iodado ou de gadol
 
 ### O que a IDSA recomenda
 
-A diretriz de 2024 da Sociedade Americana de Doenças Infecciosas (IDSA) sugere a USG abdominal como primeiro exame na gestante com suspeita de apendicite e a RM quando a USG é inconclusiva e a suspeita persiste. Ir direto à RM também é razoável quando ela está disponível. A recomendação é condicional, com certeza da evidência muito baixa.[^idsa2024]
+A diretriz de 2024 da Sociedade Americana de Doenças Infecciosas (IDSA) sugere a USG abdominal como primeiro exame na gestante com suspeita de apendicite e a RM quando a USG é inconclusiva e a suspeita persiste. Ir direto à RM também é razoável quando ela está disponível. Segundo o próprio painel, a sequência USG e depois RM provavelmente dá o mesmo resultado que a RM direto. A recomendação é condicional, com certeza da evidência muito baixa.[^idsa2024]
 
-A diretriz compara só a USG e a RM na gestante. **Ela não avalia a TC na gestação nem trata da segurança da radiação.**[^idsa2024] Para adultos não grávidos, a mesma diretriz sugere a TC como primeiro exame.[^idsa2024]
+A diretriz compara só a USG e a RM na gestante. **Ela não avalia a TC na gestação nem trata da segurança da radiação.**[^idsa2024] A preferência pela USG inicial se apoia em só 11 gestantes com resultado definitivo.[^idsa2024] Para adultos não grávidos, a mesma diretriz sugere a TC como primeiro exame.[^idsa2024]
 
 ### O que o ACOG recomenda
 
@@ -108,7 +112,8 @@ O ACOG também prefere a RM à USG na apendicite quando ela está disponível, p
 
 | Exame na gestante | Sensibilidade | Especificidade |
 |---|---|---|
-| USG, contando os resultados duvidosos | 26% | 100% |
+| USG, só os resultados definitivos (2 estudos, 11 gestantes) | 100% | 92% |
+| USG, contando os resultados duvidosos (3 estudos, 579 gestantes) | 26% | 100% |
 | RM como primeiro exame (11 estudos, 1.512 gestantes) | 93% | 96% |
 | RM depois de USG inconclusiva (7 estudos, 479 gestantes) | 100% | 98% |
 
@@ -122,7 +127,7 @@ A cirurgia sem diagnóstico firme erra mais na gestante. Numa coorte de 3.133 ge
 
 Esperar também custa. Em 8.087 gestantes com apendicite complicada, cada dia de atraso até a cirurgia aumentou em 23% a chance de parto prematuro, trabalho de parto prematuro ou abortamento.[^ashbrook2022]
 
-Por isso, deixar de fazer o exame não é a opção mais segura para o feto. Um exame que confirma ou afasta a apendicite evita tanto a cirurgia desnecessária quanto o atraso. Uma TC de abdome e pelve dá ao concepto 10 a 25 mGy,[^acrspr2023] abaixo do limiar dos efeitos determinísticos. É o raciocínio do ACOG: quando a RM não está disponível a tempo, a TC não deve ser negada.[^acog2017imagem]
+Por isso, deixar de fazer o exame não é a opção mais segura para o feto. Um exame que confirma ou afasta a apendicite evita tanto a cirurgia desnecessária quanto o atraso. Uma TC de abdome e pelve dá ao concepto 10 a 25 mGy,[^acrspr2023] abaixo do limiar dos efeitos determinísticos. É o raciocínio do ACOG: quando a RM não está disponível a tempo, a TC não deve ser negada.[^acog2017imagem] Em adultos e crianças, a TC de dose reduzida teve desempenho diagnóstico semelhante ao da dose padrão; ela não foi estudada em gestantes.[^idsa2024]
 
 ## No HES
 
