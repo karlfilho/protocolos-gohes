@@ -15,7 +15,7 @@ O que este hook faz (nada disso altera o conteúdo das páginas):
   pasta "Para revisar/" (draft_docs)               → só no `mkdocs serve` local, com faixa "Em revisão";
                                                      fora do site e do git (.gitignore)
   <!-- referencias -->                             → lugar das notas de rodapé [^chave] (estilo Wikipedia)
-  front matter tipo: artigo                        → linha "Publicado em / atualizado em / revisado por"
+  front matter tipo: artigo                        → linha "Publicado em / atualizado em / Autor"
   <!-- acesso-rapido -->                           → atalhos para protocolos, calculadoras e fluxogramas
   <!-- novidades: N -->                            → as N entradas mais recentes de Novidades.md
   <!-- artigo-sugerido -->                         → artigo da Wiki sorteado a cada visita (javascripts/sugerido.js)
@@ -275,7 +275,7 @@ def linha_datas(m, em_revisao):
         if m.get('atualizado') and m.get('atualizado') != m.get('publicado'):
             partes.append(f'atualizado em {m["atualizado"]}')
         if m.get('revisado_por'):
-            partes.append(f'revisado por {m["revisado_por"]}')
+            partes.append(f'Autor {m["revisado_por"]}')
     return f'<p class="artigo-datas">{" · ".join(partes)}</p>\n\n' if partes else ''
 
 
