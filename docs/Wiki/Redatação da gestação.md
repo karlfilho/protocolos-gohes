@@ -7,6 +7,8 @@ tags: [Ultrassonografia, Diagnóstico]
 publicado: 08/11/2026
 atualizado: 08/11/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "08/11/2026: Publicação do artigo."
 ---
 
 A **datação da gestação** é a definição da idade gestacional (IG) e da data provável do parto (DPP). A **redatação** é a troca da datação pela data da última menstruação (DUM) pela datação da ultrassonografia (USG), quando as duas divergem além de um limite. A datação precisa orienta o momento dos cuidados, a interpretação de exames, a avaliação do crescimento fetal e a prevenção do parto pré-termo e pós-termo.[^acog700] A conduta obstétrica depende, sobretudo, da IG.[^ms2022]

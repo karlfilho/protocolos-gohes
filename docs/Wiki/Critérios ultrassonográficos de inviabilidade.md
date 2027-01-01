@@ -7,6 +7,9 @@ tags: [Primeiro trimestre, Ultrassonografia]
 publicado: 06/11/2026
 atualizado: 05/11/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "15/12/2026: Passa a citar a edição de 2025 do protocolo da FEBRASGO."
+  - "06/11/2026: Publicação do artigo."
 ---
 
 Os **critérios ultrassonográficos de inviabilidade** são limiares de medida na ultrassonografia (USG) transvaginal que permitem afirmar que uma gestação intrauterina não vai evoluir. Foram definidos pela Society of Radiologists in Ultrasound (SRU) em 2013 e adotados pela FEBRASGO e pelo ACOG.[^doubilet][^febrasgo2025][^acog200] Foram escolhidos para ter **especificidade de 100%**: quando um critério é atingido, a perda está confirmada. Eles servem para confirmar a perda, não para excluí-la.[^kalantari]

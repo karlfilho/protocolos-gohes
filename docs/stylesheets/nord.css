@@ -368,6 +368,9 @@
 
 /* ---------- artigos da wiki ---------- */
 .md-typeset .artigo-datas { font-size: .74rem; color: var(--md-default-fg-color--light); margin: -.8em 0 1.4em; }
+.md-typeset .fundamentacao { font-size: .74rem; color: var(--md-default-fg-color--light); margin: -.4em 0 1em; }
+.md-typeset .fundamentacao p { margin: 0; }
+.md-typeset .historico { font-size: .74rem; color: var(--md-default-fg-color--light); }
 .md-typeset .footnote { font-size: .78rem; }
 .md-typeset .footnote ol { margin-left: 1.2em; }
 .md-typeset .md-tag { font-size: .68rem; background: var(--tabela-cab); }

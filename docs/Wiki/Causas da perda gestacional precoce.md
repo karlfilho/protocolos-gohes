@@ -7,6 +7,8 @@ tags: [Primeiro trimestre]
 publicado: 07/11/2026
 atualizado: 06/11/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "07/11/2026: Publicação do artigo."
 ---
 
 A principal **causa da perda gestacional precoce** é a alteração cromossômica do embrião, que aparece na maioria dos materiais de abortamento examinados.[^quenby][^ms2022] Na maior parte dos casos, porém, a causa de uma perda isolada não é determinada.[^ms2011][^ms2022] Muitos fatores aumentam o risco, mas uma associação estatística não prova que o fator tenha causado uma perda em particular.

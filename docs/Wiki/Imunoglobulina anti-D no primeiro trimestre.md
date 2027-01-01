@@ -7,6 +7,9 @@ tags: [Farmacologia, Primeiro trimestre, Aloimunização]
 publicado: 06/11/2026
 atualizado: 15/12/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "15/12/2026: Edição de 2025 do protocolo da FEBRASGO."
+  - "06/11/2026: Publicação do artigo."
 ---
 
 A **imunoglobulina anti-D** previne a aloimunização contra o antígeno RhD em gestantes Rh-negativas expostas a sangue fetal Rh-positivo. Depois de 12 semanas, a indicação nos casos de esvaziamento uterino é consensual. **Antes de 12 semanas, o uso é controverso.** A evidência é de certeza muito baixa nos dois sentidos, e desde 2022 as diretrizes internacionais tendem a não aplicar a imunoglobulina nessa fase.[^oms][^nice][^acogrh] No HES, não se administra antes de 12 semanas completas [[Perda gestacional precoce#4.8. Medidas para todas as pacientes|protocolo, item 4.8]].

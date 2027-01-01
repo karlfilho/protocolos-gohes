@@ -5,13 +5,17 @@ aliases: [Parto com fórceps, Parto com vácuo-extrator, Vácuo-extrator, Vácuo
 descricao: Indicações, pré-requisitos, classificação, escolha entre fórceps e vácuo-extrator, quando desistir e cuidados após o parto vaginal operatório.
 tags: [Procedimentos, Segurança do paciente]
 publicado: 08/11/2026
-atualizado: 15/12/2026
+atualizado: 01/01/2027
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "01/01/2027: Quando parar o vácuo e limite de 12 minutos de aplicação; campânula macia e rígida; antibiótico pela OMS de 2021 e diferença para o CAISM; coorte britânica sobre a episiotomia; prazos do ACOG de 2024. Retirada uma frase sobre uma atualização do RCOG de 2023, não confirmada na fonte."
+  - "15/12/2026: Novo nome (antes, Parto com fórceps) e seção sobre a altura da cabeça pelo abdome e pelo toque."
+  - "08/11/2026: Publicação do artigo."
 ---
 
 O **parto instrumentalizado**, também chamado **parto vaginal operatório**, instrumental ou assistido, é o parto vaginal feito com a ajuda de um instrumento: o **fórceps** ou o **vácuo-extrator**. Os dois são usados no segundo período do trabalho de parto, com dilatação completa, quando é preciso abreviar o nascimento. Ambos são contraindicados antes da dilatação completa.[^rcog26]
 
-Diante de um problema no período expulsivo, há três caminhos: aguardar o parto espontâneo, tentar o parto vaginal operatório ou fazer uma cesariana.[^ranzcog] A cesariana com dilatação completa e a cabeça profunda na pelve é tecnicamente difícil. Comparada à cesariana no primeiro período, tem mais extensões da histerotomia, hemorragia, transfusão, lesão de bexiga e internação em terapia intensiva.[^ranzcog] Depois de um parto vaginal operatório, a probabilidade de parto vaginal espontâneo nos partos seguintes é alta:[^rcog26] de 78% a 91% após o primeiro parto.[^ranzcog]
+Diante de um problema no período expulsivo, há três caminhos: aguardar o parto espontâneo, tentar o parto vaginal operatório ou fazer uma cesariana.[^ranzcog] A cesariana com dilatação completa e a cabeça profunda na pelve é tecnicamente difícil. Comparada à cesariana no primeiro período, tem mais extensões da histerotomia, hemorragia, transfusão, lesão de bexiga e internação em terapia intensiva.[^ranzcog] Depois de um parto vaginal operatório, a probabilidade de parto vaginal espontâneo nos partos seguintes é alta:[^rcog26] de 78% a 91% após o primeiro parto.[^ranzcog] Num dos estudos citados pelo RCOG, tiveram parto vaginal na gestação seguinte 80% das mulheres com parto operatório e 30% das que fizeram cesariana no segundo período.[^rcog26]
 
 ## Indicações
 
@@ -28,7 +32,7 @@ Nenhuma indicação é absoluta, e o julgamento clínico é necessário em todos
 
 <small>Fonte: RCOG, 2020.[^rcog26]</small>
 
-Os prazos são orientações. Em coorte retrospectiva de 15.759 nulíparas, a morbidade materna aumentou significativamente após 3 horas de segundo período e mais ainda após 4 horas.[^rcog26] As Diretrizes Nacionais de Assistência ao Parto Normal usam outra referência: confirmam a falha de progresso quando a **fase ativa** do segundo período passa de 2 horas na nulípara e de 1 hora na multípara. Nesse caso, a mulher deve ser avaliada por médico treinado em parto vaginal operatório, se o nascimento não for iminente.[^msparto]
+Os prazos são orientações. Em coorte retrospectiva de 15.759 nulíparas, a morbidade materna aumentou significativamente após 3 horas de segundo período e mais ainda após 4 horas.[^rcog26] As Diretrizes Nacionais de Assistência ao Parto Normal usam outra referência: confirmam a falha de progresso quando a **fase ativa** do segundo período passa de 2 horas na nulípara e de 1 hora na multípara. Nesse caso, a mulher deve ser avaliada por médico treinado em parto vaginal operatório, se o nascimento não for iminente.[^msparto] O American College of Obstetricians and Gynecologists (ACOG) espera mais: só chama de prolongado o período expulsivo com mais de 3 horas de puxo na nulípara ou de 2 horas na multípara e, a partir daí, decide caso a caso com a mulher.[^acog2024parto]
 
 ## Contraindicações
 
@@ -77,7 +81,7 @@ O toque sozinho pode enganar. Com bossa ou cavalgamento importantes, a parte da 
 
 ### Posição da cabeça
 
-A ultrassonografia define a posição da cabeça melhor que o exame clínico. Em ensaio clínico multicêntrico, o erro de diagnóstico da posição foi de 1,6% com ultrassonografia, contra 20,2% com o exame clínico (OR 0,06; IC 95% 0,02 a 0,19). Erros de posição ocorrem em todos os níveis de experiência.[^rcog26] O RCOG recomenda a ultrassonografia quando houver dúvida após o exame clínico. Na atualização de 2023, passou a considerá-la recomendável antes da aplicação do fórceps.[^rcog26] Não há evidência para usar rotineiramente a ultrassonografia na avaliação da altura, da flexão e da descida.[^rcog26]
+A ultrassonografia define a posição da cabeça melhor que o exame clínico. Em ensaio clínico multicêntrico, o erro de diagnóstico da posição foi de 1,6% com ultrassonografia, contra 20,2% com o exame clínico (OR 0,06; IC 95% 0,02 a 0,19). Erros de posição ocorrem em todos os níveis de experiência.[^rcog26] O RCOG recomenda a ultrassonografia quando houver dúvida após o exame clínico.[^rcog26] Acertar mais a posição, porém, não bastou para reduzir a morbidade do parto operatório em 514 nulíparas.[^acog2024parto] Não há evidência para usar rotineiramente a ultrassonografia na avaliação da altura, da flexão e da descida.[^rcog26]
 
 ### Analgesia
 
@@ -124,6 +128,8 @@ O operador escolhe o instrumento mais adequado à situação e à sua habilidade
 
 A revisão Cochrane também encontrou, com o fórceps, mais incontinência ou alteração da continência e mais lesão facial do recém-nascido (RR 5,10; IC 95% 1,12 a 23,25).[^omahony] Os autores concluem que o fórceps e a campânula metálica do vácuo são os mais eficazes para conseguir o parto vaginal. O fórceps tem mais risco de trauma materno, e a campânula metálica, de trauma neonatal.[^omahony]
 
+A escolha da campânula do vácuo também importa. Comparada à rígida, a macia falha mais (OR 1,6; IC 95% 1,2 a 2,3) e fere menos o couro cabeludo do recém-nascido (OR 0,4; IC 95% 0,3 a 0,6).[^rcog26]
+
 ## Fórceps rotacional
 
 Os partos rotacionais devem ser feitos por operadores experientes. As opções são o fórceps rotacional de Kielland, a rotação manual seguida de fórceps de tração direta ou de vácuo, e o vácuo rotacional.[^rcog26] Comparado ao vácuo rotacional, o Kielland falhou menos (RR 0,32; IC 95% 0,14 a 0,76) e causou menos trauma neonatal (RR 0,62; IC 95% 0,46 a 0,85).[^ranzcog]
@@ -139,6 +145,8 @@ Orientações para o fórceps rotacional:[^ranzcog][^rcog26]
 
 ## Quando desistir
 
+### Fórceps
+
 Segundo o RCOG, a tentativa de fórceps deve ser **interrompida** quando:[^rcog26]
 
 - o fórceps não se aplica com facilidade;
@@ -149,13 +157,27 @@ Segundo o RCOG, a tentativa de fórceps deve ser **interrompida** quando:[^rcog2
 
 Se houver pouca descida nas primeiras uma ou duas trações, o operador deve se perguntar se a aplicação é inadequada, se a posição foi diagnosticada errado ou se há desproporção cefalopélvica. O operador menos experiente deve parar e pedir uma segunda opinião; o experiente deve reavaliar e mudar a abordagem ou interromper.[^rcog26]
 
+### Vácuo-extrator
+
+Também segundo o RCOG:[^rcog26]
+
+- usar no máximo **três trações** para trazer a cabeça ao períneo e, se preciso, até três mais, suaves, para desprendê-la;
+- interromper quando não há descida a cada tração com a campânula bem aplicada;
+- interromper após **dois desprendimentos** da campânula. O operador menos experiente pede ajuda já no primeiro. Dois desprendimentos se associaram a mais falha (OR 3,58; IC 95% 2,22 a 5,77).
+
+Esses limites são pontos de boa prática, sem ensaio clínico que os teste.[^rcog26]
+
+### O tempo de aplicação
+
+Aplicar o instrumento por mais de **12 minutos** se associou a pior desfecho neonatal, em comparação com até 2 minutos: OR 6,9 (IC 95% 3,58 a 11,79) no vácuo e OR 5,37 (IC 95% 1,49 a 19,32) no fórceps.[^rcog26]
+
 A maior parte dos processos judiciais nasce da falha em abandonar o procedimento na hora certa, em particular das trações prolongadas, repetidas ou excessivas diante de pouco progresso.[^ranzcog]
 
 ### Depois de uma tentativa sem sucesso
 
-- **Instrumentos sequenciais:** o uso do fórceps após falha do vácuo aumenta o risco de trauma do recém-nascido e de lesão do esfíncter anal. O operador pesa esse risco contra o da cesariana após a falha.[^rcog26] Em 583.340 recém-nascidos de nulíparas, a hemorragia subdural ou cerebral ocorreu em 1 a cada 664 partos com fórceps, 1 a cada 860 com vácuo e 1 a cada 954 cesarianas intraparto, mas em 1 a cada 256 partos com vácuo e fórceps sequenciais.[^rcog26]
+- **Instrumentos sequenciais:** o uso do fórceps após falha do vácuo aumenta o risco de trauma do recém-nascido e de lesão do esfíncter anal. O operador pesa esse risco contra o da cesariana após a falha.[^rcog26] A lesão do esfíncter ocorreu em 17,4% dos partos com instrumentos sequenciais e em 8,4% dos partos só com fórceps.[^rcog26] Em 583.340 recém-nascidos de nulíparas, a hemorragia subdural ou cerebral ocorreu em 1 a cada 664 partos com fórceps, 1 a cada 860 com vácuo e 1 a cada 954 cesarianas intraparto, mas em 1 a cada 256 partos com vácuo e fórceps sequenciais.[^rcog26]
 - **Avisar o neonatologista** após tentativa sem sucesso ou uso sequencial de instrumentos.[^rcog26]
-- **Cesariana após falha do fórceps:** há mais risco de impactação da cabeça fetal, e a equipe deve estar preparada para desimpactá-la com manobras reconhecidas.[^rcog26]
+- **Cesariana após falha do fórceps:** há mais risco de impactação da cabeça fetal, e a equipe deve estar preparada para desimpactá-la com manobras reconhecidas.[^rcog26] É boa prática desimpactar a cabeça antes de começar a cesariana.[^rcog26]
 
 ## Complicações
 
@@ -181,11 +203,16 @@ A incontinência urinária ou fecal é comum em 6 semanas e melhora com o tempo.
 
 O RCOG recomenda discutir a episiotomia médio-lateral com a mulher no preparo do parto vaginal operatório. Como não há evidência robusta a favor do uso rotineiro ou restritivo, a decisão depende das circunstâncias e da preferência da mulher. A evidência de que a episiotomia médio-lateral previne a lesão do esfíncter anal é mais forte nas **nulíparas** e no **parto com fórceps**. A incisão deve ter ângulo de **60 graus** e ser feita quando a cabeça distende o períneo.[^rcog26]
 
-Em estudo holandês com 28.732 partos operatórios, a lesão do esfíncter anal no parto com fórceps foi de 22,7% sem episiotomia e de 2,6% com episiotomia médio-lateral.[^rcog26] Ver [[Episiotomia]].
+Em estudo holandês com 28.732 partos operatórios, a lesão do esfíncter anal no parto com fórceps foi de 22,7% sem episiotomia e de 2,6% com episiotomia médio-lateral.[^rcog26] Uma coorte britânica com 1.360 partos operatórios não confirmou a proteção no fórceps: a lesão do esfíncter foi de 11,7% com episiotomia e de 10,6% sem ela, e houve mais hemorragia pós-parto com a episiotomia (28,4% contra 18,4%).[^rcog26] Ver [[Episiotomia]].
 
 ## Depois do parto
 
-- **Antibiótico profilático:** o RCOG recomenda uma dose única de amoxicilina com clavulanato endovenosa após o parto vaginal operatório.[^rcog26] No ensaio ANODE, essa dose reduziu a infecção materna confirmada ou suspeita em 6 semanas de 19% para 11% (RR 0,58; IC 95% 0,49 a 0,69).[^anode] A diretriz australiana usa amoxicilina-clavulanato 1.000 mg + 200 mg endovenosa e cita como alternativas, nas alérgicas à penicilina, cefazolina 2 g ou clindamicina 600 mg endovenosas.[^ranzcog]
+- **Antibiótico profilático:** o RCOG, o National Institute for Health and Care Excellence (NICE) e, desde 2021, a Organização Mundial da Saúde (OMS) recomendam uma dose única de amoxicilina com clavulanato endovenosa depois de todo parto com fórceps ou vácuo.[^rcog26][^nice2023b][^oms2021] O NICE e a OMS pedem que ela seja dada em até 6 horas.[^nice2023b][^oms2021] O manual da OMS de 2017 ainda traz a orientação antiga, de não dar.[^oms2017][^oms2021] No ensaio ANODE, essa dose reduziu a infecção materna confirmada ou suspeita em 6 semanas de 19% para 11% (RR 0,58; IC 95% 0,49 a 0,69).[^anode] A deiscência da ferida caiu de 21% para 11%.[^anode] O benefício foi semelhante no fórceps e no vácuo.[^anode] Mesmo com o antibiótico, mais de 1 em cada 10 mulheres teve infecção, em geral depois da alta: a paciente precisa conhecer os sinais de alarme.[^anode] Na falta da amoxicilina-clavulanato, a OMS aceita um antibiótico de espectro semelhante, mas avisa que o efeito dos outros é desconhecido.[^oms2021] A diretriz australiana usa amoxicilina-clavulanato 1.000 mg + 200 mg endovenosa e cita como alternativas, nas alérgicas à penicilina, cefazolina 2 g ou clindamicina 600 mg endovenosas.[^ranzcog]
+
+> [!quote] Protocolo do CAISM (2025)
+> **Diverge:** dá cefazolina 2 g endovenosa em dose única, e só no parto com fórceps; o vácuo não aparece na lista.[^caism2025parto] A cefazolina não foi testada no ensaio ANODE.[^anode]
+> **No HES:** a profilaxia no parto vaginal operatório ainda não tem posição definida.
+
 - **Tromboprofilaxia:** reavaliar o risco de tromboembolismo venoso.[^rcog26]
 - **Analgesia:** anti-inflamatório não esteroide e paracetamol em horário regular, se não houver contraindicação.[^rcog26]
 - **Bexiga:** monitorar e registrar a hora e o volume da primeira micção; medir o resíduo pós-miccional se houver suspeita de retenção. Após analgesia regional para tentativa em centro cirúrgico, manter sonda de demora após o parto.[^rcog26]
@@ -214,9 +241,13 @@ O HES não tem protocolo de parto vaginal operatório. Este artigo reúne as rec
 [^rcog26]: Murphy DJ, Strachan BK, Bahl R; Royal College of Obstetricians and Gynaecologists. Assisted vaginal birth: Green-top Guideline No. 26. BJOG. 2020;127(9):e70-112. doi:10.1111/1471-0528.16092
 [^ranzcog]: Royal Australian and New Zealand College of Obstetricians and Gynaecologists. Instrumental vaginal birth (C-Obs 16). Melbourne: RANZCOG; 2020 [citado 8 nov 2026]. Disponível em: https://www.ranzcog.edu.au/RANZCOG_SITE/media/RANZCOG-MEDIA/Women%27s%20Health/Statement%20and%20guidelines/Clinical-Obstetrics/Instrumental-Vaginal-Birth-(C-Obs-16)-Review-March-2016.pdf
 [^msparto]: Brasil. Ministério da Saúde. Secretaria de Ciência, Tecnologia e Insumos Estratégicos. Diretrizes nacionais de assistência ao parto normal: versão resumida. Brasília: Ministério da Saúde; 2017.
+[^acog2024parto]: American College of Obstetricians and Gynecologists. First and second stage labor management: ACOG Clinical Practice Guideline No. 8. Obstet Gynecol. 2024;143(1):144-62. doi:10.1097/AOG.0000000000005447
 [^oms2017]: World Health Organization. Managing complications in pregnancy and childbirth: a guide for midwives and doctors. 2nd ed. Geneva: World Health Organization; 2017. Licence: CC BY-NC-SA 3.0 IGO.
 [^iversen2019]: Iversen JK, Eggebø TM. Increased diagnostic accuracy of fetal head station by use of transabdominal ultrasound. Acta Obstet Gynecol Scand. 2019;98(6):805-6. doi:10.1111/aogs.13529
 [^knight1993]: Knight D, Newnham JP, McKenna M, Evans S. Comparison of abdominal and vaginal examinations for the diagnosis of engagement of the fetal head. Aust N Z J Obstet Gynaecol. 1993;33(2):154-8. doi:10.1111/j.1479-828x.1993.tb02381.x
 [^dallasta2025]: Dall'Asta A, Angeli L, Kiener A, Degennaro VA, Di Pasquo E, Morganelli G, et al. Correlation between clinical and sonographic assessment of the fetal head station in the second stage of labor: a prospective observational study. Eur J Obstet Gynecol Reprod Biol. 2025;313:114567. doi:10.1016/j.ejogrb.2025.114567
 [^omahony]: O'Mahony F, Hofmeyr GJ, Menon V. Choice of instruments for assisted vaginal delivery. Cochrane Database Syst Rev. 2010;(11):CD005455. doi:10.1002/14651858.CD005455.pub2
+[^nice2023b]: National Institute for Health and Care Excellence. Intrapartum care (NG235). London: NICE; 2023 [atualizada em 9 jun 2026]. Disponível em: https://www.nice.org.uk/guidance/ng235
+[^oms2021]: World Health Organization. WHO recommendation on routine antibiotic prophylaxis for women undergoing operative vaginal birth. Geneva: World Health Organization; 2021.
 [^anode]: Knight M, Chiocchia V, Partlett C, Rivero-Arias O, Hua X, Hinshaw K, et al. Prophylactic antibiotics in the prevention of infection after operative vaginal delivery (ANODE): a multicentre randomised controlled trial. Lancet. 2019;393(10189):2395-403. doi:10.1016/S0140-6736(19)30773-1
+[^caism2025parto]: Bacha AM, Ikeda MS, Amaral E. Protocolo de assistência ao parto vaginal. Campinas: Hospital da Mulher Prof. Dr. José Aristodemo Pinotti – CAISM, Universidade Estadual de Campinas; 2025. Documento interno (Obstetrícia, Doc. nº 01), revisado em fev. 2025.

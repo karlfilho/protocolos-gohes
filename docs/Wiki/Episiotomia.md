@@ -5,8 +5,11 @@ aliases: [Episiotomia médio-lateral, Episiorrafia, Trauma perineal, Laceração
 descricao: Incisão do períneo no período expulsivo; por que deixou de ser rotineira, quando considerar, como fazer e como classificar e reparar o trauma perineal.
 tags: [Procedimentos, Segurança do paciente]
 publicado: 08/11/2026
-atualizado: 08/11/2026
+atualizado: 01/01/2027
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "01/01/2027: Coorte britânica que não confirmou a proteção da episiotomia no fórceps; toque retal ao fim do reparo; divergência sobre suturar a laceração de 1º grau."
+  - "08/11/2026: Publicação do artigo."
 ---
 
 A **episiotomia** é a incisão cirúrgica da vagina e do períneo feita no período expulsivo para ampliar o canal de parto. Durante décadas foi feita de rotina, na crença de que preveniria lacerações graves. Os ensaios clínicos mostraram o contrário: a política de episiotomia **seletiva**, feita só quando necessária, resulta em menos trauma perineal grave que a política de rotina.[^jiang] A episiotomia garante um trauma perineal e uma sutura.[^jiang]
@@ -42,9 +45,9 @@ As Diretrizes Nacionais de Assistência ao Parto Normal do Ministério da Saúde
 
 ### No parto vaginal operatório
 
-Não há evidência robusta a favor do uso rotineiro ou restritivo da episiotomia no parto com fórceps ou vácuo.[^rcog26] Em ensaio clínico com 200 nulíparas, a lesão do esfíncter anal foi semelhante com a política de rotina e com a restritiva (8,1% e 10,9%; OR 0,72; IC 95% 0,28 a 1,87).[^rcog26] Os estudos observacionais, porém, sugerem proteção. Em estudo holandês com 28.732 partos operatórios, a lesão do esfíncter anal caiu de 9,4% para 1,4% com a episiotomia médio-lateral no parto com vácuo, e de 22,7% para 2,6% no parto com fórceps.[^rcog26]
+Não há evidência robusta a favor do uso rotineiro ou restritivo da episiotomia no parto com fórceps ou vácuo.[^rcog26] Em ensaio clínico com 200 nulíparas, a lesão do esfíncter anal foi semelhante com a política de rotina e com a restritiva (8,1% e 10,9%; OR 0,72; IC 95% 0,28 a 1,87).[^rcog26] Os estudos observacionais, porém, sugerem proteção. Em estudo holandês com 28.732 partos operatórios, a lesão do esfíncter anal caiu de 9,4% para 1,4% com a episiotomia médio-lateral no parto com vácuo, e de 22,7% para 2,6% no parto com fórceps.[^rcog26] Uma coorte britânica com 1.360 partos operatórios não confirmou essa proteção no fórceps: a lesão do esfíncter foi de 11,7% com episiotomia e de 10,6% sem ela, e a hemorragia pós-parto foi mais frequente com a episiotomia (28,4% contra 18,4%).[^rcog26]
 
-Por isso, o Royal College of Obstetricians and Gynaecologists (RCOG) recomenda:[^rcog26]
+Diante dessa divergência, o Royal College of Obstetricians and Gynaecologists (RCOG) recomenda:[^rcog26]
 
 - **discutir** a episiotomia médio-lateral com a mulher no preparo do parto vaginal operatório;
 - decidir caso a caso, conforme as circunstâncias e a preferência da mulher, sabendo que a evidência de proteção é mais forte nas **nulíparas** e no **parto com fórceps**;
@@ -89,6 +92,11 @@ No reparo:[^msparto]
 - Não é necessário suturar a pele se as bordas se aproximam após a sutura muscular; se for necessário, usar sutura subcuticular contínua.
 - Fio sintético absorvível.
 
+**Ao terminar, repetir o toque retal.** O National Institute for Health and Care Excellence (NICE) pede o toque ao fim de todo reparo; as Diretrizes Nacionais, só no trauma de difícil abordagem ou de 3º e 4º graus.[^nice2023b][^msparto] O ponto que atravessou a mucosa do reto é retirado e a sutura é refeita, para não abrir uma fístula.[^globerman2024][^oms2017]
+
+> [!info] A laceração de 1º grau precisa de sutura?
+> As diretrizes divergem. As Diretrizes Nacionais e o NICE suturam, salvo se as bordas da pele estiverem bem coaptadas.[^msparto][^nice2023b] O manual da Organização Mundial da Saúde (OMS) informa que a maioria fecha sozinha, e o protocolo do CAISM (2025) não sutura a laceração superficial que não sangra.[^oms2017][^caism2025parto] A revisão Cochrane encontrou só 2 ensaios, com 154 mulheres, sem diferença na dor nem nas complicações da ferida, e considerou a evidência insuficiente para preferir um dos caminhos.[^elharmeel2011]
+
 ## No HES
 
 O HES não tem protocolo de assistência ao parto ou de reparo perineal. Este artigo reúne as recomendações das diretrizes como material de estudo.
@@ -107,3 +115,8 @@ O HES não tem protocolo de assistência ao parto ou de reparo perineal. Este ar
 [^leal2014]: Leal MC, Pereira APE, Domingues RMSM, Theme Filha MM, Dias MAB, Nakamura-Pereira M, et al. Intervenções obstétricas durante o trabalho de parto e parto em mulheres brasileiras de risco habitual. Cad Saude Publica. 2014;30 Supl 1:S17-32. doi:10.1590/0102-311X00151513
 [^msparto]: Brasil. Ministério da Saúde. Secretaria de Ciência, Tecnologia e Insumos Estratégicos. Diretrizes nacionais de assistência ao parto normal: versão resumida. Brasília: Ministério da Saúde; 2017.
 [^rcog26]: Murphy DJ, Strachan BK, Bahl R; Royal College of Obstetricians and Gynaecologists. Assisted vaginal birth: Green-top Guideline No. 26. BJOG. 2020;127(9):e70-112. doi:10.1111/1471-0528.16092
+[^nice2023b]: National Institute for Health and Care Excellence. Intrapartum care (NG235). London: NICE; 2023 [atualizada em 9 jun 2026]. Disponível em: https://www.nice.org.uk/guidance/ng235
+[^globerman2024]: Globerman D, Ramirez AC, Larouche M, Pascali D, Dufour S, Giroux M. Guideline No. 457: obstetrical anal sphincter injuries (OASIS) part I: prevention, recognition, and immediate management. J Obstet Gynaecol Can. 2024;46(12):102719. doi:10.1016/j.jogc.2024.102719
+[^oms2017]: World Health Organization. Managing complications in pregnancy and childbirth: a guide for midwives and doctors. 2nd ed. Geneva: World Health Organization; 2017. Licence: CC BY-NC-SA 3.0 IGO.
+[^caism2025parto]: Bacha AM, Ikeda MS, Amaral E. Protocolo de assistência ao parto vaginal. Campinas: Hospital da Mulher Prof. Dr. José Aristodemo Pinotti – CAISM, Universidade Estadual de Campinas; 2025. Documento interno (Obstetrícia, Doc. nº 01), revisado em fev. 2025.
+[^elharmeel2011]: Elharmeel SMA, Chaudhary Y, Tan S, Scheermeyer E, Hanafy A, van Driel ML. Surgical repair of spontaneous perineal tears that occur during childbirth versus no intervention. Cochrane Database Syst Rev. 2011;(8):CD008534. doi:10.1002/14651858.CD008534.pub2

@@ -4,9 +4,12 @@ tipo: artigo
 aliases: [Partograma da OMS, Labour Care Guide, LCG, Guia de Cuidados no Trabalho de Parto, Linha de alerta, Linha de ação, Curva de Friedman, Fase ativa do trabalho de parto]
 descricao: O registro gráfico da evolução do trabalho de parto, das linhas de alerta e ação ao Labour Care Guide da OMS, e o que a evidência mostra sobre a evolução normal da dilatação.
 tags: [Diagnóstico, Segurança do paciente]
-atualizado: 15/12/2026
+atualizado: 01/01/2027
 publicado: 16/12/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "01/01/2027: Início da fase ativa segundo o ACOG de 2024."
+  - "16/12/2026: Publicação do artigo."
 ---
 
 O **partograma** é o registro gráfico do trabalho de parto. Nele se anotam, ao longo do tempo, a dilatação do colo e a descida da apresentação, as contrações, o bem-estar fetal e os sinais vitais da mulher. Ele foi criado para que um desvio da evolução esperada fique visível a tempo de agir.[^lavender2018] O modelo clássico, com linhas de **alerta** e de **ação**, foi usado no mundo todo por quase cinquenta anos.[^hofmeyr2021] Em 2020, a Organização Mundial da Saúde (OMS) o substituiu pelo **Labour Care Guide (LCG)**, chamado de "partograma de nova geração". O LCG adota as recomendações intraparto da OMS de 2018 e o que se aprendeu sobre a evolução normal da dilatação.[^oms2020b][^hofmeyr2021]
@@ -49,7 +52,7 @@ O partograma original reservava 8 horas para a fase latente. Abrir o registro an
 
 ## As fases do trabalho de parto
 
-Para a OMS, a **fase latente** do primeiro período vai até 5 cm, com contrações dolorosas e modificação variável do colo. A **fase ativa** começa aos 5 cm, com contrações regulares e dilatação mais rápida, no primeiro parto e nos seguintes.[^oms2020b] A duração da fase latente não tem padrão estabelecido. A fase ativa costuma durar até 12 horas no primeiro parto e até 10 horas nos seguintes.[^oms2020b] O **período expulsivo** costuma terminar em até 3 horas na nulípara e em até 2 horas na multípara.[^oms2020b][^ms2017]
+Para a OMS, a **fase latente** do primeiro período vai até 5 cm, com contrações dolorosas e modificação variável do colo. A **fase ativa** começa aos 5 cm, com contrações regulares e dilatação mais rápida, no primeiro parto e nos seguintes.[^oms2020b] O American College of Obstetricians and Gynecologists (ACOG) só aplica os padrões da fase ativa a partir de 6 cm.[^acog2024parto] A duração da fase latente não tem padrão estabelecido. A fase ativa costuma durar até 12 horas no primeiro parto e até 10 horas nos seguintes.[^oms2020b] O **período expulsivo** costuma terminar em até 3 horas na nulípara e em até 2 horas na multípara.[^oms2020b][^ms2017]
 
 Como o trabalho de parto pode não acelerar antes dos 5 cm, a OMS não recomenda ocitocina nem cesárea para acelerar o parto antes desse ponto, se a mulher e o feto estão bem.[^oms2020b] Na fase ativa, o toque vaginal de rotina é feito a cada 4 horas.[^oms2020b][^ms2017]
 
@@ -217,6 +220,7 @@ O Centro Obstétrico do HES vai substituir o partograma antigo, de linhas de ale
 [^bonet2019]: Bonet M, Oladapo OT, Souza JP, Gülmezoglu AM. Diagnostic accuracy of the partograph alert and action lines to predict adverse birth outcomes: a systematic review. BJOG. 2019;126(13):1524-33. doi:10.1111/1471-0528.15884
 [^oladapo2018]: Oladapo OT, Diaz V, Bonet M, Abalos E, Thwin SS, Souza H, et al. Cervical dilatation patterns of 'low-risk' women with spontaneous labour and normal perinatal outcomes: a systematic review. BJOG. 2018;125(8):944-54. doi:10.1111/1471-0528.14930
 [^oladapo2018b]: Oladapo OT, Souza JP, Fawole B, Mugerwa K, Perdoná G, Alves D, et al. Progression of the first stage of spontaneous labour: a prospective cohort study in two sub-Saharan African countries. PLoS Med. 2018;15(1):e1002492. doi:10.1371/journal.pmed.1002492
+[^acog2024parto]: American College of Obstetricians and Gynecologists. First and second stage labor management: ACOG Clinical Practice Guideline No. 8. Obstet Gynecol. 2024;143(1):144-62. doi:10.1097/AOG.0000000000005447
 [^ms2017]: Brasil. Ministério da Saúde. Secretaria de Ciência, Tecnologia e Insumos Estratégicos. Diretrizes nacionais de assistência ao parto normal: versão resumida. Brasília: Ministério da Saúde; 2017.
 [^oms2017]: World Health Organization. Managing complications in pregnancy and childbirth: a guide for midwives and doctors. 2nd ed. Geneva: World Health Organization; 2017. Licence: CC BY-NC-SA 3.0 IGO.
 [^oms2000]: World Health Organization. Managing complications in pregnancy and childbirth: a guide for midwives and doctors. Geneva: World Health Organization; 2000 (reimpressão 2007).

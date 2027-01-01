@@ -7,6 +7,8 @@ tags: [Diagnóstico]
 publicado: 07/11/2026
 atualizado: 07/11/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "07/11/2026: Publicação do artigo."
 ---
 
 A **viabilidade** é a capacidade do feto de sobreviver fora do útero. O **limite de viabilidade** separa duas situações com nomes, condutas e registros diferentes. Antes dele, a interrupção da gestação é uma **perda gestacional** (abortamento). Depois dele, o nascimento antes de 37 semanas é um **parto prematuro**. O limite não é um ponto fixo da biologia: depende da idade gestacional e do peso, mas também do cuidado neonatal disponível. Por isso varia entre países, sociedades e serviços.[^quenby][^ms2022]

@@ -7,6 +7,8 @@ tags: [Primeiro trimestre, Ultrassonografia, Segurança do paciente]
 publicado: 06/11/2026
 atualizado: 05/11/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "06/11/2026: Publicação do artigo."
 ---
 
 A **gestação de localização desconhecida** é a situação em que o teste de gravidez é positivo, mas a ultrassonografia (USG) não mostra gestação dentro nem fora do útero. Não é um diagnóstico, e sim um estado provisório. A gestação pode ser intrauterina inicial, uma perda já completa ou uma **gestação ectópica**, e deve ser tratada como possível ectópica até que a localização seja definida.[^nice] [[Perda gestacional precoce#4.1. Definições|protocolo, item 4.1]]

@@ -1,0 +1,52 @@
+{
+  "Perda gestacional precoce": {
+    "Definições": ["Abortamento espontâneo", "Formas clínicas do abortamento"],
+    "Avaliação inicial": ["Dor e sangramento no início da gestação", "Exame pélvico na perda gestacional", "Causas da perda gestacional precoce"],
+    "Urgência": ["Instabilidade hemodinâmica", "Avaliação do volume do sangramento", "Abortamento infectado"],
+    "Quando a USG não está disponível": ["Gestação de localização desconhecida", "Dor e sangramento no início da gestação"],
+    "Diagnóstico ultrassonográfico": ["Critérios ultrassonográficos de inviabilidade", "Ultrassonografia da gestação inicial", "Gestação de localização desconhecida"],
+    "Conduta após o diagnóstico confirmado": ["Conduta expectante"],
+    "Esvaziamento medicamentoso": ["Misoprostol"],
+    "Esvaziamento cirúrgico": ["Aspiração intrauterina", "Antibioticoprofilaxia no esvaziamento uterino"],
+    "Medidas para todas as pacientes": ["Imunoglobulina anti-D no primeiro trimestre", "Repercussões emocionais da perda gestacional"],
+    "Alta e seguimento": ["Seguimento após a perda gestacional"]
+  },
+  "Hemorragia pós-parto": {
+    "Definições e notação": ["Definição, etiologia e classificação da hemorragia pós-parto"],
+    "Fatores de risco e gestante de alto risco": ["Fatores de risco e prevenção da hemorragia pós-parto"],
+    "Prevenção": ["Fatores de risco e prevenção da hemorragia pós-parto", "Uterotônicos na hemorragia pós-parto"],
+    "Quantificação da perda sanguínea e vigilância pós-parto": ["Avaliação do volume do sangramento"],
+    "Diagnóstico e reconhecimento da gravidade": ["Instabilidade hemodinâmica"],
+    "Acionamento e papéis da equipe": ["Equipe e treinamento na hemorragia pós-parto"],
+    "Primeira resposta: pacote em até 15 minutos (T0 a T15)": ["Primeira resposta à hemorragia pós-parto", "Uterotônicos na hemorragia pós-parto"],
+    "Tônus": ["Uterotônicos na hemorragia pós-parto", "Balão de tamponamento intrauterino"],
+    "Trauma": ["Trauma do canal de parto e rotura uterina", "Inversão uterina"],
+    "Tecido": ["Retenção placentária"],
+    "Trombina": ["Coagulopatia na hemorragia pós-parto"],
+    "Reposição volêmica e hemotransfusão": ["Reposição volêmica e transfusão na hemorragia pós-parto", "Coagulopatia na hemorragia pós-parto"],
+    "Tratamento cirúrgico: indicação e momento": ["Tratamento cirúrgico da hemorragia pós-parto"],
+    "Suturas hemostáticas": ["Tratamento cirúrgico da hemorragia pós-parto"],
+    "Histerectomia puerperal": ["Tratamento cirúrgico da hemorragia pós-parto"],
+    "Monitorização": ["Cuidados após a hemorragia pós-parto"],
+    "Cuidados após a HPP": ["Cuidados após a hemorragia pós-parto"],
+    "HPP secundária": ["Tratamento da hemorragia pós-parto secundária"],
+    "Treinamento em serviço": ["Equipe e treinamento na hemorragia pós-parto"]
+  },
+  "Síndromes hipertensivas da gestação": {
+    "Definições e classificação": ["Classificação e diagnóstico das síndromes hipertensivas da gestação"],
+    "Rastreio e prevenção da pré-eclâmpsia": ["Prevenção da pré-eclâmpsia"],
+    "Hipertensão arterial crônica no pré-natal": ["Anti-hipertensivos na gestação"],
+    "Hipertensão gestacional": ["Anti-hipertensivos na gestação", "Momento e via do parto nas síndromes hipertensivas"],
+    "Pré-eclâmpsia: internação e vigilância": ["Momento e via do parto nas síndromes hipertensivas"],
+    "O que é o fullPIERS": ["Risco materno na pré-eclâmpsia (fullPIERS)"],
+    "Crise hipertensiva (PA ≥ 160/110 mmHg)": ["Crise hipertensiva na gestação e no puerpério"],
+    "Sulfato de magnésio": ["Sulfato de magnésio na gestação"],
+    "Eclâmpsia": ["Eclâmpsia"],
+    "Síndrome HELLP": ["Síndrome HELLP"],
+    "Momento e via do parto": ["Momento e via do parto nas síndromes hipertensivas"],
+    "Corticoide antenatal e neuroproteção": ["Momento e via do parto nas síndromes hipertensivas", "Sulfato de magnésio na gestação"],
+    "Puerpério": ["Puerpério nas síndromes hipertensivas"],
+    "Pré-eclâmpsia e hipertensão pós-parto de início tardio": ["Puerpério nas síndromes hipertensivas"],
+    "Seguimento após a alta e risco cardiovascular": ["Puerpério nas síndromes hipertensivas"]
+  }
+}

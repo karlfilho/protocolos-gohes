@@ -7,6 +7,9 @@ tags: [Diagnóstico, Segurança do paciente, Urgência]
 publicado: 17/12/2026
 atualizado: 20/12/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "20/12/2026: Estudo coreano de 2026 sobre TC no primeiro trimestre; segurança da ressonância; consentimento antes do gadolínio; dados da IDSA de 2024 na suspeita de apendicite."
+  - "17/12/2026: Publicação do artigo."
 ---
 
 **Exames de imagem na gestação e lactação** são os exames diagnósticos feitos na gestante ou na mulher que amamenta, por doença dela ou do feto: ultrassonografia (USG), ressonância magnética (RM), radiografia, tomografia computadorizada (TC) e medicina nuclear, com ou sem contraste. O receio de prejudicar o feto leva com frequência a evitar exames úteis ou a interromper a amamentação sem necessidade. A USG e a RM não têm risco fetal conhecido e são os exames de escolha. Com poucas exceções, a radiação dos exames diagnósticos fica muito abaixo da dose associada a dano fetal, e por isso a radiografia, a TC e a medicina nuclear não devem ser negadas quando são necessárias ou quando são o exame disponível.[^acog2017imagem]

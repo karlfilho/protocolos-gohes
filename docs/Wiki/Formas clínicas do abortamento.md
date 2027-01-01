@@ -7,6 +7,8 @@ tags: [Primeiro trimestre, Diagnóstico]
 publicado: 07/11/2026
 atualizado: 06/11/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "07/11/2026: Publicação do artigo."
 ---
 
 As **formas clínicas do abortamento** são as categorias em que se divide a perda de uma gestação antes da viabilidade: ameaça de abortamento, abortamento inevitável, incompleto, completo, retido e infectado, além do abortamento de repetição. Convivem duas maneiras de classificar. A **classificação tradicional** é clínica e se apoia na história e no exame pélvico, sobretudo no colo uterino aberto ou fechado.[^ms2011][^ms2022] A **classificação ultrassonográfica** define cada forma pelo que a ultrassonografia (USG) transvaginal mostra, e é a adotada no HES [[Perda gestacional precoce#quadro-1|protocolo, Quadro 1]].

@@ -7,6 +7,10 @@ tags: [Procedimentos, Primeiro trimestre, Tratamento]
 publicado: 05/11/2026
 atualizado: 15/12/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "15/12/2026: Analgesia e bloqueio paracervical; edição de 2025 do protocolo da FEBRASGO."
+  - "06/11/2026: Corrigido o link da conferência por dois médicos, que agora leva ao item 4.7 do protocolo."
+  - "05/11/2026: Publicação do artigo."
 ---
 
 A **aspiração intrauterina** é o esvaziamento cirúrgico do útero por vácuo, feito com uma cânula introduzida pelo colo. O vácuo pode ser gerado por uma seringa manual, na **aspiração manual intrauterina (AMIU)**, ou por um aparelho elétrico, na **aspiração elétrica**. As duas são equivalentes.[^febrasgo] Nas gestações de até 14 semanas, é o método recomendado pela OMS e pela FEBRASGO, no lugar da **curetagem uterina** com cureta cortante.[^oms][^febrasgo] O HES adota a aspiração como técnica de escolha [[Perda gestacional precoce#4.6.2. Esvaziamento cirúrgico|protocolo, item 4.6.2]].

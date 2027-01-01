@@ -7,6 +7,9 @@ tags: [Farmacologia, Infecção, Procedimentos]
 publicado: 05/11/2026
 atualizado: 15/12/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "15/12/2026: Revisões Cochrane e escolha do antibiótico; edição de 2025 do protocolo da FEBRASGO."
+  - "05/11/2026: Publicação do artigo."
 ---
 
 A **antibioticoprofilaxia no esvaziamento uterino** é a administração de antibiótico em dose única antes do esvaziamento **cirúrgico** do útero, para reduzir a infecção pélvica. Ela é recomendada para todo esvaziamento cirúrgico e **não** é indicada no esvaziamento medicamentoso.[^oms][^sfp] [[Perda gestacional precoce#4.6.2. Esvaziamento cirúrgico|protocolo, item 4.6.2]]

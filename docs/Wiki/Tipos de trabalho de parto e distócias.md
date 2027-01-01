@@ -4,9 +4,12 @@ tipo: artigo
 aliases: [Distócia, Distocia, Distócias, Trabalho de parto prolongado, Parto prolongado, Parada de progresso, Parto precipitado, Parto taquitócito, Taquitócito, Taquissistolia, Hiperestimulação uterina, Hipoatividade uterina, Desproporção cefalopélvica, Parto obstruído, Distocia de ombro, Distócia de ombro, Occipitoposterior, McRoberts]
 descricao: Trabalho de parto normal, prolongado e precipitado; as distócias de contração, de trajeto e de apresentação, a distocia de ombro e a ação de correção de cada uma.
 tags: [Diagnóstico, Tratamento, Urgência, Segurança do paciente]
-atualizado: 16/12/2026
+atualizado: 01/01/2027
 publicado: 16/12/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "01/01/2027: Diretriz do ACOG de 2024 (parada da dilatação e do expulsivo, amniotomia e puxo); nova seção sobre fase latente prolongada e falha de indução; rotação manual; posição e puxo no expulsivo com peridural (ensaios BUMPES e Cahill)."
+  - "16/12/2026: Publicação do artigo."
 ---
 
 **Distócia** é todo trabalho de parto que se afasta da evolução esperada: lento demais, parado, rápido demais ou bloqueado por um obstáculo mecânico. A distócia é a indicação mais frequente da primeira cesárea, e o American College of Obstetricians and Gynecologists defende rever a sua definição, porque o trabalho de parto atual progride mais devagar do que se ensinava.[^acog2014] Reconhecer cedo o tipo de distócia e aplicar a correção certa evita tanto a cesárea desnecessária quanto o parto obstruído, a rotura uterina e o trauma do recém-nascido.
@@ -48,11 +51,18 @@ O alerta não é um diagnóstico: é o sinal de que há uma causa a investigar. 
 As seções seguintes tratam de cada causa. O parto prolongado também aumenta o risco de hemorragia pós-parto.[^nice2023b]
 
 > [!info] Outras diretrizes
-> O NICE e as Diretrizes Nacionais brasileiras de 2017 contam a fase ativa a partir de 4 cm e suspeitam de demora quando a dilatação avança menos de 2 cm em 4 horas, considerando também a descida, a rotação e as contrações. O toque é repetido 2 horas depois, e a demora se confirma com menos de 1 cm.[^nice2023b][^ms2017] O American College of Obstetricians and Gynecologists defende rever a definição de distócia, porque o trabalho de parto atual progride mais devagar do que se ensinava.[^acog2014]
+> O NICE e as Diretrizes Nacionais brasileiras de 2017 contam a fase ativa a partir de 4 cm e suspeitam de demora quando a dilatação avança menos de 2 cm em 4 horas, considerando também a descida, a rotação e as contrações. O toque é repetido 2 horas depois, e a demora se confirma com menos de 1 cm.[^nice2023b][^ms2017]
+> O American College of Obstetricians and Gynecologists (ACOG), na diretriz de 2024, só aplica os padrões da fase ativa a partir de 6 cm. Chama de arrastada a dilatação de menos de 1 cm em 2 horas e reserva a **cesárea por parada** para a mulher com 6 cm ou mais e bolsa rota que não progride após 4 horas de contrações adequadas, ou após 6 horas de ocitocina com contrações inadequadas. A dilatação lenta que avança não é, por si só, indicação de cesárea.[^acog2024parto] Em dois ensaios por grupos, na Noruega e no Canadá, adotar limites mais longos não reduziu a cesárea.[^acog2024parto]
 
 > [!quote] Protocolo do CAISM (2025)
 > **Diverge:** o protocolo de parto vaginal do CAISM/Unicamp ainda segue as curvas de Friedman e de Zhang: a fase ativa começa entre 4 e 6 cm, o toque é feito a cada 2 a 4 horas, e a altura da apresentação é descrita em planos de De Lee, sem os quintos.[^caism2025parto]
 > **No HES:** segue a OMS. A fase ativa começa aos 5 cm, o toque de rotina é a cada 4 horas, e o partograma (LCG) registra a descida em quintos e em planos de De Lee.[^oms2020b]
+
+### Fase latente prolongada e falha de indução
+
+**Fase latente prolongada.** A OMS não fixa duração para a fase latente, porque ela varia muito.[^oms2020b] O ACOG chama de prolongada a que passa de 16 horas desde a internação e evita a cesárea por esse motivo, se a mãe e o feto estão bem.[^acog2024parto]
+
+**Falha de indução.** O ACOG só a considera depois de pelo menos 12 a 18 horas de ocitocina com a bolsa rota, se a mãe e o feto estão bem; passar de 18 horas é decisão individual.[^acog2024parto] Num estudo com 1.347 nulíparas em indução, 70% entraram na fase ativa em menos de 6 horas de ocitocina com a bolsa rota, e só 5% continuavam na fase latente depois de 12 horas. Destas, 39% ainda tiveram parto vaginal.[^rouse2011] Esperar tem um custo: cada hora a mais de fase latente se associou a mais infecção (OR 1,12) e mais atonia (OR 1,13), sem aumento significativo da internação neonatal.[^rouse2011]
 
 ### Parto precipitado (taquitócito)
 
@@ -104,8 +114,8 @@ A OMS e o Ministério da Saúde usam esquemas de **baixa dose**:
 - **Vigilância do feto:** onde há cardiotocógrafo, a FIGO e o NICE monitoram com cardiotocografia contínua quem recebe ocitocina; as Diretrizes Nacionais pedem monitorização contínua ou mais frequente.[^lewis2015][^nice2023b][^ms2017] Sem cardiotocógrafo, a OMS ausculta a frequência cardíaca fetal a cada 30 minutos, logo após uma contração, e registra no mesmo intervalo a infusão, as contrações e o pulso materno; o Ministério da Saúde (2022) também reavalia a cada 30 minutos.[^oms2017][^ms2022] A mulher com ocitocina nunca fica sozinha.[^oms2017]
 
 > [!info] Outras diretrizes
-> **Amniotomia:** o NICE e as Diretrizes Nacionais de 2017 oferecem a amniotomia quando a demora é diagnosticada com as membranas íntegras: ela encurta o trabalho de parto em cerca de 1 hora, e o toque é repetido 2 horas depois.[^nice2023b][^ms2017] A OMS não faz amniotomia como intervenção isolada para tratar a demora e não a recomenda, isolada ou precoce com ocitocina, para preveni-la.[^oms2017][^oms2020b]
-> **Reavaliação após a ocitocina:** o NICE e as Diretrizes Nacionais fazem toque 4 horas após o início da ocitocina; se a dilatação avançou menos de 2 cm, pedem nova avaliação obstétrica sobre a cesárea.[^nice2023b][^ms2017]
+> **Amniotomia:** o NICE e as Diretrizes Nacionais de 2017 oferecem a amniotomia quando a demora é diagnosticada com as membranas íntegras: ela encurta o trabalho de parto em cerca de 1 hora, e o toque é repetido 2 horas depois.[^nice2023b][^ms2017] O ACOG também a recomenda na condução e na indução, para encurtar o parto.[^acog2024parto] A OMS não faz amniotomia como intervenção isolada para tratar a demora e não a recomenda, isolada ou precoce com ocitocina, para preveni-la.[^oms2017][^oms2020b]
+> **Reavaliação após a ocitocina:** o NICE e as Diretrizes Nacionais fazem toque 4 horas após o início da ocitocina; se a dilatação avançou menos de 2 cm, pedem nova avaliação obstétrica sobre a cesárea.[^nice2023b][^ms2017] Os estudos citados pelo ACOG apoiam não desistir cedo: sem progresso após 2 horas de ocitocina, 91% das multíparas e 74% das nulíparas ainda tiveram parto vaginal; após 4 horas, 88% e 56%.[^acog2024parto]
 
 > [!quote] Protocolo do CAISM (2025)
 > **Converge:** a frequência cardíaca fetal é auscultada a cada 30 minutos na fase ativa, como no LCG.[^caism2025parto][^oms2020b]
@@ -172,6 +182,8 @@ A cabeça normalmente se insinua em occipitotransversa e roda para occipitoanter
 
 <small>Fonte: OMS, 2017.[^oms2017]</small>
 
+**Rotação manual.** Na malposição com parada da descida, o ACOG considera razoável tentar a rotação manual do occipício antes do parto operatório ou da cesárea.[^acog2014] Numa coorte retrospectiva, a cesárea foi de 9% com a rotação e de 41% sem ela.[^acog2014] Num ensaio com 160 mulheres com occipitotransversa, porém, a rotação não reduziu o parto operatório.[^acog2024parto] O Royal College of Obstetricians and Gynaecologists (RCOG) não encontrou evidência para fazê-la de rotina, como profilaxia.[^rcog2020]
+
 ## Período expulsivo prolongado
 
 O período expulsivo costuma terminar em até 3 horas na nulípara e 2 horas na multípara.[^oms2020b] Os esforços de puxo prolongados reduzem a oxigenação fetal.[^oms2017]
@@ -186,6 +198,12 @@ O período expulsivo costuma terminar em até 3 horas na nulípara e 2 horas na 
 
 > [!info] Outras diretrizes
 > O NICE reavalia após 1 hora de puxo na nulípara e 30 minutos na multípara; sem progresso, oferece toque e considera amniotomia. Se o parto não estiver iminente após 2 horas (nulípara) ou 1 hora (multípara), pede avaliação sênior sobre o local e a via do parto. Antes da ocitocina no período expulsivo, exige avaliação presencial do obstetra.[^nice2023b]
+>
+> **Quanto esperar:** o ACOG só fala em período expulsivo prolongado com mais de 3 horas de puxo na nulípara ou de 2 horas na multípara. A partir daí, decide caso a caso com a mulher, e reconhece a parada antes disso se faltar rotação ou descida.[^acog2024parto] Depois de 3 horas, só 1 em 4 nulíparas e 1 em 3 multíparas têm parto espontâneo.[^acog2014]
+>
+> **Posição com peridural:** o RCOG recomenda ficar deitada de lado no expulsivo, e não em posição vertical.[^rcog2020] No ensaio BUMPES, com nulíparas sob peridural de baixa dose, o parto vaginal espontâneo foi de 41,1% com a mulher deitada de lado e de 35,2% na posição vertical (RR 0,86; IC 95% 0,78 a 0,94), sem diferença na laceração grave.[^bumpes2017] A acidose metabólica do recém-nascido foi mais frequente no grupo deitado (1,2% contra 0,4%), diferença sem significância estatística no critério do estudo.[^bumpes2017] Sem peridural, as posições verticais ou laterais reduzem o parto operatório.[^rcog2020]
+>
+> **Puxo com peridural:** o ACOG recomenda começar o puxo assim que a dilatação se completa.[^acog2024parto] No maior ensaio, com 2.414 nulíparas, adiar o puxo em 60 minutos não mudou o parto vaginal espontâneo (86,5% contra 85,9%) e teve mais corioamnionite (9,1% contra 6,7%) e mais hemorragia pós-parto (4,0% contra 2,3%).[^cahill2018]
 
 > [!quote] Protocolo do CAISM (2025)
 > **Converge:** puxo espontâneo, posição da escolha da mulher e FCF a cada 5 minutos; as durações médias do expulsivo (60 a 120 minutos na nulípara e 30 a 60 na multípara, até 180 e 120 com analgesia) cabem nos limites do LCG.[^caism2025parto][^oms2020b]
@@ -235,11 +253,12 @@ Os autores finlandeses concluem pela importância do treinamento das manobras.[^
 
 ## O que dizem as diretrizes e onde divergem
 
-- **Quando diagnosticar a demora:** a OMS usa o tempo máximo em cada centímetro do LCG, a partir de 5 cm; o NICE e o Ministério da Saúde (2017) usam menos de 2 cm em 4 horas, a partir de 4 cm.[^oms2020b][^nice2023b][^ms2017] O ACOG defende rever a definição de distócia porque o trabalho de parto atual é mais lento.[^acog2014]
-- **Amniotomia:** o NICE, as Diretrizes Nacionais e o CAISM a oferecem na demora diagnosticada; a OMS não a recomenda isolada, nem para prevenir nem para tratar a demora.[^nice2023b][^ms2017][^caism2025parto][^oms2017][^oms2020b]
+- **Quando diagnosticar a demora:** a OMS usa o tempo máximo em cada centímetro do LCG, a partir de 5 cm; o NICE e o Ministério da Saúde (2017) usam menos de 2 cm em 4 horas, a partir de 4 cm.[^oms2020b][^nice2023b][^ms2017] O ACOG só aplica os padrões da fase ativa a partir de 6 cm e exige bolsa rota e 4 a 6 horas de contrações ou ocitocina sem progresso para indicar a cesárea por parada.[^acog2024parto]
+- **Amniotomia:** o NICE, as Diretrizes Nacionais, o ACOG e o CAISM a oferecem na demora diagnosticada; a OMS não a recomenda isolada, nem para prevenir nem para tratar a demora.[^nice2023b][^ms2017][^acog2024parto][^caism2025parto][^oms2017][^oms2020b]
 - **Dose de ocitocina:** OMS e Ministério da Saúde usam baixa dose; a dose alta encurta o parto, sem redução comprovada da cesárea e com mais taquissistolia.[^oms2017][^ms2022][^kenyon2013][^selin2019]
 - **Vigilância fetal com ocitocina:** cardiotocografia contínua onde houver o aparelho (NICE, FIGO); ausculta a cada 30 minutos onde não houver (OMS).[^nice2023b][^lewis2015][^oms2017]
 - **Tocolítico na taquissistolia:** betamimético, atosibana ou nitroglicerina; não há ensaio com nifedipino.[^figo2015][^leathersich2018]
+- **Expulsivo com peridural:** a OMS deixa a mulher escolher a posição e adia o puxo por 1 a 2 horas onde há recursos para isso; o RCOG prefere a mulher deitada de lado e também adia o puxo na nulípara; o ACOG começa o puxo logo.[^oms2020b][^rcog2020][^acog2024parto]
 - **Protocolo do CAISM:** converge na ausculta, no puxo espontâneo e na posição; diverge na amniotomia, na ocitocina e no puxo sob peridural, na fase ativa a partir de 4 cm, na cesárea anterior como indicação de fórceps e na ordem das manobras da distocia de ombro. O protocolo foi revisado em 2025, mas sua bibliografia vai até 2018 e não inclui as recomendações intraparto da OMS nem o LCG.[^caism2025parto]
 - **Parto precipitado:** os estudos divergem sobre o aumento de complicações maternas.[^sheiner2004][^suzuki2014]
 - **Distocia de ombro:** a sequência das externas para as internas é a mais ensinada, mas a manobra mais eficaz isoladamente é a retirada do braço posterior.[^oms2017][^hoffman2011][^lau2023]
@@ -284,7 +303,9 @@ As diferenças entre o protocolo de parto vaginal do CAISM e a linha adotada pel
 [^oms2017]: World Health Organization. Managing complications in pregnancy and childbirth: a guide for midwives and doctors. 2nd ed. Geneva: World Health Organization; 2017. Licence: CC BY-NC-SA 3.0 IGO.
 [^nice2023b]: National Institute for Health and Care Excellence. Intrapartum care (NG235). London: NICE; 2023 [atualizada em 9 jun 2026]. Disponível em: https://www.nice.org.uk/guidance/ng235
 [^ms2017]: Brasil. Ministério da Saúde. Secretaria de Ciência, Tecnologia e Insumos Estratégicos. Diretrizes nacionais de assistência ao parto normal: versão resumida. Brasília: Ministério da Saúde; 2017.
+[^acog2024parto]: American College of Obstetricians and Gynecologists. First and second stage labor management: ACOG Clinical Practice Guideline No. 8. Obstet Gynecol. 2024;143(1):144-62. doi:10.1097/AOG.0000000000005447
 [^caism2025parto]: Bacha AM, Ikeda MS, Amaral E. Protocolo de assistência ao parto vaginal. Campinas: Hospital da Mulher Prof. Dr. José Aristodemo Pinotti – CAISM, Universidade Estadual de Campinas; 2025. Documento interno (Obstetrícia, Doc. nº 01), revisado em fev. 2025.
+[^rouse2011]: Rouse DJ, Weiner SJ, Bloom SL, Varner MW, Spong CY, Ramin SM, et al. Failed labor induction: toward an objective diagnosis. Obstet Gynecol. 2011;117(2 Pt 1):267-72. doi:10.1097/AOG.0b013e318207887a
 [^sheiner2004]: Sheiner E, Levy A, Mazor M. Precipitate labor: higher rates of maternal complications. Eur J Obstet Gynecol Reprod Biol. 2004;116(1):43-7. doi:10.1016/j.ejogrb.2004.02.006
 [^suzuki2014]: Suzuki S. Clinical significance of precipitous labor. J Clin Med Res. 2015;7(3):150-3. doi:10.14740/jocmr2058w
 [^figo2015]: Ayres-de-Campos D, Spong CY, Chandraharan E; FIGO Intrapartum Fetal Monitoring Expert Consensus Panel. FIGO consensus guidelines on intrapartum fetal monitoring: cardiotocography. Int J Gynaecol Obstet. 2015;131(1):13-24. doi:10.1016/j.ijgo.2015.06.020
@@ -297,6 +318,9 @@ As diferenças entre o protocolo de parto vaginal do CAISM e a linha adotada pel
 [^lewis2015]: Lewis D, Downe S; FIGO Intrapartum Fetal Monitoring Expert Consensus Panel. FIGO consensus guidelines on intrapartum fetal monitoring: intermittent auscultation. Int J Gynaecol Obstet. 2015;131(1):9-12. doi:10.1016/j.ijgo.2015.06.019
 [^dallasta2025]: Dall'Asta A, Angeli L, Kiener A, Degennaro VA, Di Pasquo E, Morganelli G, et al. Correlation between clinical and sonographic assessment of the fetal head station in the second stage of labor: a prospective observational study. Eur J Obstet Gynecol Reprod Biol. 2025;313:114567. doi:10.1016/j.ejogrb.2025.114567
 [^mappa2026]: Mappa I, Rizzo G. Intrapartum sonography for difficult labor. Am J Obstet Gynecol. 2026;235(6):1277-89. doi:10.1016/j.ajog.2026.08.012
+[^rcog2020]: Murphy DJ, Strachan BK, Bahl R; Royal College of Obstetricians and Gynaecologists. Assisted vaginal birth: Green-top Guideline No. 26. BJOG. 2020;127(9):e70-112. doi:10.1111/1471-0528.16092
+[^bumpes2017]: Epidural and Position Trial Collaborative Group. Upright versus lying down position in second stage of labour in nulliparous women with low dose epidural: BUMPES randomised controlled trial. BMJ. 2017;359:j4471. doi:10.1136/bmj.j4471
+[^cahill2018]: Cahill AG, Srinivas SK, Tita ATN, Caughey AB, Richter HE, Gregory WT, et al. Effect of immediate vs delayed pushing on rates of spontaneous vaginal delivery among nulliparous women receiving neuraxial analgesia: a randomized clinical trial. JAMA. 2018;320(14):1444-54. doi:10.1001/jama.2018.13986
 [^hoffman2011]: Hoffman MK, Bailit JL, Branch DW, Burkman RT, Van Veldhusien P, Lu L, et al. A comparison of obstetric maneuvers for the acute management of shoulder dystocia. Obstet Gynecol. 2011;117(6):1272-8. doi:10.1097/AOG.0b013e31821a12c9
 [^lau2023]: Lau SL, Sin WTA, Wong L, Lee NMW, Hui SYA, Leung TY. A critical evaluation of the external and internal maneuvers for resolution of shoulder dystocia. Am J Obstet Gynecol. 2024;230(3S):S1027-43. doi:10.1016/j.ajog.2023.01.016
 [^heinonen2024]: Heinonen K, Saisto T, Gissler M, Sarvilinna N. Maternal and neonatal complications of shoulder dystocia with a focus on obstetric maneuvers: a case-control study. Acta Obstet Gynecol Scand. 2024;103(10):1965-74. doi:10.1111/aogs.14780

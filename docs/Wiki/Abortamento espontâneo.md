@@ -7,6 +7,10 @@ tags: [Primeiro trimestre]
 publicado: 05/11/2026
 atualizado: 15/12/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "15/12/2026: Edição de 2025 do protocolo da FEBRASGO; ensaios PROMISE e PRISM e revisão Cochrane sobre progesterona na ameaça de abortamento."
+  - "06/11/2026: Teste urinário de controle na unidade básica de saúde, conforme a revisão 003 do protocolo. Corrigido o link da conferência por dois médicos, que agora leva ao item 4.7 do protocolo."
+  - "05/11/2026: Publicação do artigo."
 ---
 
 O **abortamento espontâneo** é a interrupção espontânea de uma gestação intrauterina antes que o feto atinja a viabilidade. Quando ocorre no primeiro trimestre, também é chamado de **perda gestacional precoce**. É uma das intercorrências mais frequentes da gravidez: estima-se que 31% de todas as gestações e até 10% das gestações clinicamente reconhecidas terminem em abortamento espontâneo, e que 80% das perdas ocorram no primeiro trimestre.[^febrasgo]

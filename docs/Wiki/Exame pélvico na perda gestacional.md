@@ -7,6 +7,10 @@ tags: [Primeiro trimestre, Diagnóstico]
 publicado: 06/11/2026
 atualizado: 15/12/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "15/12/2026: A espessura endometrial de até 8 mm deixa de ser apresentada como suficiente para excluir restos ovulares; série de 1993 sobre o útero vazio à USG e fluxograma da FEBRASGO de 2025."
+  - "24/11/2026: Medidas de acurácia do toque: sensibilidade, especificidade e valores preditivos do colo aberto, comparação com a USG e achados na suspeita de ectópica."
+  - "06/11/2026: Publicação do artigo."
 ---
 
 O **exame pélvico** (exame especular e toque vaginal bimanual) foi por muito tempo a base do diagnóstico das formas clínicas do [[abortamento espontâneo]]. Pela classificação tradicional, o colo "aberto" ou "fechado" separava a ameaça do abortamento inevitável ou incompleto. Estudos comparativos mostraram que, quando a ultrassonografia (USG) transvaginal está disponível, o toque vaginal não melhora o diagnóstico e o estado do colo não identifica com segurança quem tem restos ovulares.[^johnstone][^wong] Também não identifica com segurança quem perdeu a gestação: o colo aberto falta na maioria das perdas e aparece em parte das gestações viáveis.[^isoardi] As diretrizes divergem neste ponto. O HES dispensa o toque e não usa o estado do colo para indicar esvaziamento [[Perda gestacional precoce#4.2. Avaliação inicial|protocolo, item 4.2]].

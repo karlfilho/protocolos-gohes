@@ -4,9 +4,12 @@ tipo: artigo
 aliases: [Hemorragia periparto, Hemorragia puerperal, Definição de hemorragia pós-parto, Classificação da hemorragia pós-parto, Causas da hemorragia pós-parto, Etiologia da hemorragia pós-parto, Quatro Ts, 4 Ts, HPP primária, HPP secundária, Hemorragia pós-parto secundária, HPP grave, HPP maciça, Hemorragia pós-parto maciça, HPP refratária]
 descricao: O que conta como hemorragia pós-parto, por que as definições mudaram, as causas agrupadas nos 4 Ts e as formas de classificar o sangramento.
 tags: [Urgência, Diagnóstico, Segurança do paciente]
-atualizado: 15/12/2026
+atualizado: 01/01/2027
 publicado: 16/12/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "01/01/2027: Causas não atônicas associadas às hemorragias que terminam em cirurgia ou óbito."
+  - "16/12/2026: Publicação do artigo."
 ---
 
 A **hemorragia pós-parto** (HPP) é o sangramento excessivo pelo trato genital depois do nascimento. É uma das complicações mais frequentes do parto, presente em 1% a 10% dos partos, conforme a região e a definição usada.[^escobar2022] Responde por quase um quinto das mortes maternas no mundo.[^oms2025] No Brasil, a hemorragia causou 17,2% dos óbitos maternos entre 2015 e 2024, sem tendência de queda, e a HPP foi a principal forma de hemorragia fatal, com 39% desses óbitos.[^knobel2026]
@@ -107,7 +110,7 @@ O volume medido nem sempre acompanha a gravidade, porque há sangramento oculto 
 
 ### Pela resposta ao tratamento
 
-- **HPP refratária:** o sangramento que persiste apesar do pacote de primeira resposta completo.[^oms2025] Ocorre em 10% a 20% das mulheres com HPP e concentra boa parte da morbidade e da mortalidade.[^oms2025]
+- **HPP refratária:** o sangramento que persiste apesar do pacote de primeira resposta completo.[^oms2025] Ocorre em 10% a 20% das mulheres com HPP e concentra boa parte da morbidade e da mortalidade.[^oms2025] Vale procurar outra causa além da atonia: num estudo em Uganda, Egito e Senegal, 67% das HPP que terminaram em cirurgia ou óbito tinham causa não atônica associada, contra 44% das demais, sobretudo trauma.[^anger2019]
 
 ### Resumo
 
@@ -153,3 +156,4 @@ O protocolo vale a partir do nascimento ou da expulsão. O sangramento antes do 
 [^gallos2025]: Gallos I, Williams CR, Price MJ, Tobias A, Devall A, Allotey J, et al. Prognostic accuracy of clinical markers of postpartum bleeding in predicting maternal mortality or severe morbidity: a WHO individual participant data meta-analysis. Lancet. 2025;406(10514):1969-82. doi:10.1016/S0140-6736(25)01639-3
 [^collins2016]: Collins P, Abdul-Kadir R, Thachil J. Management of coagulopathy associated with postpartum hemorrhage: guidance from the SSC of the ISTH. J Thromb Haemost. 2016;14(1):205-210. doi:10.1111/jth.13174
 [^fox2023]: Fox R, Aitken G, Mooney SS. Management of secondary postpartum haemorrhage: a systematic review. Eur J Obstet Gynecol Reprod Biol. 2023;282:116-23. doi:10.1016/j.ejogrb.2023.01.023
+[^anger2019]: Anger HA, Dabash R, Durocher J, Hassanein N, Ononge S, Frye LJ, et al. The effectiveness and safety of introducing condom-catheter uterine balloon tamponade for postpartum haemorrhage at secondary level hospitals in Uganda, Egypt and Senegal: a stepped wedge, cluster-randomised trial. BJOG. 2019;126(13):1612-21. doi:10.1111/1471-0528.15903

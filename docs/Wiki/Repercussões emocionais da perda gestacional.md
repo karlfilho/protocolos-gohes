@@ -7,6 +7,8 @@ tags: [Primeiro trimestre]
 publicado: 07/11/2026
 atualizado: 07/11/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "07/11/2026: Publicação do artigo."
 ---
 
 As **repercussões emocionais da perda gestacional** são frequentes e muitas vezes passam despercebidas. A perda precoce combina trauma e luto, e por não ter manifestação física visível pode não ser reconhecida pelos profissionais de saúde, pela família e pelos amigos.[^quenby] Estudos prospectivos mostram que uma parcela importante das mulheres preenche critérios de estresse pós-traumático, ansiedade ou depressão nos meses seguintes à perda.[^farren2020]

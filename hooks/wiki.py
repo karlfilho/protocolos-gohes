@@ -16,10 +16,12 @@ O que este hook faz (nada disso altera o conteúdo das páginas):
                                                      fora do site e do git (.gitignore)
   <!-- referencias -->                             → lugar das notas de rodapé [^chave] (estilo Wikipedia)
   front matter tipo: artigo                        → linha "Publicado em / atualizado em / Autor"
+  front matter historico: ["DD/MM/AAAA: o que mudou"] → seção "Histórico de atualizações" no fim do artigo
   <!-- acesso-rapido -->                           → atalhos para protocolos, calculadoras e fluxogramas
   <!-- novidades: N -->                            → as N entradas mais recentes de Novidades.md
   <!-- artigo-sugerido -->                         → artigo da Wiki sorteado a cada visita (javascripts/sugerido.js)
   fim de toda página publicada                     → link "Avisar erro nesta página" (e-mail já preenchido)
+  ferramentas/fundamentacao.json                  → linha "Fundamentação" (artigos da Wiki) sob as seções do protocolo
   extra.agrupar_menu                               → junta seções pequenas numa aba só
   siglas dentro de títulos                         → sem o pontilhado de <abbr>
   fim do build                                     → sw.js (cache para uso sem rede)
@@ -68,6 +70,9 @@ siglas = {}         # SIGLA -> significado (tabela de Wiki/Siglas.md) → dica a
 slugify_titulo = None
 servindo = False    # mkdocs serve (prévia local) mostra a pasta "Para revisar"
 REVISAO = 'Para revisar'
+FUNDAMENTACAO = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                             'ferramentas', 'fundamentacao.json')
+fundamentos = {}    # protocolo -> {título da seção, sem o número -> [artigos]}
 
 
 # ------------------------------------------------------------------ utilidades
@@ -175,6 +180,9 @@ def on_files(files, config):
     for c in duplicados:
         log.warning(f'wiki: o nome "{c}" vale para mais de uma página; use o caminho completo no link')
 
+    with open(FUNDAMENTACAO, encoding='utf-8') as arq:
+        fundamentos.clear(); fundamentos.update(json.load(arq))
+
     # backlinks: quem cita quem
     for f in files:
         if f.src_uri not in metas:
@@ -187,6 +195,12 @@ def on_files(files, config):
             alvo = resolver_pagina(nome) if nome else None
             if alvo and alvo is not f:
                 citado_por.setdefault(alvo.src_uri, set()).add(f.src_uri)
+    for protocolo, secoes in fundamentos.items():
+        origem = resolver_pagina(protocolo)
+        for nome in {n for nomes in secoes.values() for n in nomes}:
+            alvo = resolver_pagina(nome)
+            if origem and alvo:
+                citado_por.setdefault(alvo.src_uri, set()).add(origem.src_uri)
     return files
 
 
@@ -240,6 +254,8 @@ def on_nav(nav, config, files):
 def on_page_markdown(markdown, page, config, files):
     f = page.file
     m = metas.get(f.src_uri, {})
+    if m.get('tipo') == 'protocolo':
+        markdown = fundamentacao(markdown, f, config)
     markdown = proteger_codigo(markdown, lambda t: transformar(t, f, files))
     topo = cartao_protocolo(m, f, config) if m.get('tipo') == 'protocolo' else ''
     em_revisao = f.src_uri.startswith(REVISAO + '/') and not f.src_uri.endswith('index.md')
@@ -251,8 +267,35 @@ def on_page_markdown(markdown, page, config, files):
     markdown = markdown.replace('<!-- referencias -->', '///Footnotes Go Here///')
     abrev = ''.join(f'\n*[{sg}]: {sig}' for sg, sig in siglas.items())
     aviso = '' if em_revisao or f.src_uri in ('index.md', 'Fale conosco.md') else avisar_erro(page, f, config)
-    return (topo + markdown + rodape_backlinks(f, files) + aviso
+    return (topo + markdown + historico(m, f, em_revisao) + rodape_backlinks(f, files) + aviso
             + ('\n' + abrev + '\n' if abrev else ''))
+
+
+def fundamentacao(markdown, f, config):
+    """Escreve, sob cada seção do protocolo, os artigos da Wiki que a fundamentam.
+
+    O mapa fica em ferramentas/fundamentacao.json e não no protocolo.json, porque o documento oficial
+    (DOCX/PDF Funcamp) não cita a Wiki: a linha só existe no site. Artigo em revisão só aparece na prévia."""
+    secoes = fundamentos.get(titulo(f), {})
+    rascunhos = os.path.join(config['docs_dir'], REVISAO)
+    for secao, nomes in secoes.items():
+        links = []
+        for nome in nomes:
+            alvo = resolver_pagina(nome)
+            if alvo:
+                revisar = ' *(em revisão)*' if alvo.src_uri.startswith(REVISAO + '/') else ''
+                links.append(f'[[{nome}]]{revisar}')
+            elif os.path.isdir(rascunhos) and not os.path.exists(os.path.join(rascunhos, nome + '.md')):
+                log.warning(f'wiki: fundamentacao.json: o artigo "{nome}" não existe ({titulo(f)}, {secao})')
+        cabecalho = re.compile(r'^#{2,5} (?:\d+\.)+ ' + re.escape(secao) + r'[ \t]*$', re.M)
+        achados = len(cabecalho.findall(markdown))
+        if achados != 1:
+            log.warning(f'wiki: fundamentacao.json: a seção "{secao}" aparece {achados} vezes em {titulo(f)}')
+        elif links:
+            linha = ('\n\n<div class="fundamentacao" markdown>\n\n**Fundamentação:** ' + ' · '.join(links)
+                     + '\n\n</div>\n')
+            markdown = cabecalho.sub(lambda c: c.group(0) + linha, markdown)
+    return markdown
 
 
 def avisar_erro(page, f, config):
@@ -276,7 +319,41 @@ def linha_datas(m, em_revisao):
             partes.append(f'atualizado em {m["atualizado"]}')
         if m.get('revisado_por'):
             partes.append(f'Autor {m["revisado_por"]}')
+        if m.get('historico'):
+            partes.append('<a href="#historico-de-atualizacoes">Histórico</a>')
     return f'<p class="artigo-datas">{" · ".join(partes)}</p>\n\n' if partes else ''
+
+
+def _ordem(data):
+    return tuple(reversed(data.split('/')))
+
+
+def historico(m, f, em_revisao):
+    """Histórico de atualizações do artigo, da mais recente para a mais antiga (campo `historico:`).
+
+    Artigo publicado sem histórico, ou com `atualizado:` mais novo que a última entrada, gera aviso
+    (e derruba o `build --strict`): toda mudança de conteúdo precisa de uma linha."""
+    if (m.get('tipo') != 'artigo' or f.src_uri in PAGINAS_DE_APOIO
+            or not f.src_uri.startswith(('Wiki/', REVISAO + '/'))):
+        return ''
+    itens = []
+    for e in m.get('historico') or []:
+        x = re.fullmatch(r'(\d{2}/\d{2}/\d{4}): (.+)', str(e))
+        if x:
+            itens.append(x.groups())
+        else:
+            log.warning(f'wiki: {f.src_uri}: entrada de histórico fora do formato "DD/MM/AAAA: texto": {e}')
+    if not em_revisao:
+        datas = [str(m[c]) for c in ('publicado', 'atualizado') if m.get(c)]
+        ultima = max(datas, key=_ordem) if datas else ''
+        if not itens or (ultima and _ordem(max((d for d, _ in itens), key=_ordem)) < _ordem(ultima)):
+            log.warning(f'wiki: {f.src_uri}: falta no histórico a entrada de {ultima or "publicação"}')
+    if not itens:
+        return ''
+    itens.sort(key=lambda i: _ordem(i[0]), reverse=True)
+    linhas = '\n'.join(f'- **{d}:** {t}' for d, t in itens)
+    return ('\n\n## Histórico de atualizações { #historico-de-atualizacoes }\n\n'
+            f'<div class="historico" markdown>\n\n{linhas}\n\n</div>\n')
 
 
 def _avisar_pendentes():

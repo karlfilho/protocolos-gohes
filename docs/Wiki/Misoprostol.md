@@ -7,6 +7,9 @@ tags: [Farmacologia, Primeiro trimestre, Tratamento]
 publicado: 06/11/2026
 atualizado: 15/12/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "15/12/2026: Doses e apresentações da edição de 2025 do protocolo da FEBRASGO."
+  - "06/11/2026: Publicação do artigo."
 ---
 
 O **misoprostol** é um análogo sintético da prostaglandina E1. Em obstetrícia, é usado para provocar contrações uterinas e preparar o colo. Na perda gestacional precoce, é o medicamento do **esvaziamento uterino medicamentoso**. No Brasil não se dispõe de mifepristona, usada em associação em outros países. O misoprostol é comercializado apenas para uso hospitalar, em comprimidos vaginais de 25, 100 e 200 mcg.[^febrasgo]

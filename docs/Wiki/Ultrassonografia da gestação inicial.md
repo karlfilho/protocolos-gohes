@@ -7,6 +7,8 @@ tags: [Primeiro trimestre, Ultrassonografia]
 publicado: 07/11/2026
 atualizado: 06/11/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "07/11/2026: Publicação do artigo."
 ---
 
 A **ultrassonografia (USG) da gestação inicial** é o exame que localiza a gestação, mostra se ela evolui e estima a idade gestacional. A via transvaginal é o exame-padrão para as complicações do início da gravidez.[^ms2022] O consenso da European Society of Human Reproduction and Embryology (ESHRE) recomenda que, sempre que possível, a idade gestacional seja estimada pela USG transvaginal.[^kolte] Conhecer a sequência normal das estruturas é o que permite interpretar um exame com sangramento ou suspeita de perda.

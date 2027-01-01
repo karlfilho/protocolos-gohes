@@ -7,6 +7,10 @@ tags: [Primeiro trimestre, Tratamento]
 publicado: 05/11/2026
 atualizado: 15/12/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "15/12/2026: Taxas de resolução e ensaio MIST; edição de 2025 do protocolo da FEBRASGO."
+  - "06/11/2026: Teste urinário de controle na unidade básica de saúde, conforme a revisão 003 do protocolo."
+  - "05/11/2026: Publicação do artigo."
 ---
 
 A **conduta expectante** é a opção de aguardar a eliminação espontânea do conteúdo uterino após o diagnóstico de [[abortamento espontâneo]] retido ou incompleto, sem medicamento nem procedimento. Ela evita os riscos do esvaziamento, porque há chance real de eliminação espontânea.[^nice]

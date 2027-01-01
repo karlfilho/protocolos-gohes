@@ -7,6 +7,8 @@ tags: [Urgência, Segurança do paciente]
 publicado: 07/11/2026
 atualizado: 06/11/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "07/11/2026: Publicação do artigo."
 ---
 
 A **instabilidade hemodinâmica** é a incapacidade da circulação de manter a perfusão dos órgãos. Na obstetrícia, a causa mais comum é a perda de sangue, e o quadro extremo é o **choque hemorrágico**. Reconhecê-lo cedo é difícil, porque a gestante e a puérpera jovens compensam muito bem a perda de volume. A taquicardia costuma aparecer, mas pode faltar, e a hipotensão é sempre um sinal muito tardio. Por isso, o sangramento em curso deve ser tratado sem demora, sem esperar a queda da pressão.[^mbrrace]

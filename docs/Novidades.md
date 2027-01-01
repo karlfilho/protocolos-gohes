@@ -4,6 +4,12 @@ title: Novidades
 
 Publicações e revisões, da mais recente para a mais antiga. Mudança de conduta, dose ou critério aparece como **revisão de conduta**; correção de texto, como **ajuste de redação**.
 
+## Janeiro de 2027
+
+- **01/01/2027:** novo artigo na Wiki: [[Fatores de risco e prevenção da hemorragia pós-parto]]. Quem tem mais risco de sangrar, por que a prevenção vale para todas, a via e o momento da ocitocina profilática e as outras medidas do terceiro período.
+- **01/01/2027:** os protocolos passam a indicar, sob as seções, os artigos da Wiki que as fundamentam, e cada artigo da [Wiki](Wiki/index.md) passa a ter um **Histórico de atualizações**, no fim da página, com a data e o resumo de cada mudança desde a publicação.
+- **01/01/2027:** cinco artigos da Wiki foram atualizados. [[Parto instrumentalizado (fórceps e vácuo-extrator)]]: quando parar o vácuo, limite de 12 minutos de aplicação e antibiótico pela OMS de 2021. [[Episiotomia]]: estudo britânico que não confirmou a proteção no fórceps, toque retal ao fim do reparo e a divergência sobre suturar a laceração de 1º grau. [[Tipos de trabalho de parto e distócias]]: diretriz do ACOG de 2024, fase latente prolongada, falha de indução, rotação manual e o expulsivo com peridural. [[Partograma]] e [[Definição, etiologia e classificação da hemorragia pós-parto]]: acréscimos curtos. Nenhuma conduta do HES mudou.
+
 ## Dezembro de 2026
 
 - **20/12/2026:** o artigo [[Exames de imagem na gestação e lactação]] foi atualizado com um estudo coreano de 2026 que associou a TC no primeiro trimestre a malformações congênitas maiores (5,4% contra 4,8%), com as limitações apontadas pelos próprios autores, um novo parágrafo sobre a segurança da ressonância (modo normal de operação, audição fetal, sem sedação e profissional grávida no setor), o consentimento antes do gadolínio e os dados da IDSA de 2024 sobre USG, RM e TC de dose reduzida na suspeita de apendicite. O HES não tem protocolo sobre o tema.

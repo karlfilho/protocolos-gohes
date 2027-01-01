@@ -7,6 +7,10 @@ tags: [Infecção, Urgência, Primeiro trimestre]
 publicado: 05/11/2026
 atualizado: 15/12/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "15/12/2026: Esquema antibiótico da edição de 2025 do protocolo da FEBRASGO."
+  - "06/11/2026: Corrigido o link da conferência por dois médicos, que agora leva ao item 4.7 do protocolo."
+  - "05/11/2026: Publicação do artigo."
 ---
 
 O **abortamento infectado** é o [[abortamento espontâneo]] acompanhado de infecção intrauterina. É uma **urgência**. O tratamento combina estabilização, antibioticoterapia endovenosa e esvaziamento uterino, e o esvaziamento deve ser feito logo após o início do antibiótico.[^febrasgo] [[Perda gestacional precoce#4.3. Urgência|protocolo, item 4.3]]

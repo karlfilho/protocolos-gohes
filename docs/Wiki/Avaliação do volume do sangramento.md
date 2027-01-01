@@ -7,6 +7,8 @@ tags: [Urgência, Segurança do paciente, Diagnóstico]
 publicado: 07/11/2026
 atualizado: 06/11/2026
 revisado_por: Karl Richard Busse Filho
+historico:
+  - "07/11/2026: Publicação do artigo."
 ---
 
 A **avaliação do volume do sangramento** é a tentativa de saber quanto sangue a paciente perdeu e se continua perdendo. É a informação mais importante diante de uma hemorragia e uma das mais difíceis de obter. A **estimativa visual subestima o sangramento**.[^opas2018] As mortes por hemorragia obstétrica decorrem sobretudo de atraso no reconhecimento do sangramento e no início do tratamento.[^oms2025][^opas2018]
